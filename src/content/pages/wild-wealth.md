@@ -14,6 +14,8 @@ timelineOrder: 50
 showInPagesNav: true
 showInTimeline: true
 ---
+## Quick Take
+
 *Wild Wealth* asks a plain question inside a very unplain century: once wealth has been earned, gathered, inherited, risked, taxed, inflated, digitized, and pushed through the wild rapids of global markets, what is it actually for?
 
 Wealth is not merely money in an account, or a house, or a portfolio blinking red and green on a screen. It is stored human effort, postponed consumption, family memory, trust, luck, discipline, and sometimes, yes, accident. It is also power - power to protect, to build, to give, to corrupt, to command, to care. So wealth always arrives with an ethical shadow.
