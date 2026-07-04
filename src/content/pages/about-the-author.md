@@ -15,7 +15,7 @@ showInPagesNav: true
 showInTimeline: true
 show_toc: true
 ---
-Gary Bedford is *Wild Globalization’s* author and primary contributor.
+Gary Bedford is _Wild Globalization’s_ author and primary contributor.
 
 ![Gary Bedford at a Vail retreat in 2021](/assets/img/2022/07/GSB-Vail-Retreat-7-2021-1024x683.jpeg)
 
@@ -27,4 +27,4 @@ Wild Globalization has also emerged from the author’s wealth management and es
 
 Gary resides with his wife, Anna, in Boulder County, Colorado.
 
-![Summit Kala Patthar in Nepal with Chomolungma, Everest, in the background](/assets/img/2022/08/1311857-19S-10-683x1024.jpg "Summit Kala Patthar, Nepal, 1977 - *Chomolungma*, &quot;Goddess Mother of Mountains&quot; (Everest) in background.")
+![Summit Kala Patthar in Nepal with Chomolungma, Everest, in the background](/assets/img/2022/08/1311857-19S-10-683x1024.jpg "Summit Kala Patthar, Nepal, 1977 - _Chomolungma_, "Goddess Mother of Mountains" (Everest) in background.")

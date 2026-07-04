@@ -16,51 +16,51 @@ showInTimeline: true
 ---
 ## Economy = Resources >> Innovation >> Production >> Excess Reserves ("Capital") >> Entrepreneur >> Markets
 
-> “In Alaska, during the first gold rush, one winter was particularly rough and a famine ensued. To survive, people only had sardine cans, and a lively market took place in this rare commodity. One fellow bought himself a can of sardines at an extraordinary price, but was surprised to find, upon opening the box, that the sardines were rotten.  He went back to complain, but was told by the can’s previous owner: *“but those weren’t eating sardines, they were trading sardines!”*
+> “In Alaska, during the first gold rush, one winter was particularly rough and a famine ensued. To survive, people only had sardine cans, and a lively market took place in this rare commodity. One fellow bought himself a can of sardines at an extraordinary price, but was surprised to find, upon opening the box, that the sardines were rotten.  He went back to complain, but was told by the can’s previous owner: _“but those weren’t eating sardines, they were trading sardines!”_
 >
-> – Louis-Vincent Gave, *Too Different for Comfort*, 2013.[^1]
+> – Louis-Vincent Gave, _Too Different for Comfort_, 2013.[^1]
 
 > “A market…does not consist of the steel, shoes, or cotton, or canned food that flows through it….it is the structure through which such goods and services are routed…it is not simply an economic structure…\[but\] a way of organizing people, a way of thinking, an ethos, and a shared set of expectations…The market is thus as much a psychological structure as an economic reality. And its effects far transcend economics.”
 >
-> – Alvin Toffler, *The Third Wave*, 1980.[^2]
+> – Alvin Toffler, _The Third Wave_, 1980.[^2]
 
 ![Global trade and commerce illustration showing interconnected flows of globalization](/assets/img/2022/06/globalization-definition-benefits-effects-examples.jpg)
 
-> *“Birth charts tell us decades in advance when new generations of consumers will move through predictable spending cycles…If you remember nothing else, remember this: sex drives our economy – and that’s probably why economists have never figured it out, and probably never will!?”*
+> _“Birth charts tell us decades in advance when new generations of consumers will move through predictable spending cycles…If you remember nothing else, remember this: sex drives our economy – and that’s probably why economists have never figured it out, and probably never will!?”_
 >
-> Harry Dent, *The Roaring 2000s*, 1998.[^3]
+> Harry Dent, _The Roaring 2000s_, 1998.[^3]
 
-Like **Ecology**, **Sex-Demographics**, and **Tech**, *Wild Globalization* re-considers the problem of **value** – not just “*What* is something worth in a market?” But *how* do we know it? How do we accept something’s *value*? We suspect it’s more than just “economic” but perhaps even more importantly it’s “cultural.”
+Like **Ecology**, **Sex-Demographics**, and **Tech**, _Wild Globalization_ re-considers the problem of **value** – not just “_What_ is something worth in a market?” But _how_ do we know it? How do we accept something’s _value_? We suspect it’s more than just “economic” but perhaps even more importantly it’s “cultural.”
 
-*WG* will explore the possibility that the **problem of value comes before or is precedent to economics** – modern economics went astray when it lost sight of this “fundamental mystery”: “But, adds Marx, ‘the whole mystery of the form of values lies hidden even in the most elementary form, and its analysis is our fundamental difficulty.’”[^4]
+_WG_ will explore the possibility that the **problem of value comes before or is precedent to economics** – modern economics went astray when it lost sight of this “fundamental mystery”: “But, adds Marx, ‘the whole mystery of the form of values lies hidden even in the most elementary form, and its analysis is our fundamental difficulty.’”[^4]
 
 ## Longer Take
 
 > “If the physical world is so uncertain, so difficult to know precisely, then how much more uncertain and unknowable must be the world of money? Finance is a black box covered by a veil.  Not only are the inner workings hidden, but the inputs are also obscured, by bad economic data, conflicting news reports, or outright deception.  What coefficient of correction should I apply to a broker’s self-serving stock tip?  And then there is the most confounding factor of all, anticipation.  A stock price rises not because of good news from the company, but because the brightening outlook for the stock means investors anticipate it will rise further, and so they buy. Anticipation is a feature unique to economics. It is psychology, individual and mass – even harder to fathom than the paradoxes of quantum mechanics. Anticipation is the stuff of dreams and vapors.”
 >
-> Benoit Mandelbrot and Richard Hudson, *The (Mis)Behavior of Markets*, 2004.[^5]
+> Benoit Mandelbrot and Richard Hudson, _The (Mis)Behavior of Markets_, 2004.[^5]
 
-**Value** speaks in fact as *WG’s* primary concern. Value is the “primal” background and elusive “residual” of the human evolutionary order. *WG* wonders if **wild value** isn’t about “sardines in a famine,” or Mandelbrot’s “anticipation,” or what Toffler refers to as “not simply an economic structure…but a way of organizing people…of thinking, **an ethos**…”?
+**Value** speaks in fact as _WG’s_ primary concern. Value is the “primal” background and elusive “residual” of the human evolutionary order. _WG_ wonders if **wild value** isn’t about “sardines in a famine,” or Mandelbrot’s “anticipation,” or what Toffler refers to as “not simply an economic structure…but a way of organizing people…of thinking, **an ethos**…”?
 
-In this context *WG* will talk about “economics” and offer an alternative approach. It will argue that economy emerges from “nature’s” own survival strategies: “scarce resources” to “innovation” to “excess production and reserves” to “virtual capital,” to “entrepreneurs” and “markets.”
+In this context _WG_ will talk about “economics” and offer an alternative approach. It will argue that economy emerges from “nature’s” own survival strategies: “scarce resources” to “innovation” to “excess production and reserves” to “virtual capital,” to “entrepreneurs” and “markets.”
 
 - Human survival triggers “**the management of scarce resources**” – competing with other players.[^6]
-- Scarcity triggers **innovation** (e.g., the “atlatl” – see *Wild Technology*).
+- Scarcity triggers **innovation** (e.g., the “atlatl” – see _Wild Technology_).
 - Innovation improves hunting and gathering which then produces **excess reserves**.[^7]
 - Excess reserves (food, fuels) gives rise to excess “virtualized reserves”…or “capital.”
 - Central governance concentrates capital (e.g., plant-seed, land) and innovates **debt credit systems**.
 - **Consumers** emerge from **exchange markets** and **entrepreneurs**.
 - **Innovation-evolution** energizes this process we call “**Economy**.”
 
-Led especially by Marx, modern quantitative economics has over-stressed, even bullied, “capital” (what *WG* instead refers to as “excess virtualized reserves”) and has often lost sight of, or proportionate valuation of, the other stages-steps-layers of the total economic process – lost sight in fact even to have named the whole thing “capitalism” when in fact we could just as easily name it “scarcity management”…or “survival innovation”…or…”producton-competition-market!” etc. Rather, economy is also a black box, a continuous, incessant, disruptive-creative, phenomenon, with all of the *various* and *variable* stages leveraging and shaping the whole. And, at the same time, every stage overlaps and gives hard-to-measure momentum to the other stages. Capital’s mass derives from the pain of scarcity and the power of the survival-innovation response which produces excess reserves, so in one light capital is really the “after-thought,” the “residual.” Each stage contributes its own immense vitality – and at any point in economy’s evolution any one element – *scarcity…innovation…reserve capital…entrepreneurs…markets…consumers* – can appear to dominate. But how can we really know which stage is actually most powerful at any given moment? And, hold your capital pocket-books (!), our 21st century growth version is in fact *accelerating*, it’s happening faster and faster, with increasing momentum.
+Led especially by Marx, modern quantitative economics has over-stressed, even bullied, “capital” (what _WG_ instead refers to as “excess virtualized reserves”) and has often lost sight of, or proportionate valuation of, the other stages-steps-layers of the total economic process – lost sight in fact even to have named the whole thing “capitalism” when in fact we could just as easily name it “scarcity management”…or “survival innovation”…or…”producton-competition-market!” etc. Rather, economy is also a black box, a continuous, incessant, disruptive-creative, phenomenon, with all of the _various_ and _variable_ stages leveraging and shaping the whole. And, at the same time, every stage overlaps and gives hard-to-measure momentum to the other stages. Capital’s mass derives from the pain of scarcity and the power of the survival-innovation response which produces excess reserves, so in one light capital is really the “after-thought,” the “residual.” Each stage contributes its own immense vitality – and at any point in economy’s evolution any one element – _scarcity…innovation…reserve capital…entrepreneurs…markets…consumers_ – can appear to dominate. But how can we really know which stage is actually most powerful at any given moment? And, hold your capital pocket-books (!), our 21st century growth version is in fact _accelerating_, it’s happening faster and faster, with increasing momentum.
 
-Curiously, if we listen carefully to Toffler, **value chases *and is chased by* ethos**, so, for example, by a concern for what is “fairly priced” – when we buy or appraise a home for sale we don’t just say “market value” we say “*fair* market value.”  
+Curiously, if we listen carefully to Toffler, **value chases _and is chased by_ ethos**, so, for example, by a concern for what is “fairly priced” – when we buy or appraise a home for sale we don’t just say “market value” we say “_fair_ market value.”  
 
-Under *WG’s* critique we will notice how *anything* can become a marketable product for sale on a market –a can of rotten sardines, an ear of corn, a pig, a barrel of oil, the elephant tranquilizer fentanyl, human beings – yes, the history of “civilization” is of course deeply, wickedly and permanently stained by human slavery. Animal trafficking and atrocities also figure in. In globalization’s current edition, human and animal commoditization and trafficking continue to be burgeoning industries. And growing. Robustly.  
+Under _WG’s_ critique we will notice how _anything_ can become a marketable product for sale on a market –a can of rotten sardines, an ear of corn, a pig, a barrel of oil, the elephant tranquilizer fentanyl, human beings – yes, the history of “civilization” is of course deeply, wickedly and permanently stained by human slavery. Animal trafficking and atrocities also figure in. In globalization’s current edition, human and animal commoditization and trafficking continue to be burgeoning industries. And growing. Robustly.  
 
-How does a market place a value on a human being? Are we concerned with that? Do we place another kind of value on an “illegally” traded human child and if so, what motivates *that* sense of value? Is that what we think we mean by an ethical concern?       
+How does a market place a value on a human being? Are we concerned with that? Do we place another kind of value on an “illegally” traded human child and if so, what motivates _that_ sense of value? Is that what we think we mean by an ethical concern?       
 
-*Wild Globalization’s* read of the value problem emerges from its re-thinking of a human innovation-intelligence evolutionary order. From human evolution we can observe two new and simultaneously appearing survival strategies: on the one hand, a new order of *material or cosmological value* which leads to **SCIENCE**; and, on the same, singular surface, a new order of *metaphysical value* which leads to **ETHOS**. These are the gathered and hunted schemas that fill our past and will carry the water of our future.  
+_Wild Globalization’s_ read of the value problem emerges from its re-thinking of a human innovation-intelligence evolutionary order. From human evolution we can observe two new and simultaneously appearing survival strategies: on the one hand, a new order of _material or cosmological value_ which leads to **SCIENCE**; and, on the same, singular surface, a new order of _metaphysical value_ which leads to **ETHOS**. These are the gathered and hunted schemas that fill our past and will carry the water of our future.  
 
 ## Examples of “Wild Value”
 
@@ -78,16 +78,16 @@ How does a market place a value on a human being? Are we concerned with that? Do
 
 ## Footnotes
 
-[^1]: Louis-Vincent Gave, *Too Different for Comfort*, GaveKal Research, 2013, p. 61.
-[^2]: Alvin Toffler, *The Third Wave*, New York: William Morrow and Company, Inc., 1980, p. 302.
-[^3]: Harry Dent, *The Roaring 2000s*, 1998.
-[^4]: Jean-Joseph Goux, *Symbolic Economics: After Marx and Freud*, trans. Jennifer Curtiss Gage, Ithaca NY: Cornell University Press, 1990, p. 32; quoting Marx, *Capital*.
-[^5]: Benoit Mandelbrot and Richard Hudson, *The (Mis)Behavior of Markets*, New York: Basic Books, 2004, p. 28.
-[^6]: Thomas Sowell says it like this: “Economics is the study of the use of scarce resources which have alternative uses… What does ‘scarce’ mean? It means that what everybody wants adds up to more than there is.” Thomas Sowell, *Basic Economics*, Philadelphia: Basic Books, 4th ed., 2011, p. 3.
-[^7]: *WG* includes labor but reads it as a secondary economic order – an obvious presence but a secondary result of primal scarcity and the subsequent evolutionary response, innovation.
-[^8]: Benoit Mandelbrot and Richard L. Hudson, *The (Mis)Behavior of Markets*, New York: Basic Books, 2004, pp. 225-226.
+[^1]: Louis-Vincent Gave, _Too Different for Comfort_, GaveKal Research, 2013, p. 61.
+[^2]: Alvin Toffler, _The Third Wave_, New York: William Morrow and Company, Inc., 1980, p. 302.
+[^3]: Harry Dent, _The Roaring 2000s_, 1998.
+[^4]: Jean-Joseph Goux, _Symbolic Economics: After Marx and Freud_, trans. Jennifer Curtiss Gage, Ithaca NY: Cornell University Press, 1990, p. 32; quoting Marx, _Capital_.
+[^5]: Benoit Mandelbrot and Richard Hudson, _The (Mis)Behavior of Markets_, New York: Basic Books, 2004, p. 28.
+[^6]: Thomas Sowell says it like this: “Economics is the study of the use of scarce resources which have alternative uses… What does ‘scarce’ mean? It means that what everybody wants adds up to more than there is.” Thomas Sowell, _Basic Economics_, Philadelphia: Basic Books, 4th ed., 2011, p. 3.
+[^7]: _WG_ includes labor but reads it as a secondary economic order – an obvious presence but a secondary result of primal scarcity and the subsequent evolutionary response, innovation.
+[^8]: Benoit Mandelbrot and Richard L. Hudson, _The (Mis)Behavior of Markets_, New York: Basic Books, 2004, pp. 225-226.
 [^9]: Ibid., p. 97.
 [^10]: Ibid., pp. 36-41.
-[^11]: Balaji S. Srinivasan, interview by Tunku Varadarajan, *Wall Street Journal*, September 23, 2017, Opinion, A11.
-[^12]: Robert Gilpin, *Global Political Economy: Understanding the International Economic Order*, Princeton & Oxford: Princeton University Press, 2001, p. 111. Gilpin is referencing Joseph Stiglitz, “Comments: Some Retrospective View on Growth Theory,” in Peter Diamond, ed., *Growth/Productivity/Unemployment: Essays to Celebrate Bob Solow’s Birthday*, Cambridge: MIT Press, 1990, p. 556, and Sachs and Larrain, *Macroeconomics in the Global Economy*, Englewood Cliffs, New Jersey: Prentice Hall, 1993, ISBN 0-13-102252-0, p. 556.
-[^13]: Scott Nations, *A History of the United States in Five Crashes: Stock Market Meltdowns that Defined a Nation*, New York: Harper Collins, 2017, pp. 16-19, emphasis added.
+[^11]: Balaji S. Srinivasan, interview by Tunku Varadarajan, _Wall Street Journal_, September 23, 2017, Opinion, A11.
+[^12]: Robert Gilpin, _Global Political Economy: Understanding the International Economic Order_, Princeton & Oxford: Princeton University Press, 2001, p. 111. Gilpin is referencing Joseph Stiglitz, “Comments: Some Retrospective View on Growth Theory,” in Peter Diamond, ed., _Growth/Productivity/Unemployment: Essays to Celebrate Bob Solow’s Birthday_, Cambridge: MIT Press, 1990, p. 556, and Sachs and Larrain, _Macroeconomics in the Global Economy_, Englewood Cliffs, New Jersey: Prentice Hall, 1993, ISBN 0-13-102252-0, p. 556.
+[^13]: Scott Nations, _A History of the United States in Five Crashes: Stock Market Meltdowns that Defined a Nation_, New York: Harper Collins, 2017, pp. 16-19, emphasis added.
