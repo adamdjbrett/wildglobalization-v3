@@ -16,6 +16,8 @@ home:
     href: "#author"
   - label: "Blog"
     href: "/blog/"
+  - label: "Search"
+    href: "/search/"
   - label: "Opening Act"
     href: "#"
     children:
@@ -44,8 +46,6 @@ home:
         href: "/wild-economy/"
       - label: "Wild Governance"
         href: "/wild-governance/"
-  - label: "Timeline"
-    href: "/timeline/"
 
 pages:
   - label: "The Book"
@@ -56,6 +56,8 @@ pages:
     href: "/#author"
   - label: "Blog"
     href: "/blog/"
+  - label: "Search"
+    href: "/search/"
   - label: "Opening Act"
     href: "#"
     children:
@@ -84,5 +86,4 @@ pages:
         href: "/wild-economy/"
       - label: "Wild Governance"
         href: "/wild-governance/"
-  - label: "Timeline"
-    href: "/timeline/"
+

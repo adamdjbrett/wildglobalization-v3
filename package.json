@@ -6,7 +6,8 @@
   "scripts": {
     "build": "buildawesome",
     "dev": "buildawesome --serve",
-    "start": "buildawesome --serve"
+    "start": "buildawesome --serve",
+    "update:credits": "node scripts/update-readme-credits.mjs"
   },
   "engines": {
     "node": ">=20"

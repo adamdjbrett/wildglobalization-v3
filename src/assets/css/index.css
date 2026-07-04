@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
 :root {
 	--background: #11151f;
 	--foreground: #f5efe3;
@@ -12,9 +10,9 @@
 	--tertiary: var(--secondary);
 	--border: rgba(245, 239, 227, 0.14);
 	--shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
-	--serif: "Playfair Display", Georgia, serif;
-	--sans: Inter, system-ui, sans-serif;
-	--grotesk: "Space Grotesk", Inter, system-ui, sans-serif;
+	--serif: Georgia, "Times New Roman", serif;
+	--sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	--grotesk: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 * {
@@ -50,6 +48,12 @@ a {
 
 a:hover {
 	color: var(--primary);
+}
+
+a:focus-visible,
+button:focus-visible {
+	outline: 3px solid var(--secondary);
+	outline-offset: 4px;
 }
 
 .visually-hidden,
@@ -176,6 +180,11 @@ a:hover {
 	color: var(--primary);
 }
 
+.nav-dropdown a:focus-visible {
+	background: rgba(53, 215, 255, 0.14);
+	color: var(--secondary);
+}
+
 .nav-item:hover .nav-dropdown,
 .nav-item:focus-within .nav-dropdown {
 	opacity: 1;
@@ -185,6 +194,7 @@ a:hover {
 
 .button {
 	display: inline-flex;
+	gap: 0.45em;
 	align-items: center;
 	justify-content: center;
 	min-height: 3rem;
@@ -198,6 +208,12 @@ a:hover {
 	font-weight: 700;
 	text-decoration: none;
 	box-shadow: 0 14px 35px rgba(247, 173, 36, 0.16);
+}
+
+.button__icon {
+	width: 1em;
+	height: 1em;
+	flex: 0 0 auto;
 }
 
 .button:hover {
@@ -639,6 +655,13 @@ a:hover {
 	font-size: 0.8rem;
 }
 
+.author-card__media a {
+	display: block;
+	color: var(--foreground);
+	font-weight: 700;
+	text-decoration: none;
+}
+
 .author-card h2 {
 	margin: 0 0 0.5rem;
 	font-family: var(--serif);
@@ -749,14 +772,117 @@ a:hover {
 }
 
 .footer-bottom {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+	align-items: start;
 	gap: 0.75rem 1.5rem;
 }
 
 .footer-bottom p {
 	margin: 0;
+}
+
+.footer-bottom__copyright {
+	display: inline-flex;
+	gap: 0.75rem;
+	align-items: center;
+	justify-self: start;
+}
+
+.footer-feed-link {
+	display: inline-flex;
+	color: #fff;
+	line-height: 1;
+}
+
+.footer-feed-link:hover {
+	color: var(--secondary);
+}
+
+.footer-feed-link:focus-visible {
+	outline: 2px solid var(--secondary);
+	outline-offset: 0.25rem;
+	border-radius: 0.25rem;
+}
+
+.footer-bottom__built-with {
+	justify-self: center;
+	text-align: center;
+}
+
+.footer-h-card {
+	position: relative;
+	justify-self: end;
+}
+
+.footer-h-card summary {
+	display: inline-flex;
+	gap: 0.45rem;
+	align-items: center;
+	color: var(--foreground);
+	font-weight: 700;
+	list-style: none;
+	cursor: pointer;
+}
+
+.footer-h-card summary::-webkit-details-marker {
+	display: none;
+}
+
+.footer-h-card summary:focus-visible {
+	outline: 2px solid var(--secondary);
+	outline-offset: 0.25rem;
+	border-radius: 0.25rem;
+}
+
+.footer-h-card .p-name,
+.footer-h-card__menu .u-url {
+	color: var(--foreground);
+	font-weight: 700;
+}
+
+.footer-h-card__chevron {
+	width: 0.45rem;
+	height: 0.45rem;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: translateY(-0.1rem) rotate(45deg);
+	transition: transform 160ms ease;
+}
+
+.footer-h-card[open] .footer-h-card__chevron {
+	transform: translateY(0.1rem) rotate(225deg);
+}
+
+.footer-h-card__menu {
+	display: grid;
+	gap: 0.35rem;
+	margin-top: 0.6rem;
+}
+
+.footer-h-card__menu .p-org {
+	color: var(--muted);
+}
+
+.search-page {
+	display: grid;
+	gap: 1.25rem;
+}
+
+.search-page kbd {
+	display: inline-block;
+	padding: 0.12rem 0.38rem;
+	border: 1px solid var(--border);
+	border-radius: 0.35rem;
+	background: var(--card-soft);
+	color: var(--foreground);
+	font-family: var(--grotesk);
+	font-size: 0.82em;
+}
+
+.search-page__credit {
+	color: var(--muted);
+	font-size: 0.9rem;
 }
 
 .archive-page {
@@ -1127,6 +1253,15 @@ a:hover {
 	.author-card,
 	.footer-grid {
 		grid-template-columns: 1fr;
+	}
+
+	.footer-bottom {
+		grid-template-columns: 1fr;
+		text-align: center;
+	}
+
+	.footer-h-card {
+		justify-self: center;
 	}
 
 	.force-grid,

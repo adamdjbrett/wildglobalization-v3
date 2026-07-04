@@ -2,7 +2,7 @@
 
 {% block content %}
 <section class="hero">
-	<img class="hero__image" src="{{ hero.image }}" alt="{{ hero.imageAlt }}">
+	<img class="hero__image" src="{{ hero.image }}" alt="{{ hero.imageAlt }}" loading="eager" decoding="async" fetchpriority="high" width="1024" height="1024" eleventy:ignore>
 	<div class="hero__shade"></div>
 	<div class="section-inner hero__content">
 		<p class="eyebrow"><span></span> {{ hero.eyebrow }}</p>
@@ -10,7 +10,7 @@
 		<p class="hero__dek">{{ hero.dek }}</p>
 		<div class="actions">
 			<a class="button" href="{{ hero.ctaPrimary.url }}" rel="noopener noreferrer">{{ hero.ctaPrimary.label }}</a>
-			<a class="button button--secondary" href="{{ hero.ctaSecondary.url }}">{{ hero.ctaSecondary.label }}</a>
+			<a class="button button--secondary" href="{{ hero.ctaSecondary.url }}" rel="noopener noreferrer">{{ hero.ctaSecondary.label }}</a>
 		</div>
 	</div>
 </section>
@@ -29,7 +29,7 @@
 	</div>
 	<div class="section-inner force-grid">
 		{% for force in forces %}
-			<a class="force-card" href="{{ force.url }}">
+			<a class="force-card" href="{{ force.url }}" aria-label="Explore Wild {{ force.heading }}">
 				<div class="force-card__icon">{{ force.icon }}</div>
 				<p class="force-card__label">{{ force.label }}</p>
 				<h3>{{ force.heading }}</h3>
@@ -71,10 +71,14 @@
 	<div class="section-inner section-rule">
 		<p class="section-label">{{ author.label }}</p>
 	</div>
-	<div class="section-inner author-card">
+	<div class="section-inner author-card h-card">
 		<div class="author-card__media">
-			<img src="{{ author.image }}" alt="{{ author.imageAlt }}">
-			<p><strong>{{ author.orgName }}</strong><span>{{ author.orgRole }}</span></p>
+			<img class="u-photo" src="{{ author.image }}" alt="{{ author.imageAlt }}">
+			<p>
+				<a class="p-name u-url" href="{{ settings.person.url }}" rel="me">Gary Bedford</a>
+				<strong class="p-org">{{ author.orgName }}</strong>
+				<span class="p-role">{{ author.orgRole }}</span>
+			</p>
 		</div>
 		<div class="author-card__body">
 			<h2>{{ author.title | safe }}</h2>

@@ -1,0 +1,21 @@
+---
+layout: layouts/page.njk
+title: "Search"
+description: "Search the Wild Globalization site."
+permalink: /search/
+eleventyNavigation:
+  key: "Search"
+  parent: "Pages"
+  order: 95
+showInPagesNav: true
+showInTimeline: false
+---
+
+<link href="/pagefind/pagefind-component-ui.css" rel="stylesheet">
+<script src="/pagefind/pagefind-component-ui.js" defer></script>
+
+<div class="search-page" data-search-page>
+  <p>Search the Wild Globalization archive. Press <kbd>Command</kbd> + <kbd>K</kbd> on Mac or <kbd>Ctrl</kbd> + <kbd>K</kbd> on Windows/Linux to focus search.</p>
+  <pagefind-searchbox show-sub-results shortcut="mod+k" autofocus></pagefind-searchbox>
+  <p class="search-page__credit">Search powered by <a href="https://pagefind.app/" rel="noopener noreferrer">Pagefind</a>.</p>
+</div>
