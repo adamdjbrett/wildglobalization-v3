@@ -29,13 +29,13 @@
 	</div>
 	<div class="section-inner force-grid">
 		{% for force in forces %}
-			<article class="force-card">
+			<a class="force-card" href="{{ force.url }}">
 				<div class="force-card__icon">{{ force.icon }}</div>
 				<p class="force-card__label">{{ force.label }}</p>
 				<h3>{{ force.heading }}</h3>
 				<p>{{ force.body }}</p>
-				<a href="{{ force.url }}">Explore this force <span aria-hidden="true">-&gt;</span></a>
-			</article>
+				<span class="force-card__link">Explore this force <span aria-hidden="true">-&gt;</span></span>
+			</a>
 		{% endfor %}
 	</div>
 	<div class="section-inner">

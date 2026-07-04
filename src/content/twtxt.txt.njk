@@ -10,6 +10,6 @@ feed: false
 # link = Website {{ settings.url }}
 # lang = en
 #
-{% for post in collections.archive | limit(20) -%}
+{% for post in collections.blog | limit(20) -%}
 {{ post.date | dateToRfc3339 }}	{{ post.data.title | plainText | safe }} {{ post.url | fullUrl }}
 {% endfor %}

@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 title: "Wild Ecology"
 description: "The ecological force behind the Wild Globalization project: energy, ice, fire, climate, and planetary risk."
-permalink: /pages/wild-ecology/
+permalink: /wild-ecology/
 eleventyNavigation:
   key: "Wild Ecology"
   parent: "Pages"
@@ -14,7 +14,7 @@ timelineOrder: 30
 showInPagesNav: true
 showInTimeline: true
 ---
-<figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio">
+<figure class="wp-block-embed aligncenter is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio responsive-image">
 <div class="wp-block-embed__wrapper">
 <span class="video-wrapper"><iframe loading="lazy" title="Wild Ecology: Navigating the Rapids of Change | Episode 2" width="750" height="422" src="https://www.youtube.com/embed/_UJtt9tw2oM?feature=oembed" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></span>
 </div>
@@ -22,53 +22,31 @@ showInTimeline: true
 
 ------------------------------------------------------------------------
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/06/0_Vn6k1ru1msfdyOov.jpg" class="wp-image-342" loading="lazy" decoding="async" srcset="/assets/img/2022/06/0_Vn6k1ru1msfdyOov.jpg 657w, /assets/img/2022/06/0_Vn6k1ru1msfdyOov-300x169.jpg 300w" sizes="auto, (max-width: 657px) 100vw, 657px" width="657" height="370" />
-</figure>
-
-</div>
+![Earth seen from space above a blue atmospheric horizon](/assets/img/2022/06/0_Vn6k1ru1msfdyOov.jpg)
 
 ***Out of Energy, Ice, Fire…and Darkness***
 
-> “Warriors sang their “brave songs” ****Hóka hé!**** This life will not last forever…Take courage, the Earth is all that lasts…”
+> “Warriors sang their “brave songs” **Hóka hé!** This life will not last forever…Take courage, the Earth is all that lasts…”
 >
-> Oglala Native War Cry<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">1</a></sup>
+> Oglala Native War Cry[^1]
 
 Globalization lives and emerges from a “wild” ecology. Blue, watery, planet Earth, glistening, resilient in her Solar-Galactic-Universal dark home, is carried by uneven momentums of an original “Big Bang” event. If Earth’s 4.5 billion year history were imagined in a 365 day year (525,600 minutes), current data suggests that our genus humans (Homo Sapiens) have been around for about 500,000 years or about an hour of that year. \[250,000 / 4,500,000,000 = .000056 X 365 days = 0.020 X 24 hours = .48 hour\]. Barely a blip on the geologic clock:  
 
-<div class="wp-block-image is-resized">
-
-<figure class="aligncenter size-large">
-<img src="/assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_-1024x982.png" class="wp-image-377" loading="lazy" decoding="async" srcset="/assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_-1024x982.png 1024w, /assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_-300x288.png 300w, /assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_-768x737.png 768w, /assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_.png 1200w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="982" />
-<figcaption><a href="https://commons.wikimedia.org/w/index.php?curid=11926892."><em>https://commons.wikimedia.org/w/index.php?curid=11926892</em></a></figcaption>
-</figure>
-
-</div>
+![Geologic clock showing Earth history and major evolutionary events](/assets/img/2022/06/1200px-Geologic_Clock_with_events_and_periods.svg_-1024x982.png "[*https://commons.wikimedia.org/w/index.php?curid=11926892*](https://commons.wikimedia.org/w/index.php?curid=11926892.)")
 
 ***Stream of Life – Energy “Orders***“
 
 > “Starting from nothing 4 billion years ago, life somehow contrived to capture high-grade energy from here and there and used it to assemble more life — so successfully, in fact, that life, a very complex form of order, now covers the planet. A second chain reaction of rising order got started with the dawn of agriculture, about eight thousand years ago. Human societies began selectively planting and breeding crops to capture solar energy systematically, and they used the expanding supplies of energy mainly to breed more people, who planted more crops. Humanity’s total energy consumption doubled about every five to ten centuries thereafter, in step with the (slowly) rising population.”
 >
-> Peter Huber and Mark Mills, *The Bottomless Well*, 2005.<sup>[2](/wild-ecology/#summary)</sup>
+> Peter Huber and Mark Mills, *The Bottomless Well*, 2005.[^2]
 
 We think of “energy” in the present, that is, as we “use” it. And this seems to be the case for wind and solar – the wind-turbine spins, the sun shines into the photovoltaic cell. However, as Huber and Mills point out, the “total energy order” is something altogether different. Any serious thought about wind and solar, as elegant and “clean” as they appear, must include the “total factor production” or what modern economists call “externalities,” that is, the total energy+resource input (including decommissioning and recycling) to gain the net output.
 
-So, what do we have to do, to put together, to get to, say, a modern windmill, and how much “energy” and “resources” do we use to get there. It turns out, a lot! Mills reports that, as of 2019, “.*..a modern wind turbine requires **900 tons of steel**, **2,500 tons of concrete** and **45 tons of non-recyclable plastic**.  Building wind turbines to supply half the world’s electricity would require nearly 2 billion tons of coal to produce the concrete and steel, along with 2 billion barrels of oil to make the composite blades.*“<sup>3</sup> OK…that’s a lot, and a lot more than it appears in the “moment” as the blade spins atop its elegant white tower. You think? The white elegance hides wind tech’s total factor production costs and resources. Or, rather, it all boils down to an “energy pyramid.”
+So, what do we have to do, to put together, to get to, say, a modern windmill, and how much “energy” and “resources” do we use to get there. It turns out, a lot! Mills reports that, as of 2019, “.*..a modern wind turbine requires **900 tons of steel**, **2,500 tons of concrete** and **45 tons of non-recyclable plastic**.  Building wind turbines to supply half the world’s electricity would require nearly 2 billion tons of coal to produce the concrete and steel, along with 2 billion barrels of oil to make the composite blades.*“[^3] OK…that’s a lot, and a lot more than it appears in the “moment” as the blade spins atop its elegant white tower. You think? The white elegance hides wind tech’s total factor production costs and resources. Or, rather, it all boils down to an “energy pyramid.”
 
 Again, Huber and Mills show us how the “highly ordered energy” we use is actually only a small fraction of the total energy network – in 2003, for example, the U.S. produced 100 raw “Quads” (oil, coal, natural gas, nuclear, hydro wind and solar) to arrive at our final usage of about 6 Quads. Who knew?
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/07/image-2.png" class="wp-image-564" loading="lazy" decoding="async" srcset="/assets/img/2022/07/image-2.png 683w, /assets/img/2022/07/image-2-300x210.png 300w" sizes="auto, (max-width: 683px) 100vw, 683px" width="683" height="477" />
-<figcaption><em>Source: EIA, Annual Energy Review, 2003<sup><a href="/wild-ecology/#summary">4</a></sup></em><br />
-<br />
-</figcaption>
-</figure>
-
-</div>
+![Energy flow chart from raw energy production to useful energy consumption](/assets/img/2022/07/image-2.png "*Source: EIA, Annual Energy Review, 2003[^4]*")
 
 It turns out the energy story is all about “pyramids” and “supply chains” or “grids:”
 
@@ -78,14 +56,7 @@ So, for example, high-energy modern surgical lasers are powered by an ***<u>ener
 
 Or consider this pyramid to get to “laser photons”:
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/07/image-5.png" class="wp-image-651" loading="lazy" decoding="async" srcset="/assets/img/2022/07/image-5.png 702w, /assets/img/2022/07/image-5-300x224.png 300w" sizes="auto, (max-width: 702px) 100vw, 702px" width="702" height="523" />
-<figcaption><em>Peter Huber and Mark Mills<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">5</a></sup></em></figcaption>
-</figure>
-
-</div>
+![Energy pyramid for powering surgical laser photons](/assets/img/2022/07/image-5.png "*Peter Huber and Mark Mills[^5]*")
 
 **Earth’s energy supply-chain**: The sun constitutes over 99% of the “mass” of our solar system – “*here comes the sun*…!” As the QUAD chart above illustrates, all life on Earth is powered by the sun’s energy. First, solar energy is absorbed by vegetation **\>\>\>** Herbivores transform @10% of solar into  carbohydrate energy, expel remainder; **\>\>\>** Carnivores consume herbivores and absorb an exponentially larger energy fraction **\>\>\>** Human evolution exploits higher food-chain nutrition (meat) to support larger brain-size and intelligence **\>\>\>** vast amounts of energy gets naturally stored or “sequestered” in the deep fabric of the Earth itself (e.g., hydrocarbons such as petroleum and natural gas) **\>\>\>** human evolution exploits these fuels (first wood but then coal-oil-natgas-uranium, as well as immediate hydro-solar/wind sources). Human evolutionary intelligence persistently innovates expansive energy resources – for example, in the recent 1990-2020 “second shale revolution” the U.S. electric grid gradually began to convert from primarily coal-fired production to natural gas fired, and in that period U.S. economic output (Gross Domestic Product or “GDP”) doubled, yet CO2 emissions actually *drop* to 1990’s levels.
 
@@ -97,14 +68,7 @@ Or consider this pyramid to get to “laser photons”:
 
 Earth’s elliptical solar orbit is eccentric and varies in @100,000-year cycles; Earth’s axis tilts obliquely in @41,000-year cycles; finally, induced by a still undefined, unknown force, “gravity,” Earth’s axis shifts, or “wobbles,” in @26,000-year cycles, called the “precession of the equinoxes.”
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/06/Milankovitch-3-ING.jpg" class="wp-image-375" loading="lazy" decoding="async" srcset="/assets/img/2022/06/Milankovitch-3-ING.jpg 570w, /assets/img/2022/06/Milankovitch-3-ING-300x189.jpg 300w" sizes="auto, (max-width: 570px) 100vw, 570px" width="570" height="360" />
-<figcaption><a href="https://commons.wikimedia.org/wiki/File:Milankovitch-cycles_hg.png"><em>https://commons.wikimedia.org/wiki/File:Milankovitch-cycles_hg.png</em></a></figcaption>
-</figure>
-
-</div>
+![Diagram of Milankovitch cycles showing changes in Earth's orbit, tilt, and precession](/assets/img/2022/06/Milankovitch-3-ING.jpg "[*https://commons.wikimedia.org/wiki/File:Milankovitch-cycles_hg.png*](https://commons.wikimedia.org/wiki/File:Milankovitch-cycles_hg.png)")
 
 These solar-system momentums – themselves immersed in galactic and universal momentums we do not fully understand – are highly variable and resist accurate predictability, and they are the singular forces which contribute dramatically to Earth’s climate and ecological history. Paleo-climatologists have developed marvelous and clever methodologies (chemical and geological analysis) to try to discern Earth’s deep eco-history secrets. The “paleo” view offers a rich and compelling alternative data-set to meteorological science’s @150 year data-set of more recent “weather.” A curious footnote arises as we realize that the highly developed “paleo-view” is either out of favor or even discredited by current “climate science” specialists, many of whom are in fact not scientists, at all. Consequently, quite to the contrary of “consensus,” the actual state of climate science appears to be lacking in the essential exchange of views and opposing data sets, it’s missing the civil argumentation and debate, the beer-hall performances even, or the wrestling matches of wit and ardor, that usually shape the background drama of scientific method. Indeed, this lack of beer-hall wildness may itself witness a kind of “wild” or spontaneous order, or rather, and this is the curious fold, an apparent wild suppression of wildness, itself, a holding down of the immensely explosive reach of variable and opposing data-sets, a kind of arrogation over data’s own wild spontaneity.  
 
@@ -112,14 +76,7 @@ Climate temperatures vary wildly – *paleo-climatological records indicate that
 
 The top half of the chart below (“Global Climate, Human Evolution, and Civilization”) tracks how all of civilization’s written history, @10,000 years ago to present, has occurred during the recent climate optimum. On the chart’s bottom half, note the warmer “Late Pleistocene Interglacial” optimums and Homo sapiens emergence around 250,000 years ago.
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full is-resized">
-<img src="/assets/img/2022/05/1_Timeline_TemperatureVsCivilization-1.jpg" class="wp-image-146" style="aspect-ratio:1.313953488372093;width:791px;height:auto" loading="lazy" decoding="async" srcset="/assets/img/2022/05/1_Timeline_TemperatureVsCivilization-1.jpg 560w, /assets/img/2022/05/1_Timeline_TemperatureVsCivilization-1-300x230.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" width="560" height="429" />
-<figcaption><em>Image by John Garrett<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">6</a></sup></em></figcaption>
-</figure>
-
-</div>
+![Timeline comparing global temperature changes with human evolution and civilization](/assets/img/2022/05/1_Timeline_TemperatureVsCivilization-1.jpg "*Image by John Garrett[^6]*")
 
 Debate “rages’ about Civilization’s influence on climate. Contrary to popular belief, less than one-percent of climate scientists’ @12,000 formal research abstracts (1991-2011) thought “human activity is very likely causing most of the current global warming.” \[Source: Cook 2013.\] Curiously, both the warming enthusiasts and the paleo-watchers refer to the Milankovitch Cycles as key to our fragile, unstable climate. The “warming” folks characterize “weather as unpredictable…\[but\] climate is…highly predictable.” \[Source: Mann and Kump, 2015\]. The longer-toothed “paleo” folks, looking back over thousand- and million-year data sets, on the one hand are highly critical of the “warming” folks shorter 100-200 year data-sets and view climate as highly variable and only predictable in very broad, say, 1000-10,000-100,000 year strokes, if that, and on the other positive angle they note that, for example, CO2 is A/The vital nutrient for vegetation and hence all organisms up the food-chain, and in recent decades CO2 has increased causing an observable “greening” of the planet; and B/They observe that both CO2 levels as well as temperatures have, again, according to their very clever and deep geologic and chemical data-sets, been dramatically higher in previous climate periods. \[Source: Robert Carter, 2010.\]
 
@@ -147,56 +104,44 @@ Perhaps we can all agree that 21<sup>st</sup> century souls, along with all of o
 
 *Fire* is the other Ecos story. Volcanoes and “super-“volcanoes randomly dot Earth’s landscape, hide under her oceans, and violently threaten the Bios.  The 1980 Mt. St. Helens eruption, the largest in U.S. history, reminded us of this natural terror. Yet the St. Helens event was a minor episode – Pinatubo (1991) was 10X greater, Tambora (1815) 100X,  and America’s own Yellowstone (@600,000 years ago) was 1000X larger on the Volcanic Explosivity Index (“VEI”): 
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full is-resized">
-<img src="/assets/img/2022/05/img4803_500w_836h.png" class="wp-image-147" style="width:362px;height:605px" loading="lazy" decoding="async" srcset="/assets/img/2022/05/img4803_500w_836h.png 500w, /assets/img/2022/05/img4803_500w_836h-179x300.png 179w" sizes="auto, (max-width: 500px) 100vw, 500px" width="500" height="836" />
-<figcaption><em><a href="https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg">https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg</a></em></figcaption>
-</figure>
-
-</div>
+![Volcanic Explosivity Index diagram comparing eruption sizes](/assets/img/2022/05/img4803_500w_836h.png "*[https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg](https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg)*")
 
 Lurking in America’s West lies majestic Yellowstone, a massive gash or “caldera” in the Earth’s surface – the largest volcano on the planet. Its geologic record extends at least 2-3 million years, the same window in time as human emergence. Its most recent eruptions occurred @640,000 and then @160,000 years ago – they disrupted and threatened all earth life. 
 
 These super-“fire” events spew massive amounts – measured in cubic *miles* or *kilometers –* of volcanic materials (especially sulfur gases) into the atmosphere and trigger what scientists call “volcanic winters” – catastrophic disruption of vegetation, and at the extreme, famines and species extinctions.   
 
-Such events punctuate all G1.0-G5.0 *Wild Globalization* – the Toba super-eruption @71-73 Kya<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">7</a></sup>, the 1159 BCE Hekla Iceland eruptions, El Salvador’s 535 CE Llopango, Asia’s 946 CE Paektu, Indonesia’s 1257 CE Samalas, New Zealand’s 1315-17 CE Mount Tarawera, the Shepherd Island 1452 CE eruption, Peru’s Huaynaputina in 1600 CE, and as recent as Iceland’s 1783 Mt. Laki, or Indonesia’s 1815 Mt. Tambora or Krakatoa in 1883.  Even the very recent 1991 eruption of Mt. Pinatubo in the Philippines cooled global temperatures for 2-3 years.  
+Such events punctuate all G1.0-G5.0 *Wild Globalization* – the Toba super-eruption @71-73 Kya[^7], the 1159 BCE Hekla Iceland eruptions, El Salvador’s 535 CE Llopango, Asia’s 946 CE Paektu, Indonesia’s 1257 CE Samalas, New Zealand’s 1315-17 CE Mount Tarawera, the Shepherd Island 1452 CE eruption, Peru’s Huaynaputina in 1600 CE, and as recent as Iceland’s 1783 Mt. Laki, or Indonesia’s 1815 Mt. Tambora or Krakatoa in 1883.  Even the very recent 1991 eruption of Mt. Pinatubo in the Philippines cooled global temperatures for 2-3 years.  
 
-“Volcanic winter” aftermaths wreak havoc on global life, especially human culture now dependent upon modern agriculture – 100,000 Irish and 200,000 Europeans are thought to have perished from famines and typus between 1816-1819 following the 1815 Mount Tambora event, the largest eruption in recorded human history.<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">8</a></sup>  
+“Volcanic winter” aftermaths wreak havoc on global life, especially human culture now dependent upon modern agriculture – 100,000 Irish and 200,000 Europeans are thought to have perished from famines and typus between 1816-1819 following the 1815 Mount Tambora event, the largest eruption in recorded human history.[^8]  
 
 Fire and ice are the natural extremes of our tiny blue watery planet home.  The simple *Wild Globalization* fact is that our nearly 8 billion souls – dependent on global supply chains and modern food production – are at graver and “wilder” risk today than at any time in our evolutionary history. 
 
 ## ***Wild Darkness*** 
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-large">
-<img src="/assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780-1024x675.jpg" class="wp-image-602" loading="lazy" decoding="async" srcset="/assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780-1024x675.jpg 1024w, /assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780-300x198.jpg 300w, /assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780-768x506.jpg 768w, /assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780.jpg 1261w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="675" />
-<figcaption><em>Blue earth seen from the moon surface: Elements of this image are furnished by NASA</em></figcaption>
-</figure>
-
-</div>
+![Blue Earth seen from the surface of the Moon](/assets/img/2022/07/Apollo-Photo-Earth-from-th-eMoon-iStock-1313489780-1024x675.jpg "*Blue earth seen from the moon surface: Elements of this image are furnished by NASA*")
 
 Climate and fire are merely what is “seen” in the visible light spectrum. The Apollo missions captured some of the first images of the Earth seen from space. What do we see? Most will notice the “blue Earth” suspended in “space.” Equally, or more amazing, is the “background” – the vast, incommensurable reach of the universe in which our Earth lives. The darkness.
 
-The brilliant American astronomer, Vera Rubin (1928-2016), was instrumental in convincing scientists “that at least 90% of the total spiral mass, and hence the total mass in the universe is dominated by nonluminous (i.e., “dark”) matter. It took 50 years for the discoveries of Zwicky (1933) and Smith (1936), that clusters of galaxies contained unseen matter, to make it to mainstream astronomy.”<sup><a href="/wild-ecology/#summary" data-type="link" data-id="/wild-ecology/#summary">9</a></sup> 
+The brilliant American astronomer, Vera Rubin (1928-2016), was instrumental in convincing scientists “that at least 90% of the total spiral mass, and hence the total mass in the universe is dominated by nonluminous (i.e., “dark”) matter. It took 50 years for the discoveries of Zwicky (1933) and Smith (1936), that clusters of galaxies contained unseen matter, to make it to mainstream astronomy.”[^9] 
 
 Wild, universal darkness is, it seems, a “**dark fullness**.” As Rubin reminds us, darkness is the “residual” real of life as we “see” it. *Wild Globalization* will think a lot about residuals. 
 
 ## Summary of Ecology
 
-Globalization lives in Earth’s magical and wild ecology, Her ***Ecos****.* The Earth’s ecology is the home, the “marketplace,” the biggest trail, of earth-life. Globalization emerges from this wild Ecos.  
+Globalization lives in Earth’s magical and wild ecology, Her *Ecos*. The Earth’s ecology is the home, the “marketplace,” the biggest trail, of earth-life. Globalization emerges from this wild Ecos.  
 
 Ecology is part of the “illumed *and* dark” matter of our global landscape – everything we think we know or can measure or estimate about globalization lives in a natural world – a natural world that is contiguous with the Big Bang, Creation. 
 
- We might believe we know or can control, even dominate, Ecology, but of course its physical \[*and metaphysical\]* mystery envelops us, holds us. 
+ We might believe we know or can control, even dominate, Ecology, but of course its physical \[*and metaphysical\]* mystery envelops us, holds us.
 
-- 1 Gardner, Mark Lee, *The Earth is All That Lasts – Crazy Horse, Sitting Bull, and the Last Stand of the Great Sioux Nation*, Boston: Mariner Books, 2022., p. 16
-- 2 *Peter Huber & Mark Mills*, *The Bottomless Well*, *– The Twilight of Fuel, the Virtue of Waste, and Why We Will Never Run Out of Energy*, New York: Basic Books, 2005, pp. 174-175.
-- 3 Mark Mills, “If You Want ‘Renewable Energy’ Get Ready to Dig,” Wall Street Journal, August 5th, 2019.
-- 4 Huber, Peter and Mills, Mark, p. 10.
-- 5 IBID, p. 46.
-- 6 [https://skepticalscience.com/print.php?r=424](https://skepticalscience.com/print.php?r=424%20)
-- 7 “Kya” denotes thousands of years ago.
-- 8 <https://en.wikipedia.org/wiki/Volcanic_winter>
-- 9 Vera C. Rubin, “One Hundred Years of Rotating Galaxies,” Publications of the Astronomical Society of the Pacific, 112:747-750, June 2000, p. 748; <https://iopscience.iop.org/article/10.1086/316573>.
+## Footnotes
+
+[^1]: Gardner, Mark Lee, *The Earth is All That Lasts – Crazy Horse, Sitting Bull, and the Last Stand of the Great Sioux Nation*, Boston: Mariner Books, 2022., p. 16
+[^2]: *Peter Huber & Mark Mills*, *The Bottomless Well*, *– The Twilight of Fuel, the Virtue of Waste, and Why We Will Never Run Out of Energy*, New York: Basic Books, 2005, pp. 174-175.
+[^3]: Mark Mills, “If You Want ‘Renewable Energy’ Get Ready to Dig,” Wall Street Journal, August 5th, 2019.
+[^4]: Huber, Peter and Mills, Mark, p. 10.
+[^5]: IBID, p. 46.
+[^6]: [https://skepticalscience.com/print.php?r=424](https://skepticalscience.com/print.php?r=424%20)
+[^7]: “Kya” denotes thousands of years ago.
+[^8]: <https://en.wikipedia.org/wiki/Volcanic_winter>
+[^9]: Vera C. Rubin, “One Hundred Years of Rotating Galaxies,” Publications of the Astronomical Society of the Pacific, 112:747-750, June 2000, p. 748; <https://iopscience.iop.org/article/10.1086/316573>.

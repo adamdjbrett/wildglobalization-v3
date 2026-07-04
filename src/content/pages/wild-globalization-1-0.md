@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 title: "Wild Globalization 1.0 (250,000-10,000 BCE)"
 description: "A deep-history opening to Wild Globalization, beginning with energy, ice, waters, fire, and darkness."
-permalink: /pages/wild-globalization-1-0/
+permalink: /wild-globalization-1-0/
 eleventyNavigation:
   key: "Wild Globalization 1.0 (250,000-10,000 BCE)"
   parent: "Pages"
@@ -16,7 +16,6 @@ showInTimeline: true
 ---
 ## **G1.0-Out of Energy, Ice & Waters, Fire…and Darkness  **
 
-### 
 
 *Wild Globalization* (“*WG*”) starts deep and early. Possibly because of the Hubble telescope’s, and now Webb’s eyes, into deep space and time, human’s “skin of our teeth” march from nature’s seed can be now seen as a story of the Universe, a Solar System, our Earth home, and a remarkable “Bios” that nurtures, or destroys, life-forms. Hyper-natural human innovation-evolution emerges from this holistic “natural” circumstance. *WG* reminds the reader of the shocking breadth and depth of the natural world’s remarkable, actually miraculous, “Bios” because it sets in play the “order” of all life on Earth.
 
@@ -52,7 +51,7 @@ Let us see.
 
 ***STREAM OF LIFE* – ENERGY “ORDERS”**
 
-> “Starting from nothing 4 billion years ago, life somehow contrived to capture high-grade energy from here and there and used it to assemble more life — so successfully, in fact, that life, a very complex form of order, now covers the planet. A second chain reaction of rising order got started with the dawn of agriculture, about eight thousand years ago. Human societies began selectively planting and breeding crops to capture solar energy systematically, and they used the expanding supplies of energy mainly to breed more people, who planted more crops. Humanity’s total energy consumption doubled about every five to ten centuries thereafter, in step with the (slowly) rising population.”<sup>i</sup> 
+> “Starting from nothing 4 billion years ago, life somehow contrived to capture high-grade energy from here and there and used it to assemble more life — so successfully, in fact, that life, a very complex form of order, now covers the planet. A second chain reaction of rising order got started with the dawn of agriculture, about eight thousand years ago. Human societies began selectively planting and breeding crops to capture solar energy systematically, and they used the expanding supplies of energy mainly to breed more people, who planted more crops. Humanity’s total energy consumption doubled about every five to ten centuries thereafter, in step with the (slowly) rising population.”[^1] 
 >
 > *Peter Huber & Mark Mills* 
 
@@ -63,14 +62,7 @@ Here’s the time-line of Earth’s 4.5B year history – note how “Hominins�
 
 ------------------------------------------------------------------------
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/10/image-7.png" class="wp-image-977" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-7.png 825w, /assets/img/2022/10/image-7-300x268.png 300w, /assets/img/2022/10/image-7-768x685.png 768w" sizes="auto, (max-width: 825px) 100vw, 825px" width="825" height="736" />
-<figcaption>Source: WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons; WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons</figcaption>
-</figure>
-
-</div>
+![Geologic clock showing Earth's 4.5 billion year history and the late appearance of hominins](/assets/img/2022/10/image-7.png "Source: WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons; WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons")
 
 - 
 
@@ -78,25 +70,11 @@ Something extremely subtle was taking place along this multi-billion/million-yea
 
 - **<span style="text-decoration: underline;">Energy </span>“<span style="text-decoration: underline;">pyramids</span>”**: Over the Earth’s 4-5 billion years the process of ***energy ordering*** gives rise to the gradual capture of exponentially greater energy concentrations (e.g., solar to carbohydrate to carbon, coal, oil, natural gas, uranium).  Contrary to the possible “entropy” (A Greek term meaning “in-turning,” and which names the 2nd Law of Thermodynamics, defined by Huber and Mills as the “winding down,” the “gradual decline toward disorder”) of the larger Universe, Earth’s processes appear to reflect increasing energy “orders.” Example: As Huber & MIlls point out, high-energy modern surgical lasers are powered by the ***energy supply chain*** – so, for example, @6,600 Kilowatt Hours (kWh) of base thermal energy powers the fine and focused beam of the surgical laser; but only roughly half of the total energy needed reaches the final “highly ordered” kWh’s of concentrated laser energy, while the remaining energy is lost in generation and transmission (energy waste). So increasing energy order, energy spent to concentrate energy, to focus the energy stream. The same principle holds when we drive our kids to baseball practice – the energy to build the vehicle has already been inputted to build the car, and the final “motive” power (e.g., gasoline or natural-gas or electric) is only the last energy input. 
 
-<!-- -->
-
 - **<span style="text-decoration: underline;">Earth’s energy supply-chain</span>**: First, solar energy is absorbed by vegetation **\>\>\>** Herbivores transform @10% of solar energy into carbohydrate energy, expelling the remainder; **\>\>\>** Carnivores consume herbivores and absorb an exponentially larger energy fraction **\>\>\>** Human evolution exploits higher food-chain nutrition (meat) to support larger brain-size and intelligence **\>\>\>** Also, vast amounts of energy gets naturally stored or “sequestered” in the deep fabric of the Earth itself (e.g., hydrocarbons such as petroleum and natural gas) **\>\>\>** Human evolution exploits these fuels (first wood but then, e.g., coal-oil-natgas-uranium, as well as immediate solar/wind sources). Human innovative intelligence persistently innovates expansive energy resources – for example, *WG* will track the recent “Second shale revolution” where, from the 1990s to the present, the U.S. electric grid increases its conversion from coal-fired to natural gas-fired power and even though the U.S. economy doubles (gross domestic product or “GDP”) in that same period, CO2 emissions *drop* to 1990s levels. \[Source: Daniel Yergin, *The New Map – energy, Climate, and the Clash of Nations,* New York: Penguin Press, 2020, p. 8-13\]
 
-<div class="wp-block-image">
+![Ecological energy pyramid showing energy retained at each trophic level](/assets/img/2022/10/image-10.png "A *pyramid of energy* represents how much energy, initially from the sun, is retained or stored in the form of new biomass at each trophic level in an ecosystem. Typically, about 10% of the energy is transferred from one trophic level to the next, thus preventing a large number of trophic levels. Energy pyramids are necessarily upright in healthy ecosystems, that is, there must always be more energy available at a given level of the pyramid to support the energy and biomass requirement of the next trophic level. By Swiggity.Swag.YOLO.Bro – Extracted from this Commons file, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=85276916")
 
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/10/image-10.png" class="wp-image-982" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-10.png 1000w, /assets/img/2022/10/image-10-300x215.png 300w, /assets/img/2022/10/image-10-768x551.png 768w" sizes="auto, (max-width: 1000px) 100vw, 1000px" width="1000" height="718" />
-<figcaption><br />
-A <em>pyramid of energy</em> represents how much energy, initially from the sun, is retained or stored in the form of new biomass at each trophic level in an ecosystem. Typically, about 10% of the energy is transferred from one trophic level to the next, thus preventing a large number of trophic levels. Energy pyramids are necessarily upright in healthy ecosystems, that is, there must always be more energy available at a given level of the pyramid to support the energy and biomass requirement of the next trophic level.<br />
-By Swiggity.Swag.YOLO.Bro – Extracted from this Commons file, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=85276916</figcaption>
-</figure>
-
-</div>
-
-<figure class="wp-block-image size-full">
-<img src="/assets/img/2022/10/image-11.png" class="wp-image-984" loading="lazy" decoding="async" width="49" height="42" />
-<figcaption><strong>Cairn Note:</strong></figcaption>
-</figure>
+![Cairn note marker](/assets/img/2022/10/image-11.png "**Cairn Note:**")
 
 - Today 700-800 million people (out of @7.4 billion) do not yet have accesses to electricity; consequently, energy demand will continue to dramatically transform the global economy and its geo-political alliances and inter-dependencies; the new automating and energy-intensive (e.g., robotics, the “Cloud,” digitization) 21<sup>st</sup> century production economy will require substantially greater electricity (energy) supplies, than ever. \[As you read or peruse *WG* your iPhone, Android, or iPad, you are “in” the “Cloud” which now uses energy equal to two Japan’s.\]    
 
@@ -112,10 +90,7 @@ Along the way, energy order *innovation* creates greater efficiency – we const
 
 ------------------------------------------------------------------------
 
-<figure class="wp-block-image size-full is-resized">
-<img src="/assets/img/2022/10/image-9.png" class="wp-image-979" loading="lazy" decoding="async" width="58" height="50" />
-<figcaption><strong>Cairn Note</strong></figcaption>
-</figure>
+![Cairn note marker](/assets/img/2022/10/image-9.png "**Cairn Note**")
 
 Human civilization lives in the time and space and flow of energy. Even the Big Bang’s trace energy, its background “noise,” is still detectable. We can hear it.  Its voice remains immersed in a kind of cosmic vibration still detectable today. How does science “know” this? The answer is brilliant scientific theory by physicists Ralph Alpher, George Gamow, and Hans Bethe, and then, not so theoretically, bird poop. You see, the actual empirical evidence of the Big Bang was discovered *accidentally* in 1965 by two Bell Labs astronomists (Arno Penzias and Robert Wilson) who were getting a background “hiss-like” static on their radar instruments which they first thought was caused by bird droppings, but when they cleaned the poop the hiss persisted:  “It took a while for them to figure out that what they were hearing was the trace vibrations of the birth of the universe, the *cosmic microwave background radiation* (“CMB”).” \[Source: Nassim Nicholas Taleb, *The Black Swan*, 2007, p. 167-168.\] The physicists’ map suddenly became real, *wildly* real.  We live today in the subtle vibrating “tone” of the original universal Big Bang. Cosmic “bird poop on radars” might be a stunning example of “cairn” trekking – Penzias and Wilson won the 1978 Nobel Prize in Physics for working out a practical research problem.
 
@@ -157,13 +132,7 @@ The oceans’ waters also move on universal momentums as the Moon’s local grav
 
 ***<span style="text-decoration: underline;">Milankovitch Cycles</span>*** Tracking Croll and Milanković, 20th and 21st century climatologists are (just) beginning to understand (and debate) how the variations in the Earth’s flight through the Solar System trigger, and may even dominate, long-term climate.   
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/06/Milankovitch-3-ING.jpg" class="wp-image-375" loading="lazy" decoding="async" srcset="/assets/img/2022/06/Milankovitch-3-ING.jpg 570w, /assets/img/2022/06/Milankovitch-3-ING-300x189.jpg 300w" sizes="auto, (max-width: 570px) 100vw, 570px" width="570" height="360" />
-</figure>
-
-</div>
+![Diagram of Milankovitch cycles showing orbital eccentricity, axial tilt, and precession](/assets/img/2022/06/Milankovitch-3-ING.jpg)
 
 ***Human Evolution and Climate:*** @2-3 million years of the genus homo and @200-250,000 years of our Homo sapien’s run occurred in the throes of global glaciation events which paleo-climatologists project will likely persist into the future. Curiously, and unlike the eminent paleo-climatologist, Robert Carter, quoted above, few observers appear to appreciate that human “civilization” (@10-15,000 years BCE to present) has emerged (just barely) during the most recent “climate optimum,” or the “normal” 10-15,000 year pauses in Milankovitch cycled glaciations. For example, as recently as 20,000 years ago the massive Laurentide Ice Sheet covered much of North America to depths up to 2 miles (3.2 km), rendering most of Canada uninhabitable for thousands of years. Human numbers are estimated to have declined to as few as 30,000 souls during climate and global-winter extremes. Imagine our world today under a 100,000 year glaciation period. Climate was a much rougher deal for these early folks – they shivered whle we bask in an “optimum.”
 
@@ -171,8 +140,6 @@ The oceans’ waters also move on universal momentums as the Moon’s local grav
 
 - <span style="text-decoration: underline;">Paleoclimatology</span> includes many diverse earth sciences in the study of the deep history of climate. These sciences use a variety of “proxy” or indirect, and sub-discipline methods (for example, growth patterns of tree rings, istotope measuresments from deep ice cores, ancient pollen, coral, micro-fossil and other organic and inorganic geologic data) to estimate the past conditions of the Earth’s climates and atmosphere. For example, atmospheric data stretches many hundreds of years (ice cores at depths of 770 meters) to many thousands (ice cores at 2500 meters) to hundreds of thousands (ice cores at 3000 meters) deep. These sciences have emerged primarily in the 20th and 21st centuries as a result of new, advanced research technologies and methods.
 - <span style="text-decoration: underline;">Meteorology</span> includes a diverse set of atmospheric sciences primarily concerned with weather forecasting. Meterology has ancient roots, particularly in marine weather forecasting. It has advanced in the last 100 years with the development of sub-disciplines including atmospheric physics, atmospheric chemistry, and computer (“numerical”) weather modelling (e.g., hurricane forecasting). 
-
-<!-- -->
 
 - <span style="text-decoration: underline;">IT (Information Technology) or “Numerical” Weather Modeling</span> includes short-term hurricane prediction and has also been deployed to project weather many decades into the future. It is still an emerging science and its models have been vulnerable to inaccurate longer-term predictions. Even with super-computer modelling, for example, numerical forecasting has been unable to accurately model or reconstruct past weather events using known data.  
 - 
@@ -185,14 +152,7 @@ The above summary over-simplifies the complexity of the many diverse fields of c
 
 Opposing data-sets and divided (sharply) “opinions” rule the 21st century day. Over the last 50 years here in Colorado there’s no doubt that winters are shorter, spring snowmelts come sooner, our ski areas are worried and now depend on human snowmaking. Global temps are up roughly 1˚Celsius (1.8˚ Fahrenheit) the Industrial Revolution got legs:
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-large is-resized">
-<img src="/assets/img/2022/10/image-12-1024x768.png" class="wp-image-992" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-12-1024x768.png 1024w, /assets/img/2022/10/image-12-300x225.png 300w, /assets/img/2022/10/image-12-768x576.png 768w, /assets/img/2022/10/image-12.png 1280w" sizes="auto, (max-width: 647px) 100vw, 647px" width="647" height="485" />
-<figcaption>https://commons.wikimedia.org/wiki/File:20200324_Global_average_temperature_-_NASA-GISS_HadCrut_NOAA_Japan_BerkeleyE.svg; https://upload.wikimedia.org/wikipedia/commons/a/a0/20200324_Global_average_temperature_-_NASA-GISS_HadCrut_NOAA_Japan_BerkeleyE.svg</figcaption>
-</figure>
-
-</div>
+![Graph of global average temperature from multiple climate datasets](/assets/img/2022/10/image-12-1024x768.png "https://commons.wikimedia.org/wiki/File:20200324_Global_average_temperature_-_NASA-GISS_HadCrut_NOAA_Japan_BerkeleyE.svg; https://upload.wikimedia.org/wikipedia/commons/a/a0/20200324_Global_average_temperature_-_NASA-GISS_HadCrut_NOAA_Japan_BerkeleyE.svg")
 
 It’s also warmer in the Arctic – its summer sea-ice is diminished, and the *International Panel on Climate Change* (IPCC) and the *Center for Biological Diversity* warn us that the polar bears will starve and soon drown, as soon as 2050. But hold on! – Susan Crockford, a recognized polar bear expert, thinks there are more bears now than ever in the past 50 years they’ve been tracking the 13 sub-populations, and studies indicate that the bears in the warmest Chukchi Sea population with the most ice loss are now a lot bigger and heavier (females by 70 lbs/30 kg and the males by 100 lbs/50 kg) than their cohorts in other groups. (Source: Crockford SJ (2015) Polar bear population estimates, 1960 – 2017. wp.me/p2CaNngP2.\] OK, should we worry about putting the Chukchi folks on a diet? What?
 
@@ -200,15 +160,7 @@ As recent as 2005, the United Nations’ Environment Program warned that by 2010
 
 So when the data-set is moved back from the 1850s, as above, say from the 17th century Maunder Minimum (Little Ice Age’s blue dip, see \#10, below), or even further back, say to the beginning of the present climate “optimum” and the beginning of “civilization,” or @10,000 years, we get a different, very, perspective:
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full is-resized">
-<img src="/assets/img/2022/10/image-13.png" class="wp-image-993" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-13.png 568w, /assets/img/2022/10/image-13-300x213.png 300w" sizes="auto, (max-width: 666px) 100vw, 666px" width="666" height="474" />
-<figcaption>Source: Alley RB (2004) GISP2 Ice Core Temperature and Accumulation Data. IGBP PAGES/World Data Center for Paleoclimatology Data Contribution Series #2004-013. NOAA/NGDC Paleoclimatology Program, Boulder CO, USA. ftp://ftp.ncdc.noaa.gov/pub/data/paleo/icecore/greenland/summit/gisp2/iso-topes/gisp2_temp_accum_alley2000.txt; See<br />
-Wrightstone, Gregory, <em>Inconvenient Facts – The Science that Al Gore Doesn’t Want You to Know</em>, Silver Crown Productions LLC, 2017</figcaption>
-</figure>
-
-</div>
+![Ice core temperature chart from GISP2 paleoclimate data](/assets/img/2022/10/image-13.png "Source: Alley RB (2004) GISP2 Ice Core Temperature and Accumulation Data. IGBP PAGES/World Data Center for Paleoclimatology Data Contribution Series #2004-013. NOAA/NGDC Paleoclimatology Program, Boulder CO, USA. ftp://ftp.ncdc.noaa.gov/pub/data/paleo/icecore/greenland/summit/gisp2/iso-topes/gisp2_temp_accum_alley2000.txt; See Wrightstone, Gregory, *Inconvenient Facts – The Science that Al Gore Doesn’t Want You to Know*, Silver Crown Productions LLC, 2017")
 
 They probably had great skiing during the Maunder! Why? Well, it seems that the Sun took a long break and sunspot activity virtually disappeared, from fewer than 50 observations in the 1672-1699 period when “normally” as many as 40,000-50,000 would have been expected. \[Source:  John E. Beckman & Terence J. Mahoney (1998). [*The Maunder Minimum and Climate Change: Have Historical Records Aided Current Research?*](http://www.stsci.edu/stsci/meetings/lisa3/beckmanj.html). Library and Information Services in Astronomy III. ASP Conference Series. Vol. 153. Instituto de Astrofísica de Canarias, Tenerife: Astronomical Society of the Pacific.\]
 
@@ -222,7 +174,7 @@ They probably had great skiing during the Maunder! Why? Well, it seems that the 
 >
 > …Volcanic eruptions were responsible for the creation of the first crust on our planet about 4.6 billion years ago. This volcanic crust was subsequently modified by erosion, covered by sediments, folded and buckled by mountain-building, and transformed through metamorphism. The fact that processes such as crust formation occur on a grand scale day by day is a relatively new development in geology, springing from the second major controversy in the history of Earth science. 
 >
-> … To understand the origin of large composite volcanic massifs…volcanoes had to be viewed in their overall global tectonic framework.”<sup>v</sup>  *Hans-Ulrich Schminke*
+> … To understand the origin of large composite volcanic massifs…volcanoes had to be viewed in their overall global tectonic framework.”[^5]  *Hans-Ulrich Schminke*
 
 ***Summers with the Volcanoes:*** **Lassen Volcanic National Park, California**
 
@@ -232,9 +184,7 @@ Anyway, hanging out on our horses in the Park’s majestic 100,000 acre backcoun
 
 Waganupa is a lava dome volcano that last erupted in the 1914-1917 period. The area was designated a National Monument in 1907 by Theodore Roosevelt and then a National Park in 1916. The volcano arose on the northeastern slope of a much larger, Pleistocene era “stratovolcano,” Mount Tehama (possibly derived from the Wintun word for “high water” but also “salmon.”) Tehama was active @600,000-400,000 years ago; the larger area’s volcanic “complex” has been active for 3 million years. As depicted in the sketch of its height and breadth in the photo below, Tehama (its remaining western face is named “Brokeoff Mountain”; its eastern slope Mount Conrad) was a monster compared to its remnants. Tehama’s largest event is thought to have occured when it first exploded and then collapsed into itself, an event estimated to have released as much as ***50 times*** the energy of the 1980 Mt. Saint Helens event, the largest eruption in recorded U.S. history.
 
-<figure class="wp-block-image size-full">
-<img src="/assets/img/2022/10/image-2.png" class="wp-image-922" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-2.png 854w, /assets/img/2022/10/image-2-300x191.png 300w, /assets/img/2022/10/image-2-768x490.png 768w" sizes="auto, (max-width: 854px) 100vw, 854px" width="854" height="545" />
-</figure>
+![Volcanic eruption plume rising into the atmosphere](/assets/img/2022/10/image-2.png)
 
 By Keller, Lynn, K. – Lassen Volcanic National Park: geologic resources inventory report. Natural resources report NPS/NRSS/GRD/NRR – 2014/755, Public Domain, https://commons.wikimedia.org/w/index.php?curid=58963259
 
@@ -246,45 +196,27 @@ Volcanism lurks beneath and within the surfaces of our deep and wild natural wor
 
 Tracking volcanism, here are key trekker concepts scientists use:
 
-<span style="text-decoration: underline;">**Supervolcanoes**</span>: Super’s dot Earth’s surface in the 21<sup>st</sup> century: America’s Yellowstone Caldera, roughly 1200 square miles (3150 square kilometers…!) is the Earth’s largest.<sup>vi</sup>  And it is active, very, and in geologic time, recent, very. There are 6 known Super’s on Earth today, and three are in the Western U.S. (Yellowstone, east-central California’s Long Valley, and northern New Mexico’s Valles).\* \[\*Source: https://www.ranker.com/list/the-world_s-6-known-supervolcanoes/analise.dubner\] For example, here’s a map that shows how volcanologists have mapped out Yellowstone, below:
+<span style="text-decoration: underline;">**Supervolcanoes**</span>: Super’s dot Earth’s surface in the 21<sup>st</sup> century: America’s Yellowstone Caldera, roughly 1200 square miles (3150 square kilometers…!) is the Earth’s largest.[^6]  And it is active, very, and in geologic time, recent, very. There are 6 known Super’s on Earth today, and three are in the Western U.S. (Yellowstone, east-central California’s Long Valley, and northern New Mexico’s Valles).\* \[\*Source: https://www.ranker.com/list/the-world_s-6-known-supervolcanoes/analise.dubner\] For example, here’s a map that shows how volcanologists have mapped out Yellowstone, below:
 
-<figure class="wp-block-image size-large">
-<img src="/assets/img/2022/10/image-3-1024x819.png" class="wp-image-927" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-3-1024x819.png 1024w, /assets/img/2022/10/image-3-300x240.png 300w, /assets/img/2022/10/image-3-768x614.png 768w, /assets/img/2022/10/image-3.png 1275w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="819" />
-<figcaption><strong>(1)</strong> This 2013 publication by <a href="https://en.wikipedia.org/wiki/United_States">w:United States</a> <a href="https://en.wikipedia.org/wiki/National_Park_Service">w:National Park Service</a> at <a href="http://www.nps.gov/yell/planyourvisit/upload/RI_2013_geology.pdf">web posting</a> replaces previous <a href="https://en.wikipedia.org/wiki/USGS">w:USGS</a> map, <a href="https://commons.wikimedia.org/wiki/File:Yellowstone_Caldera_map2.jpg">File:Yellowstone Caldera map2.jpg</a>. The older diagram, <a href="https://commons.wikimedia.org/wiki/File:Yellowstone_Caldera_map2.jpg">File:Yellowstone Caldera map2.jpg</a>, is posted on-line as <a href="http://pubs.usgs.gov/fs/2005/3024/press-images/">“fig_03_yellowstone_map.jgp,” dated 14 March 14 2005</a>. Very similar map, but nevertheless some minor changes were made over the elapsed 8 years. Specifically, the northernmost “uncertain boundary” for the 1st caldera has been replaced. <strong>(2)</strong> Note that <a href="http://www.cr.nps.gov/history/online_books/geology/publications/bul/1347/sec3.htm">West Thumb Caldera</a> (<a href="https://geohack.toolforge.org/geohack.php?pagename=File:Yellowstone_Caldera_map2.JPG&amp;params=44_25_40_N_110_31_57_W_&amp;title=West+Thumb">44°25′40″N 110°31′57″W</a>) is not to be confused with <a href="http://www.nps.gov/yell/naturescience/geogrant.htm">West Thumb Geyser Basin</a> (<a href="https://geohack.toolforge.org/geohack.php?pagename=File:Yellowstone_Caldera_map2.JPG&amp;params=44_25_07_N_110_34_23_W_&amp;title=West+Thumb+Geyser+Basin">44°25′07″N 110°34′23″W</a>). Per the US <a href="https://en.wikipedia.org/wiki/National_Park_Service">NPS</a>, West Thumb Lake is itself a smaller caldera. See <em>Figure 22</em> at <a href="http://www.cr.nps.gov/history/online_books/geology/publications/bul/1347/sec3.htm">US NPS web site</a>. West Thumb Caldera forms West Thumb Lake, and West Thumb Geyser Basin lies on the western shore of West Thumb Lake. Source: <a href="https://en.wikipedia.org/wiki/US">w:US</a> <a href="https://en.wikipedia.org/wiki/National_Park_Service">NPS</a>. See also: <a href="https://en.wikipedia.org/wiki/Yellowstone_Lake#Pre-park_era_exploration">w:Yellowstone Lake#Pre-park era exploration</a> <a href="https://en.wikipedia.org/wiki/Yellowstone_Lake#Geology">w:Yellowstone Lake#Geology</a>,</figcaption>
-</figure>
+![Map of the Yellowstone Caldera and surrounding volcanic features](/assets/img/2022/10/image-3-1024x819.png "**(1)** This 2013 publication by [w:United States](https://en.wikipedia.org/wiki/United_States) [w:National Park Service](https://en.wikipedia.org/wiki/National_Park_Service) at [web posting](http://www.nps.gov/yell/planyourvisit/upload/RI_2013_geology.pdf) replaces previous [w:USGS](https://en.wikipedia.org/wiki/USGS) map, [File:Yellowstone Caldera map2.jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_Caldera_map2.jpg). The older diagram, [File:Yellowstone Caldera map2.jpg](https://commons.wikimedia.org/wiki/File:Yellowstone_Caldera_map2.jpg), is posted on-line as [“fig_03_yellowstone_map.jgp,” dated 14 March 14 2005](http://pubs.usgs.gov/fs/2005/3024/press-images/). Very similar map, but nevertheless some minor changes were made over the elapsed 8 years. Specifically, the northernmost “uncertain boundary” for the 1st caldera has been replaced. **(2)** Note that [West Thumb Caldera](http://www.cr.nps.gov/history/online_books/geology/publications/bul/1347/sec3.htm) ([44°25′40″N 110°31′57″W](https://geohack.toolforge.org/geohack.php?pagename=File:Yellowstone_Caldera_map2.JPG&amp;params=44_25_40_N_110_31_57_W_&amp;title=West+Thumb)) is not to be confused with [West Thumb Geyser Basin](http://www.nps.gov/yell/naturescience/geogrant.htm) ([44°25′07″N 110°34′23″W](https://geohack.toolforge.org/geohack.php?pagename=File:Yellowstone_Caldera_map2.JPG&amp;params=44_25_07_N_110_34_23_W_&amp;title=West+Thumb+Geyser+Basin)). Per the US [NPS](https://en.wikipedia.org/wiki/National_Park_Service), West Thumb Lake is itself a smaller caldera. See *Figure 22* at [US NPS web site](http://www.cr.nps.gov/history/online_books/geology/publications/bul/1347/sec3.htm). West Thumb Caldera forms West Thumb Lake, and West Thumb Geyser Basin lies on the western shore of West Thumb Lake. Source: [w:US](https://en.wikipedia.org/wiki/US) [NPS](https://en.wikipedia.org/wiki/National_Park_Service). See also: [w:Yellowstone Lake#Pre-park era exploration](https://en.wikipedia.org/wiki/Yellowstone_Lake#Pre-park_era_exploration) [w:Yellowstone Lake#Geology](https://en.wikipedia.org/wiki/Yellowstone_Lake#Geology),")
 
-<span style="text-decoration: underline;">**Plate tectonics**</span>: These are processes and properties that dominate the Earth’s crust and provide a methodology for understanding the forces and causes of earthquakes and volcanic “belts” that are active along the plates’ collision borders (e.g., the “Pacific Ring of Fire,” of the Earth’s tectonic plates.)<sup>vii</sup> 
+<span style="text-decoration: underline;">**Plate tectonics**</span>: These are processes and properties that dominate the Earth’s crust and provide a methodology for understanding the forces and causes of earthquakes and volcanic “belts” that are active along the plates’ collision borders (e.g., the “Pacific Ring of Fire,” of the Earth’s tectonic plates.)[^7] 
 
-- <span style="text-decoration: underline;">Supervolcanic </span>eruptions appear to date to 466 million years BP (Before the Present), minimally, since evidence disappears as it is absorbed in the natural processes of tectonic activity.<sup>viii</sup> 
+- <span style="text-decoration: underline;">Supervolcanic </span>eruptions appear to date to 466 million years BP (Before the Present), minimally, since evidence disappears as it is absorbed in the natural processes of tectonic activity.[^8] 
 
-<!-- -->
-
-- <span style="text-decoration: underline;">Super-eruptions</span> may trigger catastrophic “global volcanic winters”: volcanic ash and sulfuric acid ejected into Earth’s stratosphere may reduce global temperatures causing vegetation and agriculture failure leading to famines, e.g., Iceland’s 1159 BCE Hekla 3 eruption may have contributed to late Bronze Age collapse in the Eastern Mediterranean.<sup>ix</sup> 
-
-<!-- -->
+- <span style="text-decoration: underline;">Super-eruptions</span> may trigger catastrophic “global volcanic winters”: volcanic ash and sulfuric acid ejected into Earth’s stratosphere may reduce global temperatures causing vegetation and agriculture failure leading to famines, e.g., Iceland’s 1159 BCE Hekla 3 eruption may have contributed to late Bronze Age collapse in the Eastern Mediterranean.[^9] 
 
 - <span style="text-decoration: underline;">Volcanic Explosivity Index</span> (“VEI”) Volcanologists have evidence of @40 VEI-8 magnitude eruptions within the last 132 million years, and 10 VEI-7 eruptions in the last 11,700 years (period of human civilization).
 
 **Volcanic Explosivity Index (“VEI”) **
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/06/496px-VEIfigure_en.svg_.png" class="wp-image-489" loading="lazy" decoding="async" srcset="/assets/img/2022/06/496px-VEIfigure_en.svg_.png 496w, /assets/img/2022/06/496px-VEIfigure_en.svg_-248x300.png 248w" sizes="auto, (max-width: 496px) 100vw, 496px" width="496" height="600" />
-<figcaption>https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg</figcaption>
-</figure>
-
-</div>
+![Volcanic Explosivity Index diagram comparing eruption magnitudes](/assets/img/2022/06/496px-VEIfigure_en.svg_.png "https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg")
 
 OBSERVATIONS: 
 
 - Plate tectonics provides the “geo-context” for the increasingly complex, technology- and supply-chain driven, and more vulnerable(!), “global economy.” 
 
-<!-- -->
-
 - The Earth’s ecosystem, and the 21<sup>st</sup> century’s 8 billion human inhabitants, “floats” atop the Earth’s tectonic plates. Global civilization has yet to take seriously the presence of volcanoes in our midst and how we might survive their next great disruption of Earth’s eco-life forms.
-
-<!-- -->
 
 - At this juncture it appears difficult for science to “predict” anything more than very near-term volcanic activity – Yellowstone’s next event is “thought” to be hundreds or possibly thousands of years “out.” 
 
@@ -292,10 +224,7 @@ OBSERVATIONS: 
 
 Energy, ice and fire <span style="font-size: revert; color: initial;">are what we “see” in the visible light spectrum. Actually, though, darkness is the Universe’s most pervasive aesthetic reality. Light, it appears, is the exception. </span>
 
-<figure class="wp-block-image size-full">
-<img src="/assets/img/2022/10/image-4.png" class="wp-image-935" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-4.png 1024w, /assets/img/2022/10/image-4-300x198.png 300w, /assets/img/2022/10/image-4-768x506.png 768w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="675" />
-<figcaption>Apollo Photo: Earth from the Moon; iStock 1313489780</figcaption>
-</figure>
+![Apollo-style view of Earth from the Moon](/assets/img/2022/10/image-4.png "Apollo Photo: Earth from the Moon; iStock 1313489780")
 
 The Apollo missions captured some of the first images of the Earth from the Moon. What do we see? Most will notice the “Blue Earth” suspended in “space.” Just as amazing is the “background” – the vast, incommensurable reach of the universe in which the Earth lives. Darkness.
 
@@ -305,7 +234,7 @@ Wild, universal darkness is, it seems, a “**dark fullness**.” A residual. *W
 
 ***<span class="uppercase">“Natural” to “Hyper-Natural” (Homo sapien sapien) EVOLUTION </span>***
 
-> “For most of our own evolutionary history our lineage was no different from any other. Our ancestors were among those…that survived and reproduced. Over billions of generations, \[their\] genomes accumulated mutations and our lineage adapted. Climates changed, habitats shifted, niches emerged and disappeared. Our lineage became animals, then mammals, then primates, then apes…***then our ancestors figured out how to break the rules.*** They learned to work together to overrule chance, to help others rather than allow those less fit among them to die. They learned to fashion their surroundings rather than be changed by them. ***They learned to direct evolution***—to determine both their own evolutionary trajectories and those of the species with which they interacted rather than be subject to its whims. And while paleoanthropologists still don’t fully understand where or when or how this happened, ***this is how we became different, unquestionably, from every other species that lives or has ever lived on Earth. *** ***This is what it means to be human****.*”<sup>xi</sup>  
+> “For most of our own evolutionary history our lineage was no different from any other. Our ancestors were among those…that survived and reproduced. Over billions of generations, \[their\] genomes accumulated mutations and our lineage adapted. Climates changed, habitats shifted, niches emerged and disappeared. Our lineage became animals, then mammals, then primates, then apes…***then our ancestors figured out how to break the rules.*** They learned to work together to overrule chance, to help others rather than allow those less fit among them to die. They learned to fashion their surroundings rather than be changed by them. ***They learned to direct evolution***—to determine both their own evolutionary trajectories and those of the species with which they interacted rather than be subject to its whims. And while paleoanthropologists still don’t fully understand where or when or how this happened, ***this is how we became different, unquestionably, from every other species that lives or has ever lived on Earth. *** ***This is what it means to be human.***”[^11]  
 >
 > Beth Shapiro
 
@@ -321,14 +250,7 @@ Once we figured something out it could be remembered and passed down to rising g
 
 ## “**Human”…the “*hyper*-natural”**: 
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full is-resized">
-<img src="/assets/img/2022/11/image.png" class="wp-image-1078" loading="lazy" decoding="async" srcset="/assets/img/2022/11/image.png 724w, /assets/img/2022/11/image-300x160.png 300w" sizes="auto, (max-width: 625px) 100vw, 625px" width="625" height="333" />
-<figcaption><a href="https://commons.wikimedia.org/wiki/File:Nativo_do_Novo_Mundo_lan%C3%A7ando_flecha_com_o_propulsor_ou_est%C3%B3lica.jpg" data-type="URL" data-id="https://commons.wikimedia.org/wiki/File:Nativo_do_Novo_Mundo_lan%C3%A7ando_flecha_com_o_propulsor_ou_est%C3%B3lica.jpg">https://commons.wikimedia.org/wiki/File:Nativo_do_Novo_Mundo_lan%C3%A7ando_flecha_com_o_propulsor_ou_est%C3%B3lica.jpg</a></figcaption>
-</figure>
-
-</div>
+![Indigenous hunter using an atlatl to throw a spear](/assets/img/2022/11/image.png "[https://commons.wikimedia.org/wiki/File:Nativo_do_Novo_Mundo_lan%C3%A7ando_flecha_com_o_propulsor_ou_est%C3%B3lica.jpg](https://commons.wikimedia.org/wiki/File:Nativo_do_Novo_Mundo_lan%C3%A7ando_flecha_com_o_propulsor_ou_est%C3%B3lica.jpg)")
 
 Above is a sketch of an atlatl thrower, a kind of precursor to a modern Jai alai player or, possibly, an American football “quarterback.” Except that here, the spear is aimed *at* the pig whereas for, say Joe Namath or Joe Montana, the spear *is* the pig, or rather the “pigskin.”
 
@@ -340,24 +262,19 @@ The “nature” game and the human game have, indeed, changed, and “things”
 
 Human evolution is “natural” but with a twist, it’s now *hyper-natural evolution*. It’s now intelligence-innovation driven adaptation and growth (sudden, accelerated, *super*-biological) versus biology alone (mutation, natural selection). The atlatl hunter and his cohorts set the stage, the new orders of evolution that emerge spontaneously from their trek and trace, are set in play in G1.0. These are the game-changing drivers that will track all of future human history. 
 
-The spontaneous wild orders of human evolution emerge in G1.0: ***Ecology’s*** natural “given” order finds us gradually co-habitating (loving, caring, protecting, fighting, competing, reproducing) in the forests and savannahs, and give rise to ***demographic orders***; over just a few million years nature gradually hands down increasingly upright, vision-empowered postures, hand’s-free bipedal motion, and consequently ever larger brains, and now we start to build on nature’s own teamwork-aided hunting skills (we’re not unlike other species who work and hunt in teams – witness a wolf or coyote or magpie kill – we just took it to new levels); and so to compete with these other critters, we come up with new stuff they don’t have, that is, very clever and ***artificial te******chnologies,*** and we start to *use* fire instead of run from it; we get better, we learn to not just kill but to *over*-kill, and so produce ***economies of excess**;* but then, wait (!), now we have to figure out how how to manage “that!,” all that stuff, and so we start to think ahead, to turn to the more clever and wizened in our clan, we have to come up with ***governance***.
+The spontaneous wild orders of human evolution emerge in G1.0: ***Ecology’s*** natural “given” order finds us gradually co-habitating (loving, caring, protecting, fighting, competing, reproducing) in the forests and savannahs, and give rise to ***demographic orders***; over just a few million years nature gradually hands down increasingly upright, vision-empowered postures, hand’s-free bipedal motion, and consequently ever larger brains, and now we start to build on nature’s own teamwork-aided hunting skills (we’re not unlike other species who work and hunt in teams – witness a wolf or coyote or magpie kill – we just took it to new levels); and so to compete with these other critters, we come up with new stuff they don’t have, that is, very clever and ***artificial technologies***, and we start to *use* fire instead of run from it; we get better, we learn to not just kill but to *over*-kill, and so produce ***economies of excess***; but then, wait (!), now we have to figure out how how to manage “that!,” all that stuff, and so we start to think ahead, to turn to the more clever and wizened in our clan, we have to come up with ***governance***.
 
 So we can look back with our really cool and ingenious iPhones, we can send distant photos from our spaceships as we fly to the Moon or Mars or beyond, and we can might think we can condescend and brand these early folk as “primitives.” The fact is, however, that the essence and requisite order of everything we are today begins, it gets hands and feet and legs and most decisively, brains(!), in G1.0. It took time, trial and error, lots. Two steps forward, then 1 back, or two, but it was building, accumulating, nonetheless. If we’re gauging tools, well, maybe it takes 1-3 million years. If we’re talking fire maybe we figure that out a million years ago. (See the timeline, below.)
 
 The spear-point of our short human history points to the fact that this human evolution thing is utterly ***cumulative*** – it builds and gets a leg up always from those who trekked and bushwhacked the wild before us. G2.0’s “civilization” is not conceivable, it cannot itself emerge, without all these earliest of peoples eking out and rising above their, and our, contiguous path out of the original wilderness. Viewed wholistically, in spite of all our 21st century marvels and magics, what happened in G1.0, say 1-2 million years to 10,000 years ago, represents the most astonishing transformation in nature’s own history, that is, the transformation from a purely biologic driven nature to now a ***hyper-natural*** and ***innovation-intelligence-logic*** driven nature.
 
-<figure class="wp-block-image size-full is-resized">
-<img src="/assets/img/2022/11/Cairn-Image-iStock-953627974.jpg" class="wp-image-1083" loading="lazy" decoding="async" srcset="/assets/img/2022/11/Cairn-Image-iStock-953627974.jpg 481w, /assets/img/2022/11/Cairn-Image-iStock-953627974-199x300.jpg 199w" sizes="auto, (max-width: 31px) 100vw, 31px" width="31" height="47" />
-<figcaption>Cairn Note: We’re not equatng “cumulative” with “progress” here. That’s another social science, or philosophical, even ideological query. Whatever human “progress” may be, it can be seen as maximally creative and, at the same time, wildly destructive – the 20th century leaves us smack in the void of that question: “<em>The 20th century, then, endured imperialism, communism, and nationalism. It saw the Boer War, the Great War, the Armenian genocide, the Russian revolution, the Soviet Gulag and the Holodomor, the Second World War and the Holocaust, the deployment of atomic weapons, the wars in Korea and Vietnam, the greatly misnamed Great Leap Forward, the killing fields of Kampuchea, the bloody genocide in Rwanda, the Yugoslav Civil War, and more. After all that slaughter and suffering, humanity still entered the present century living longer and healthier lives and being better fed, better educated, more equal, and more free. Given all that, how should we think about progress?</em>” (Source: Tupy, Marian L.; Pooley, Gale L.. Superabundance, 2022, p. 68, Cato Institute. Kindle Edition.).] At this juncture, we <em>are</em> saying that all the stuff we do and use and take for granted today, our jet engines and silicon devices, all our tools and techs, including our governance strategies, are built on what even Sir Issac Newton recognized as a kind of grand, accruing and collective “pyramid,” a kind of chassis, of innovation and knowledge. We did name ourselves, afterall, <em>Homo sapien</em>, or “wise creatures.”</figcaption>
-</figure>
+![Stone cairn note marker for cumulative human learning](/assets/img/2022/11/Cairn-Image-iStock-953627974.jpg "Cairn Note: We’re not equatng “cumulative” with “progress” here. That’s another social science, or philosophical, even ideological query. Whatever human “progress” may be, it can be seen as maximally creative and, at the same time, wildly destructive – the 20th century leaves us smack in the void of that question: “*The 20th century, then, endured imperialism, communism, and nationalism. It saw the Boer War, the Great War, the Armenian genocide, the Russian revolution, the Soviet Gulag and the Holodomor, the Second World War and the Holocaust, the deployment of atomic weapons, the wars in Korea and Vietnam, the greatly misnamed Great Leap Forward, the killing fields of Kampuchea, the bloody genocide in Rwanda, the Yugoslav Civil War, and more. After all that slaughter and suffering, humanity still entered the present century living longer and healthier lives and being better fed, better educated, more equal, and more free. Given all that, how should we think about progress?*” (Source: Tupy, Marian L.; Pooley, Gale L.. Superabundance, 2022, p. 68, Cato Institute. Kindle Edition.).] At this juncture, we *are* saying that all the stuff we do and use and take for granted today, our jet engines and silicon devices, all our tools and techs, including our governance strategies, are built on what even Sir Issac Newton recognized as a kind of grand, accruing and collective “pyramid,” a kind of chassis, of innovation and knowledge. We did name ourselves, afterall, *Homo sapien*, or “wise creatures.”")
 
 G1.0 globalization occurs as Homo sapiens are thought to have spread over the Earth’s entire land mass. And as we did we either absorbed trace DNA of other genus Homo players (including Homo antecessor, Homo erectus, Homo rhodesiensis, Homo neanderthalensis) or we eliminated them from the field.
 
 **Moving Out – *Homo Sapien goes global*…from “deep” Africa 200,000 years ago to the present.**
 
-<figure class="wp-block-image size-large">
-<img src="/assets/img/2022/10/image-1024x497.png" class="wp-image-906" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-1024x497.png 1024w, /assets/img/2022/10/image-300x145.png 300w, /assets/img/2022/10/image-768x372.png 768w, /assets/img/2022/10/image-1536x745.png 1536w, /assets/img/2022/10/image.png 1920w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="497" />
-</figure>
+![Map of early human migrations from Africa across the world](/assets/img/2022/10/image-1024x497.png)
 
 Map of early human migations based onthe Out of Africa theory; figures are in thousands of years ago (kya). Source pubs.usgs.gov; https://en.wikipedia.org/wiki/Settlement_of_the_Americas#/media/File:Early_migrations_mercator.svg
 
@@ -369,62 +286,26 @@ Map of early human migations based onthe Out of Africa theory; figures are in th
 
 - “Modern” human evolution continues to emerge and manifest its “wild,” “hyper”-nature. 
 
-<!-- -->
-
 -  So-called “civilization” functions like a **black box** – that is, we can imagine and estimate/measure what goes into the equation (Ecology+Demographics+Tech+Economy+Culture) and, likewise, we can observe, measure, debate and haggle over, what emerges from the black box, yet the internal, super-“inter-variability” of the drivers at play remain unpredictable, some would say “stochastic,” that is, akin to predicting the flight of the morning dove or hawk, they resist precise measure or complete knowledge, or even, some would claim, “decidability” because the outcome is always and fully “in play,” changing moment to moment, and so, at the margin, vulnerable to gray (“known unknowns”) and black (“unknown unknowns”) swans. 
 
-<!-- -->
-
 - The human capacity to govern struggles to keep up, to pay attention to and respond to feedback loops, it sits incessantly vulnerable to human frailties (vanity, greed, power ambitions, competition). Modern, hyper-globalizing evolution is further vulnerable to *asymmetric growth and competition* between nations with lesser or greater (“asymmetrically” competing) states of technical and economic development.  Human governance responses are often too slow or late, awkward, often “grid-locked,” and, at the extreme, catastrophic. 
-
-<!-- -->
 
 -  Vitally, the “wild” black box equation has now ***SCALED*** – in the depths of the previous ice ages, or in the aftermaths of ancient global volcanic winters, the human tribe is thought to have dwindled to just thousands of souls. Yet now, under these same natural threats, along with those new threats manifesting in the current political-cultural economy (nuclear war, fiscal debt, hyper-urbanization), Earth supports 7.5 billion human members – in spite of, or as a result of, our clever technologies, the wild Earth and, more so, our own “wildness,” make our endurance in this obscure corner of the universe more fragile, vulnerable, than ever. 
 
 <span style="text-decoration: underline;">**Time-Line of the Universe/Solar/Earth/Bios *Homo sapien sapien (“BYA”-billion / “MYA”-million; “TYA”- thousands years ago)*: ** </span>
 
-- 14 billion years BP (“Before the Present”): Present observable universe “came into existence” in a singular “Big Bang” event, i.e., an “explosion” which “ejected” all the matter (visible as well as “dark” matter), and marked the “…beginning of space, time, matter, energy…the Universe.”<sup>xiv</sup> 
-
-<!-- -->
-
 - 4.55 billion years BP: Formation of planet Earth; 4.5 billion years BP Moon forms. 
-
-<!-- -->
-
-- 4 billion years BP: First life on Earth; 3.2 billion years BP Photosynthesis.   
-
-<!-- -->
 
 - 2.3 billion years BP: Major increase in atmospheric oxygen; first glaciation. 
 
-<!-- -->
-
 - 2.3 billion years BP: Milankovitch Cycle glaciations (Eccentricity-Obliquity-Precession of Earth’s solar orbit). 
 
-<!-- -->
-
-- 466 million years BP: Brook Formation largest volcanic event known (2-12K cubic kilometers; 2-12 times larger than the Yellowstone’s eruption 640 thousand years BP).  
-
-<!-- -->
-
-- 380 million years BP: First vertebrates. 
-
-<!-- -->
-
 - 230-66 million years BP: Dinosaurs. 
-
-<!-- -->
-
-- 85 million years BP: Primates. 
-
-<!-- -->
 
 - Chicxulub meteroite event strikes Northern Yucatan Peninsula in modern Mexico; global winter, and likely extinction of the dinosaurs.
 - 2.4 million years BP to Present: Global volcanic winters – Yellowstone, U.S., erupts every 600k years; 100 times greater than the 1980 Mt. Saint Helen’s event.  
 
-<!-- -->
-
-- 3-4 million years BP: Genus Homo & finally *homo sapien sapien* emerges (.00066% of Earth history; @1 min. of a 24 hr. day<sup>1</sup>). 
+- 3-4 million years BP: Genus Homo & finally *homo sapien sapien* emerges (.00066% of Earth history; @1 min. of a 24 hr. day). 
 
 <div class="wp-block-group">
 
@@ -437,37 +318,29 @@ Map of early human migations based onthe Out of Africa theory; figures are in th
 - Genus Homo and finally, Homo sapien:
   - 3.4 million years BP: Australopithecus; unshaped tools;  
 
-  <!-- -->
-
   - 2.5 million years BP: Oldowan tools. 
   - 2.3 million years BP: Genus Homo species, Kenya. 
   - 1.8 million yars BP: Archeulean tools; Eurasian Migration. 
 
-  <!-- -->
-
   - 1.1 million years BP: Use of Fire. 
   - 0.6 million years BPO: Homo heidelbergensis in Europe, Africa. 
   - 320-300 thoiusand years BP: Homo sapien; “culture” appears in funeral rituals; long-distance trade (Olorgesailie). 
-  - 200 thousand years BP: Genus Homo globalization over planet; Neanderthalensis; Mousterian tools. 
+
   - 120-100 thousand years BP: Possible use of symbols; earliest structures. 
   - 95-20 thousand years BP: Laurentide Ice Sheet covers Canada; Great Lakes carved; Greenland ice shelf a modern Laurentide remnant. 
-  - 75 thousand years BP: Toba Volcano eruption; global population declines to as few as 15-30,000 individuals. 
+
   - 70-32 thousand years BP: Cave art (Blombos Cave; Chauvet Caves); Flute music (Europe); Sculpture (Aurignacian). 
-  - 40 thousand years BP: Human settlement (Australia). 
+
   - 30-29 thousand years BP: Atlatl (advanced weaponry); cooking ovens. 
   - 14-12 thousand years BP: Oldest evidence of warfare; domestication of pigs, dogs, sheep. 
   - 13-10 thousand years BP: Last glacial maximum period; abrupt global warming. 
   - 9-7 thousand years BP: Neolithic “civilization,” 1<sup>st</sup> Agricultural Revolution; (3% of homo sapien history). 
-  - 3 thousand years BP: Writing, written history (Mexico; Egypt).<sup>xv</sup> 
 
 ## *Human “Hyper-Natural”* *Culture – Science, Art, Myth, and Faith*
 
 As we opined above about the atlal-thrower, ***G1.0*** raises the question:  *What is “nature” after human gets hold of it*?  At what point, as many critics of humanity worry and ponder, did we become “un”-natural? When we began to stand upright, altering our originally horizontal spinal architecture?  When we first lit the fire or intentionally burned forest brush scathes to clear hunting lanes? When we carved the first spear or arrow?  When we symbiotically coerced and then domesticated and exploited the wild canine?   
 
-<figure class="wp-block-image size-full">
-<img src="/assets/img/2022/10/image-14.png" class="wp-image-1017" loading="lazy" decoding="async" srcset="/assets/img/2022/10/image-14.png 791w, /assets/img/2022/10/image-14-300x220.png 300w, /assets/img/2022/10/image-14-768x564.png 768w" sizes="auto, (max-width: 791px) 100vw, 791px" width="791" height="581" />
-<figcaption>Altamira Cave, Spain; earliest painting date to the Upper Paleolithic ~36,000 years ago;  Source: iStock, Jesus De Fuensanta, IStock Photo ID 1171354569, 9-9-2019.</figcaption>
-</figure>
+![Altamira Cave painting in Spain dating to the Upper Paleolithic](/assets/img/2022/10/image-14.png "Altamira Cave, Spain; earliest painting date to the Upper Paleolithic ~36,000 years ago; Source: iStock, Jesus De Fuensanta, IStock Photo ID 1171354569, 9-9-2019.")
 
 Or rather, did ***G1.0*** humans, with a radically new dexterous grasp and over-charged intelligence – *both “gifts” of nature herself* – simply  extend and embolden nature, and by force of will trigger a new set of (unpredictable) consequences already given in nature’s own DNA?  How do we explain how human nature is unnatural?  If so, when in the evolutionary record did we become unnatural? Or are we nature’s own consequence – perhaps we could say her “unintended consequence?”  *Homo survivalist?*
 
@@ -525,10 +398,7 @@ What if we moderns live in this same “ectasis of the fire” – when we gathe
 
 ***WG*** will track this ecstasy throughout its account of globalization, but here’s an early takeaway. It seems that, as we collect and study the trace evidences of our ancient ancestors, what emerges is how they lived in a “***<u>cosmic circumstance</u>***” – that is, how they experienced and began to tell the story of their lives in the natural “cosmos” or “world.” Or more to the spear-point, how they lived on the very sharp and bloody and ecstatically mortal *edges of survival*? Very simply, their “stance” (how they found themselves “standing”) surrounded (“circum”) by a natural world (“cosmos”). This all emphatically screams the “wild”…and, again, it’s painted elegantly in their cave-art. 
 
-<figure class="wp-block-image size-large">
-<img src="/assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-1024x681.jpg" class="wp-image-1023" loading="lazy" decoding="async" srcset="/assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-1024x681.jpg 1024w, /assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-300x199.jpg 300w, /assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-768x511.jpg 768w, /assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-360x240.jpg 360w, /assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137.jpg 1256w" sizes="auto, (max-width: 1024px) 100vw, 1024px" width="1024" height="681" />
-<figcaption>Rock art by the San People at Giants Castle in the Drakensberg, South Africa; iStock-153956137; the Drakensberg yields 35,000-40,000 works of San rock art, the world’s largest, yet because of the types of materials used they are difficlut to date, though other anthropological evidence indicates the San people existed in the Drakensberg at least 40,000 years BP. Source: Wikipedia: https://en.wikipedia.org/wiki/Drakensberg</figcaption>
-</figure>
+![Rock art by the San People at Giants Castle in the Drakensberg, South Africa](/assets/img/2022/10/Rock-Art-by-the-San-People-at-Giants-Castle-in-Drakensberg-iStock-153956137-1024x681.jpg "Rock art by the San People at Giants Castle in the Drakensberg, South Africa; iStock-153956137; the Drakensberg yields 35,000-40,000 works of San rock art, the world’s largest, yet because of the types of materials used they are difficlut to date, though other anthropological evidence indicates the San people existed in the Drakensberg at least 40,000 years BP. Source: Wikipedia: https://en.wikipedia.org/wiki/Drakensberg")
 
 ------------------------------------------------------------------------
 
@@ -556,40 +426,18 @@ So, to recap G1.0, here’s a summary of these five factors or energies and how 
 
 ***Economy*: First we produced, then we *OVER*-produced. We went out and “got” more than we needed for the moment. Then we stored and reserved it, we in fact created the first “virtualized value” (“capital”), the “residual” of our production. Excess reserves gave us a naturally occurring “excess” and so consequently two new factors: first, more time to think and plan how to store the stuff (and yes(!), more time to make love and art and culture!), and also, it drew in a new set of problems (families, fueds, crimes and misdemeanors between all the clan folks) to manage, or what we now call *governance.***
 
-***Governance*****: The equation above – *the eco-demo-tech-econ thing* – is utterly wild, it’s a “black box” order. Governance, understandably, must then represent the incredible assumption that this wild box can be “managed,” at all. More incredibly, no doubt to do it, to govern that is, means that whoever is governing must to some degree buy into the expectation (or illusion) that the wild can, in fact, be governed. G1.0 governance had not scaled, gotten large, yet. But the foundation had been laid for the coming of big governance in G2.0, the net phase of the wild story.**
-
-1 Huber, Peter W; Mills, Mark P., The Bottomless Well, – The Twilight of Fuel, the Virtue of Waste, and Why We Will Never Run Out of Energy, New York: Basic Books, 2005, pp. 174-175.
-
-2 Huber, Peter W; Mills, Mark P., IBID, p. 10.
-
-3 Carter, Robert M., Climate: The Counter Consensus – A Paleoclimatologist Speaks, London, Stacey International, 2010, pp. 40-41.
-
-4 WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons; WoudloperDerivative work: Hardwigg, Public domain, via Wikimedia Commons.
-
-5 Schminke, Hans-Ulrich, Volcanism, Springer-Verlag Berlin Heidelberg, 2004, pp. 5-7.
-
-6 Source: https://en.wikipedia.org/wiki/Supervolcano.
-
-7 Source: https://en.wikipedia.org/wiki/Tectonics.
-
-8 Source: https://en.wikipedia.org/wiki/Supervolcano .
-
-9 Source: https://en.wikipedia.org/wiki/Volcanic_winter .
-
-10 chris 論, Public domain, via Wikimedia Commons; https://commons.wikimedia.org/wiki/File:VEIfigure_en.svg
-
-11 Shapiro, Beth, Life as We Made It – How 50,000 Years of Human Innovation Refined-and Redefined-Nature, New York: Basic Books, 2021, pp. 52-53; author’s emphasis.
-
-12 https://en.wikipedia.org/wiki/Human_evolution.
-
-13 Source: Wikipedia; Sebastião da Silva Vieira – Livro de minha autoria: CAVALCANTE, Messias S. Comidas dos nativos do Novo
-
-Mundo. Barueri, São Paulo. Sá. 2014, p. 403, Nativo do Novo Mundo lançando flecha como propulsor ou estólica; Note: The Wikipedia Foundation confirms that the copyright holder has approved use of this image, permission archive reference \#201409191001051.
-
-14 https://www.thefreedictionary.com/big+bang
-
-15 Wikipedia: http://www.handprint.com/LS/ANC/evol.html Version 10.14
+***Governance***: The equation above – *the eco-demo-tech-econ thing* – is utterly wild, it’s a “black box” order. Governance, understandably, must then represent the incredible assumption that this wild box can be “managed,” at all. More incredibly, no doubt to do it, to govern that is, means that whoever is governing must to some degree buy into the expectation (or illusion) that the wild can, in fact, be governed. G1.0 governance had not scaled, gotten large, yet. But the foundation had been laid for the coming of big governance in G2.0, the net phase of the wild story.**
 
 </div>
 
 </div>
+
+## Footnotes
+
+[^1]: Huber, Peter W; Mills, Mark P., *The Bottomless Well, – The Twilight of Fuel, the Virtue of Waste, and Why We Will Never Run Out of Energy*, New York: Basic Books, 2005, pp. 174-175.
+[^5]: Schminke, Hans-Ulrich, *Volcanism*, Springer-Verlag Berlin Heidelberg, 2004, pp. 5-7.
+[^6]: Source: <https://en.wikipedia.org/wiki/Supervolcano>.
+[^7]: Source: <https://en.wikipedia.org/wiki/Tectonics>.
+[^8]: Source: <https://en.wikipedia.org/wiki/Supervolcano>.
+[^9]: Source: <https://en.wikipedia.org/wiki/Volcanic_winter>.
+[^11]: Shapiro, Beth, *Life as We Made It – How 50,000 Years of Human Innovation Refined-and Redefined-Nature*, New York: Basic Books, 2021, pp. 52-53; author's emphasis.

@@ -89,7 +89,7 @@
       {% endif %}
     {% endfor %}
   </nav>
-  <a class="button button--small site-header__cta" href="https://wildglobalization.com/" rel="noopener noreferrer">Buy Now</a>
+  <a class="button button--small site-header__cta" href="{{ navigation.button.href }}" rel="noopener noreferrer" target="_blank">{{ navigation.button.label }}</a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
     <span></span>
     <span></span>
@@ -127,7 +127,7 @@
     <div>
       <h2>{{ footer.navigateTitle }}</h2>
       <ul>
-        {% for item in navigation.pages %}
+        {% for item in footer.navigate %}
           <li>
             <a href="{{ item.href }}">{{ item.label }}</a>
             {% if item.children %}
@@ -142,15 +142,26 @@
       </ul>
     </div>
     <div>
-      <h2>{{ footer.fiveForcesTitle }}</h2>
+      <h2>{{ footer.ForcesTitle }}</h2>
       <ul>
-        {% for force in footer.fiveForces %}
+        {% for force in footer.Forces %}
           <li><a href="{{ force.href }}">{{ force.label }}</a></li>
         {% endfor %}
       </ul>
     </div>
+    <div>
+      <h2>{{ footer.goingWildTitle }}</h2>
+      <ul>
+        {% for item in footer.goingWild %}
+          <li><a href="{{ item.href }}">{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
   </div>
-  <p class="footer-bottom">&copy; {{ currentYear }} {{ footer.copyright.owner }}. {{ footer.copyright.rights }}</p>
+  <div class="footer-bottom">
+    <p>&copy; {{ buildDate | dateYear }} {{ footer.copyright.owner }}. {{ footer.copyright.rights }}</p>
+    <p>Built with <a href="https://11ty.dev" rel="noopener noreferrer">11ty v{{ eleventy.version }}</a></p>
+  </div>
 </footer>
 	</body>
 </html>

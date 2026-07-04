@@ -5,23 +5,28 @@ export default {
 		{ label: 'The Author', href: '#author' },
 		{ label: 'Blog', href: '/blog/' },
 		{
-			label: 'Pages',
-			href: '/pages/',
+			label: 'Wild Globalization',
+			href: '#',
 			children: [
-				{ label: 'Welcome', href: '/pages/welcome/' },
-				{ label: 'Opening Act', href: '/pages/opening-act/' },
-				{ label: 'Wild Globalization 1.0', href: '/pages/wild-globalization-1-0/' },
-				{ label: 'Wild Globalization 2.0', href: '/pages/wild-globalization-2-0/' },
-				{ label: 'Wild Ecology', href: '/pages/wild-ecology/' },
-				{ label: 'Wild Sex & Culture', href: '/pages/wild-sex-culture/' },
-				{ label: 'Wild Tech', href: '/pages/wild-tech/' },
-				{ label: 'Wild Economy', href: '/pages/wild-economy/' },
-				{ label: 'Wild Governance', href: '/pages/wild-governance/' },
-				{ label: 'Hints', href: '/pages/hints/' },
-				{ label: 'About the Author', href: '/pages/about-the-author/' }
+				{ label: 'Welcome', href: '/welcome/' },
+				{ label: 'Opening Act', href: '/opening-act/' },
+				{ label: 'Wild Globalization 1.0', href: '/wild-globalization-1-0/' },
+				{ label: 'Wild Globalization 2.0', href: '/wild-globalization-2-0/' },
+				{ label: 'Hints', href: '/hints/' },
+				{ label: 'About the Author', href: '/about-the-author/' }
 			]
 		},
-		{ label: 'Timeline', href: '/timeline/' },
-		{ label: 'Archive', href: '/archive/' }
+		{
+			label: 'Six Forces',
+			href: '#',
+			children: [
+				{ label: 'Wild Ecology', href: '/wild-ecology/' },
+				{ label: 'Wild Sex & Culture', href: '/wild-sex-culture/' },
+				{ label: 'Wild Tech', href: '/wild-tech/' },
+				{ label: 'Wild Economy', href: '/wild-economy/' },
+				{ label: 'Wild Governance', href: '/wild-governance/' }
+			]
+		},
+		{ label: 'Timeline', href: '/timeline/' }
 	]
 };

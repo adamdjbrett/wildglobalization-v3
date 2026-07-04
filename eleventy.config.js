@@ -4,8 +4,10 @@ import markdownIt from 'markdown-it';
 import markdownItAnchor from "markdown-it-anchor";
 import markdownItAttrs from "markdown-it-attrs";
 import markdownItFootnote from "markdown-it-footnote";
+import markdownItImageFigures from "markdown-it-image-figures";
 import pluginTOC from 'eleventy-plugin-toc';
 import { IdAttributePlugin } from '@11ty/eleventy'; 
+import { eleventyImageTransformPlugin } from '@11ty/eleventy-img';
 import { execSync } from 'child_process';
 const siteUrl = settings.url.replace(/\/$/, '');
 
@@ -49,6 +51,12 @@ export default async function (eleventyConfig) {
 	})
 		.use(markdownItAttrs)
 		.use(markdownItFootnote)
+		.use(markdownItImageFigures, {
+			figcaption: "title",
+			lazy: true,
+			async: true,
+			classes: "responsive-image__img",
+		})
 		.use(markdownItAnchor, {
 			permalink: markdownItAnchor.permalink.ariaHidden({
 				placement: "after",
@@ -67,12 +75,6 @@ export default async function (eleventyConfig) {
 		if (!token.attrGet("decoding")) token.attrSet("decoding", "async");
 		return defaultImageRule(tokens, idx, options, env, self);
 	};
-
-	eleventyConfig.addCollection('archive', (collectionApi) => {
-		return collectionApi.getFilteredByGlob('src/content/archive/**/*.html')
-			.filter((item) => item.data.feed !== false)
-			.sort((a, b) => b.date - a.date);
-	});
 
 	eleventyConfig.addCollection('blog', (collectionApi) => {
 		return collectionApi.getFilteredByGlob('src/content/blog/**/*.{html,md,njk}')
@@ -121,6 +123,28 @@ export default async function (eleventyConfig) {
 	});
 
 	eleventyConfig.addPlugin(IdAttributePlugin);
+	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+		formats: ["webp"],
+		widths: ["auto"],
+		urlPath: "/assets/img/optimized/",
+		outputDir: "_site/assets/img/optimized/",
+		sharpWebpOptions: {
+			quality: 82,
+		},
+		htmlOptions: {
+			imgAttributes: {
+				loading: "lazy",
+				decoding: "async",
+			},
+		},
+	});
+	eleventyConfig.addTransform("stripOptimizedImageSrcset", function (content) {
+		if (!this.page.outputPath?.endsWith(".html")) return content;
+		return content.replace(
+			/(<img\b(?=[^>]*\bsrc="\/assets\/img\/optimized\/[^"]+\.webp")[^>]*?)\s+srcset="[^"]*"/g,
+			"$1",
+		);
+	});
 
 	eleventyConfig.addShortcode("currentBuildDate", () => new Date().toISOString());
 
@@ -130,13 +154,17 @@ export default async function (eleventyConfig) {
 
 	eleventyConfig.addDataExtension('yml,yaml', (contents) => yaml.load(contents));
 
-	eleventyConfig.addGlobalData('currentYear', new Date().getFullYear());
+	eleventyConfig.addGlobalData('buildDate', new Date());
 eleventyConfig.addFilter('readableDate', (date) => {
   if (!date) return '';
   const d = new Date(date);
   if (isNaN(d.getTime())) return '';
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 });
+	eleventyConfig.addFilter('dateYear', (date) => {
+		const d = new Date(date);
+		return Number.isNaN(d.getTime()) ? '' : d.getFullYear();
+	});
 	eleventyConfig.addFilter('absoluteUrl', absoluteUrl);
 	eleventyConfig.addFilter('fullUrl', absoluteUrl);
 	eleventyConfig.addFilter('excerpt', excerpt);

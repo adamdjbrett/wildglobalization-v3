@@ -13,7 +13,7 @@ permalink: /feed/feed.json
 		"url": {{ settings.author.url | json | safe }}
 	},
 	"items": [
-		{% for post in collections.archive | limit(20) %}
+		{% for post in collections.blog | limit(20) %}
 		{
 			"id": {{ post.url | fullUrl | json | safe }},
 			"url": {{ post.url | fullUrl | json | safe }},

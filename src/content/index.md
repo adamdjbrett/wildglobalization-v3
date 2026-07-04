@@ -1,70 +1,75 @@
 ---
 layout: layouts/home.njk
 title: Wild Globalization
-description: A pan-historical exploration of the five wild forces driving hyper-globalizing civilization.
+description: A pan-historical exploration of the six wild forces driving hyper-globalizing civilization.
 permalink: /
 bodyClass: site-home
 feed: false
 
 hero:
-  eyebrow: "New Book - Available Now"
+  eyebrow: "New Book - Coming Soon"
   title: "Wild <span>Globalization</span>"
-  dek: "A pan-historical exploration of the five wild forces - Ecology, Culture, Technology, Economy, and Governance - that drive and produce our hyper-globalizing civilization. It's wild."
-  image: "https://media.base44.com/images/public/6a2994f052f2dbdf5cbadfde/1c9c0b43b_generated_image.png"
+  dek: "A pan-historical exploration of the six wild forces - Ecology, Culture, Technology, Economy, and Governance - that drive and produce our hyper-globalizing civilization. It's wild."
+  image: "/assets/img//1c9c0b43b_generated_image.png"
   imageAlt: "Global network visualization"
   ctaPrimary:
-    label: "Get Your Copy"
-    url: "https://wildglobalization.com/"
+    label: "About the Book"
+    url: "#thebook"
   ctaSecondary:
-    label: "Explore the Book"
-    url: "#book"
+    label: "Join the Newsletter"
+    url: "https://explore.wildglobalization.com/"
 
 book:
   label: "The Book"
   title: "Inside the <span>Black Box</span>"
   body: |
-    Wild Globalization explores five primal forces-energies that drive and produce civilization. We may observe what comes out, but what happens inside that spontaneously evolving entanglement surpasses complete understanding. **It's wild.**
+    Wild Globalization explores the “quantum entanglement” of six primal forces-energies from which “civilization” no longer merely evolves but rather emerges to the shock and awe of the natural world. We may observe what goes in and what comes out of the box, but what happens inside surpasses our complete understanding.  **It's wild.**
   cta:
-    label: "Order the Book"
-    url: "https://wildglobalization.com/"
-  coverImage: "https://media.base44.com/images/public/6a2994f052f2dbdf5cbadfde/66f102da8_generated_image.png"
+    label: "Signup for the Book Release Annoucement"
+    url: "https://wildglobalization.substack.com"
+  coverImage: "/assets/img/cover1-sq-web.jpg"
   coverAlt: "Wild Globalization book cover"
-  bannerImage: "https://media.base44.com/images/public/6a2994f052f2dbdf5cbadfde/837df0bfc_generated_image.png"
+  bannerImage: "/assets/img/837df0bfc_generated_image.png"
   bannerAlt: "Massive shipping port at golden hour - the scale of global trade"
-  bannerCaption: "History's flow accelerates ahead of our practical and ethical responses."
+  bannerCaption: "Human history’s hyper-natural flow advances ahead of our practical and ethical response."
 
 forces:
   - icon: "🌿"
     label: "Wild"
     heading: "Ecology"
-    body: "Planetary systems and climate forces that shape civilization's foundation."
-    url: "/forces/ecology/"
+    body: "Energy Orders, Ice, Fire…and Darkness…the “Universal” forces that shape Civilization’s lifeworld."
+    url: "/wild-ecology/"
   - icon: "🎭"
     label: "Wild"
-    heading: "Culture"
-    body: "Memes, narratives, and meaning-making that bind and divide societies."
-    url: "/forces/culture/"
-  - icon: "⚙"
+    heading: "Sex & Culture"
+    body: "Physical evolution to “meta-physical” emergence…humanity’s magnificent yet destructive presence."
+    url: "/wild-sex-culture/"
+  - icon: "💻"
     label: "Wild"
     heading: "Technology"
-    body: "Tools and systems that amplify human capability beyond biological limits."
-    url: "/forces/technology/"
+    body: "Tools and strategies that make humans “hyper-natural.”"
+    url: "/wild-tech/"
   - icon: "💰"
     label: "Wild"
     heading: "Economy"
-    body: "Exchange, debt, and value systems that coordinate human cooperation."
-    url: "/forces/economy/"
+    body: "Resources, excess production, real and “virtual” reserves – the “value plays” that create and leverage human power."
+    url: "/wild-economy/"
   - icon: "🏛"
     label: "Wild"
     heading: "Governance"
-    body: "Rules, institutions, and power structures that order collective action."
-    url: "/forces/governance/"
+    body: "Small to large group power structures that order – or disorder – human action."
+    url: "/wild-governance/"
+  - icon: "💸"
+    label: "Wild"
+    heading: "Wealth"
+    body: "The “free human creative-destructive value response” in a wild – and wilding – world"
+    url: "/wild-wealth/"
 
 about:
   label: "About the Work"
-  title: "More Provocateur <span>than Scholar</span>"
+  title: "Wild Inquiry <span>not Settled Doctrine</span>"
   body: |
-    Wild Globalization doesn't offer easy ideology. It's a siren for critical thinking, dwelling in questions and wonderment rather than formal account, building its perspective from both the miracles and horrors of humankind.
+    A field guide for thinking when history’s wild forces outrun our practical and ethical response.
   cards:
     - icon: "❓"
       title: "Questions Over Answers"
@@ -85,13 +90,13 @@ author:
   orgName: "The Wild Globalization Project"
   orgRole: "Pan-historical analysis"
   title: "The Wild <span>Globalization</span><br>Project"
-  kicker: "Author & Thought Provocateur"
+  kicker: "Author & Thought Leader"
   body: |
-    Wild Globalization speaks more like a **provocateur than a scholar**, a siren for critical thinking over ideology, dwelling in questions and wonderment rather than formal account.
+    Gary Bedford has studied globalization since living abroad in Norway in 1970-1971 and later traveling through major faith traditions with Huston Smith's International Honors Program.
 
-    Drawing from paleoecology, economic history, technology theory, and governance across civilizations, the work builds its perspective simultaneously from the miracles and the horrors of the human story.
+    His background in philosophical theology, global religions, wealth management, and estate planning gives *Wild Globalization* its unusual angle: part intellectual trek, part practical reckoning with risk, value, and human judgment.
 
-    At its core, it challenges all current governances, of every ideology, and their relentless advances into the externalities of massive public debt.
+    Bedford writes from Boulder County, Colorado, drawing on decades of study, travel, and searching client conversations about how people navigate wealth, uncertainty, and the wild pressures of the 21st century.
   stats:
     - value: "5"
       label: "Wild Forces"
@@ -100,11 +105,11 @@ author:
     - value: "1"
       label: "Bold Thesis"
   ctaPrimary:
-    label: "Visit the Full Site"
-    url: "https://wildglobalization.com/"
+    label: "Watch on YouTube"
+    url: "https://www.youtube.com/@TheWildGlobalizationProject"
   ctaSecondary:
     label: "Explore the Forces"
-    url: "#book"
+    url: "#forces"
 
 nav:
   - label: "The Book"
@@ -115,34 +120,34 @@ nav:
     href: "#author"
   - label: "Blog"
     href: "/blog/"
-  - label: "Pages"
-    href: "/pages/"
+  - label: "Wild Globalization"
+    href: "#"
     children:
       - label: "Welcome"
-        href: "/pages/welcome/"
+        href: "/welcome/"
       - label: "Opening Act"
-        href: "/pages/opening-act/"
+        href: "/opening-act/"
       - label: "Wild Globalization 1.0"
-        href: "/pages/wild-globalization-1-0/"
+        href: "/wild-globalization-1-0/"
       - label: "Wild Globalization 2.0"
-        href: "/pages/wild-globalization-2-0/"
-      - label: "Wild Ecology"
-        href: "/pages/wild-ecology/"
-      - label: "Wild Sex & Culture"
-        href: "/pages/wild-sex-culture/"
-      - label: "Wild Tech"
-        href: "/pages/wild-tech/"
-      - label: "Wild Economy"
-        href: "/pages/wild-economy/"
-      - label: "Wild Governance"
-        href: "/pages/wild-governance/"
+        href: "/wild-globalization-2-0/"
       - label: "Hints"
-        href: "/pages/hints/"
+        href: "/hints/"
       - label: "About the Author"
-        href: "/pages/about-the-author/"
+        href: "/about-the-author/"
+  - label: "Six Forces"
+    href: "#"
+    children:
+      - label: "Wild Ecology"
+        href: "/wild-ecology/"
+      - label: "Wild Sex & Culture"
+        href: "/wild-sex-culture/"
+      - label: "Wild Tech"
+        href: "/wild-tech/"
+      - label: "Wild Economy"
+        href: "/wild-economy/"
+      - label: "Wild Governance"
+        href: "/wild-governance/"
   - label: "Timeline"
     href: "/timeline/"
-  - label: "Archive"
-    href: "/archive/"
 ---
-

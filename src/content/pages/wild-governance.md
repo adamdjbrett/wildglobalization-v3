@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 title: "Wild Governance"
 description: "Governance struggling to keep pace with ecology, demographics, technology, and economic waves."
-permalink: /pages/wild-governance/
+permalink: /wild-governance/
 eleventyNavigation:
   key: "Wild Governance"
   parent: "Pages"
@@ -14,26 +14,19 @@ timelineOrder: 70
 showInPagesNav: true
 showInTimeline: true
 ---
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/05/istockphoto-161821621-170667a.jpg" class="wp-image-284" loading="lazy" decoding="async" srcset="/assets/img/2022/05/istockphoto-161821621-170667a.jpg 507w, /assets/img/2022/05/istockphoto-161821621-170667a-300x200.jpg 300w" sizes="auto, (max-width: 507px) 100vw, 507px" width="507" height="338" />
-<figcaption>The Parthenon on the Athenian Acropolis.</figcaption>
-</figure>
-
-</div>
+![The Parthenon on the Athenian Acropolis](/assets/img/2022/05/istockphoto-161821621-170667a.jpg "The Parthenon on the Athenian Acropolis.")
 
 > “We had allowed the system to race ahead of our ability to protect it.”   
 >
-> *Brooksley Born, 2007-09 Financial Crisis Inquiry Report*<sup>1</sup> 
+> *Brooksley Born, 2007-09 Financial Crisis Inquiry Report*[^1] 
 
 > Men wiser and more learned than I have discerned in history, a plot, a rhythm, a predetermined pattern. These harmonies are concealed from me. I can see only one emergency following upon another as wave follows upon wave.”
 >
-> H.A.L. Fisher<sup>2</sup>
+> H.A.L. Fisher[^2]
 
 > “…in politics, in corporate or governmental organization…a wholly new society…yesterday’s rules \[are becoming\] obsolete…something revolutionary is happening…not merely in the birth of new organizational forms but in the birth of a new civilization. A new code book is taking form.”   
 >
-> Alvin Toffler <sup>3</sup>
+> Alvin Toffler [^3]
 
 ***Quick Take…***
 
@@ -57,15 +50,11 @@ So, on a lighter side, might governance be better viewed from the angle of “pl
 - Next, there’s an official “Rulebook,” the game’s legal structure…the rulebook “sets” the field and bureaucracy of play…“referees” and “judges” govern the play or at least that’s what we’re supposed think. 
 - Fans fill the stadium, some “war-painted” and “fanatic,” yet still ordered like a “body-politic.” 
 
-<!-- -->
-
 - Opposing teams “huddle” in bureaucratic (gov/corp”) “meetings”… 
 - The team (“gov-corp”) leaders, the “O” offense’s “QB” (“Quarterback”) and the “D” defenses “MLB” (“Middle-linebacker”) get the “play,” like a pre-planned “program or policy” charted out with “X’s” and “O’s” to bring specific “intended consequences” – the play-call comes down from the “boards of directors-coaches.” 
 - Teams meet at the “line of scrimmage” (“Mainstreet…”)…the “O” and “D” are set in bureaucratic  “formations” (lineman, linebackers, corner-quarter-half-full-backs, safeties, split-tight-ends, wideouts, like  various gov-corp “departments”)…things look organized, “set” in place – the QB even yells “SET!” to get the play going… 
 - Next, the QB gazes over the “D” and the MLB tries to guess what the “O” will do…the various departmental players jump around; the players brace for action while the crowd tenses with anticipation…  
 - Initially, the “play” may look like it’s working…but then, uh-oh! *all hell can break loose…*! The linebackers “blitz” the QB, the “protection” breaks down, so the QB scrambles and *un-intended consequences ensue* – the QB avoids the LB’s annihilating tackle and spots the wide receiver, and, *Voila*, an innovated pass over the middle…and…wait, uh-oh again…***INTERCEPTION***! and the game reverses… 
-
-<!-- -->
 
 - So first we see intentional “order” or “governance,” then opposing forces collide to produce the exciting order of “play,” and finally  a new “order” (intended and unintended) emerges and the line of scrimmage either advances or retreats. The whole scene is “wild” yet there is an order, an order of play. Why do the fans show up? Why is tackle football the new iconic game of America? Is it because, first, the game epitomizes all the nuances of modern culture – bureaucratically and technologically organized play and power? It’s also because football is ***war***. It’s about power. It celebrates primordial human behavior and skills – teamwork, passing “spears” on the hunt, even “sudden death” conclusions. It’s a virtual and violent battlefield, with an “air” and a “ground” game. Coliseum entertainment. And like any game, fans show up for the sheer excitement to witness and celebrate *unknowable and unpredictable outcomes.* Play starts with the expectation that outcomes are unpredictable – from the start any arrogance of order is humbled by the play of forces. Finally, football is relatively transparent and so practical – the “best” team wins; fans accept the outcome – games celebrate what works practically and spontaneously in the field of play. There is a “wild order” to play.  
 
@@ -89,10 +78,12 @@ And as Toffler and many others observe, the “codes” are changing; both sides
 
 <span style="text-decoration: underline;">In China,</span> across the line of scrimmage, errant totalitarian governance may be working even harder. Under China’s  CCP, citizen-owned real estate can easily become “open game.” The CCP provincial governments can move in and move out farmers and individual landowners with small pay-offs – it then turns around and sells leases at high profit to large corporate developers for urban apartment complexes, malls, etc. With this practice, and in just one recent decade, the CCP has displaced as many as 65 million citizens, the population of the U.K.
 
-***\>\>\>  RESULT:  China has also amassed yet cleverly concealed DEBT tucked away in CCP controlled banks and corporations and in local cities and provinces. And “…from 2009 to 2015…China’s governments collected 22 trillion yuan just from selling land.  That’s comparable to selling all the land in Manhattan two and a half times over. Nationally, land sales in China account for roughly a third of all fiscal revenue.”<sup>4</sup> And incredibly, global markets allow the CCP to hide or not report this debt, or as one senior CCP minister was glibly quoted in 2013:  “If China were to declare that nonperforming loans were in fact much higher than thought, does anyone really benefit?”<sup>5</sup>   ***
+***\>\>\>  RESULT:  China has also amassed yet cleverly concealed DEBT tucked away in CCP controlled banks and corporations and in local cities and provinces. And “…from 2009 to 2015…China’s governments collected 22 trillion yuan just from selling land.  That’s comparable to selling all the land in Manhattan two and a half times over. Nationally, land sales in China account for roughly a third of all fiscal revenue.”[^4] And incredibly, global markets allow the CCP to hide or not report this debt, or as one senior CCP minister was glibly quoted in 2013:  “If China were to declare that nonperforming loans were in fact much higher than thought, does anyone really benefit?”[^5]   ***
 
-- 1 The Financial Crisis Inquiry Report, Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States, Financial Crisis Inquiry Commission, Authorized Edition, New York: PublicAffairs, 2011.
-- 2 H.A.L. Fisher, quoted by Modris Eksteins, Rites of Spring: The Great War and the Birth of the Modern Age, Boston: Houghton Mifflin, 1989, p. 291.
-- 3 Toffler, Alvin, The Third Wave, New York: William Morrow and Company, Inc., 1980, pp. 274-281.
-- 4 Dinny McMahon, China’s Great Wall of Debt – Shadow Banks, Ghost Cities, Massive Loans, and the End of the Chinese Miracle, New York: Houghton Mifflin Harcourt, 2018, pp. 70-71.
-- 5 Ibid, p. 6-9; McMahon observes: “There was a certain appeal to his reasoning. Why should China endure unnecessary pain if the authorities could just waive the rules for a while? (Of course, the strategy works only if authorities use the time they buy to clean up the mess. Five years after that conversation \[in 2018\], the scale of the problems has only worsened.”
+## Footnotes
+
+[^1]: The Financial Crisis Inquiry Report, Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States, Financial Crisis Inquiry Commission, Authorized Edition, New York: PublicAffairs, 2011.
+[^2]: H.A.L. Fisher, quoted by Modris Eksteins, Rites of Spring: The Great War and the Birth of the Modern Age, Boston: Houghton Mifflin, 1989, p. 291.
+[^3]: Toffler, Alvin, The Third Wave, New York: William Morrow and Company, Inc., 1980, pp. 274-281.
+[^4]: Dinny McMahon, China’s Great Wall of Debt – Shadow Banks, Ghost Cities, Massive Loans, and the End of the Chinese Miracle, New York: Houghton Mifflin Harcourt, 2018, pp. 70-71.
+[^5]: Ibid, p. 6-9; McMahon observes: “There was a certain appeal to his reasoning. Why should China endure unnecessary pain if the authorities could just waive the rules for a while? (Of course, the strategy works only if authorities use the time they buy to clean up the mess. Five years after that conversation \[in 2018\], the scale of the problems has only worsened.”

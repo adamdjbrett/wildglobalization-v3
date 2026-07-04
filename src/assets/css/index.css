@@ -142,11 +142,13 @@ a:hover {
 	position: relative;
 	display: flex;
 	align-items: center;
+	padding-block: 0.65rem;
+	margin-block: -0.65rem;
 }
 
 .nav-dropdown {
 	position: absolute;
-	top: calc(100% + 0.65rem);
+	top: 100%;
 	right: 0;
 	display: grid;
 	min-width: 16rem;
@@ -466,10 +468,21 @@ a:hover {
 	padding: 1.7rem;
 }
 
+.force-card {
+	color: inherit;
+	text-decoration: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
 .force-card:hover {
 	border-color: rgba(247, 173, 36, 0.45);
 	transform: translateY(-3px);
 	box-shadow: var(--shadow);
+}
+
+.force-card:focus-visible {
+	outline: 3px solid rgba(247, 173, 36, 0.7);
+	outline-offset: 4px;
 }
 
 .force-card__icon,
@@ -485,6 +498,13 @@ a:hover {
 	font-weight: 800;
 }
 
+.force-card__icon {
+	font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+	font-size: 2.45rem;
+	font-weight: 400;
+	line-height: 1;
+}
+
 .force-card h3,
 .about-grid h3,
 .site-footer h2 {
@@ -497,7 +517,7 @@ a:hover {
 	font-size: 1.55rem;
 }
 
-.force-card a {
+.force-card__link {
 	margin-top: auto;
 	color: var(--primary);
 	font-family: var(--grotesk);
@@ -530,15 +550,20 @@ a:hover {
 }
 
 .image-banner figcaption {
-	position: relative;
+	position: absolute;
+	inset: 0 auto 0 0;
 	z-index: 1;
-	max-width: 36rem;
+	display: flex;
+	align-items: center;
+	width: min(72%, 58rem);
 	padding: clamp(2rem, 6vw, 4rem);
+	background: linear-gradient(90deg, rgba(17, 21, 31, 0.88), rgba(17, 21, 31, 0.62) 72%, rgba(17, 21, 31, 0));
 	font-family: var(--serif);
 	font-size: clamp(1.8rem, 4vw, 3rem);
 	font-style: italic;
 	font-weight: 700;
 	line-height: 1.12;
+	text-align: justify;
 }
 
 .section-heading {
@@ -665,7 +690,7 @@ a:hover {
 
 .footer-grid {
 	display: grid;
-	grid-template-columns: 2fr 1fr 1fr;
+	grid-template-columns: 2fr repeat(3, 1fr);
 	gap: 3rem;
 }
 
@@ -719,6 +744,17 @@ a:hover {
 	padding-top: 1.5rem;
 	border-top: 1px solid var(--border);
 	font-size: 0.82rem;
+}
+
+.footer-bottom {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.75rem 1.5rem;
+}
+
+.footer-bottom p {
+	margin: 0;
 }
 
 .archive-page {
@@ -851,13 +887,27 @@ a:hover {
 	text-align: center;
 }
 
+.content-card figure img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin-inline: auto;
+}
+
 .content-card figcaption {
+	margin-top: 0.55rem;
 	color: var(--muted);
 	font-size: 0.88rem;
 }
 
 .content-card img {
 	border-radius: 0.5rem;
+}
+
+.responsive-image img {
+	display: block;
+	width: 100%;
+	height: auto;
 }
 
 .content-card iframe {
@@ -1084,6 +1134,13 @@ a:hover {
 
 	.stats {
 		grid-template-columns: 1fr;
+	}
+
+	.image-banner figcaption {
+		inset: 0;
+		width: 100%;
+		background: rgba(17, 21, 31, 0.72);
+		text-align: left;
 	}
 
 	.timeline-controls {

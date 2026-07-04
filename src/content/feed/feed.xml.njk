@@ -8,11 +8,11 @@ permalink: /feed/feed.xml
 	<id>{{ '/' | fullUrl }}</id>
 	<link href="{{ '/feed/feed.xml' | fullUrl }}" rel="self" />
 	<link href="{{ '/' | fullUrl }}" />
-	{% if collections.archive[0] %}
-	<updated>{{ collections.archive[0].date | dateToRfc3339 }}</updated>
+	{% if collections.blog[0] %}
+	<updated>{{ collections.blog[0].date | dateToRfc3339 }}</updated>
 	{% endif %}
 
-	{% for post in collections.archive | limit(20) %}
+	{% for post in collections.blog | limit(20) %}
 	<entry>
 		<title>{{ post.data.title }}</title>
 		<id>{{ post.url | fullUrl }}</id>

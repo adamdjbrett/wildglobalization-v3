@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 title: "Wild Globalization 2.0 (10,000 BCE to 32 CE)"
 description: "The Neolithic turn toward settlement, cultivation, surplus, specialization, writing, and governance."
-permalink: /pages/wild-globalization-2-0/
+permalink: /wild-globalization-2-0/
 eleventyNavigation:
   key: "Wild Globalization 2.0 (10,000 BCE to 32 CE)"
   parent: "Pages"
@@ -14,7 +14,6 @@ timelineOrder: 20
 showInPagesNav: true
 showInTimeline: true
 ---
-## <span id="post-1233-_Toc98650633"></span><span id="post-1233-_Hlk120331071"></span><span id="post-1233-_Hlk94934617"></span>
 
 ## G-2.0 – “Settling…Cultivating…” – The Neolithic (10,000 BCE to 32 CE)
 
@@ -28,9 +27,8 @@ showInTimeline: true
 
 ***Prosperity v. Peril : Beginning of Cities, Human Complexity and population “Scale”***
 
-### <span id="post-1233-_Hlk72212768"></span>
 
-*“The dog was the first domesticate. Without dogs you don’t have any domestication. You don’t have civilization.”<sup><a href="#post-1233-endnote-1" id="post-1233-endnote-ref-1">[1]</a></sup> Greger Larson*
+*“The dog was the first domesticate. Without dogs you don’t have any domestication. You don’t have civilization.”[^endnote1] Greger Larson*
 
 ## Trekking the Wild Neolithic: Bearings, Cairns, the Samí
 
@@ -42,7 +40,7 @@ Fair enough, if, what we’re tracking is “science,” writing, advanced water
 
 If, from another track, we are bushwacking the *total spectrum or foundation* of human “complexity,” that is, the development of *all* the tools and techniques and clever strategies that made each successive level of *homo sapien’s* path to here possible, in a word, if we are looking for the cairns of our total cumulative survival story, and, as *WG* posits, the layer-on-layer, trial-error, success-failure, advance of these *hyper-natural* skill sets and cumulative knowledge that *had* to precede, and that Wootton tacitly must *presume* for “science” to come into existence, at all, then so-called “big” history trackers are on to another level of critical thinking about what it means to “be,” or really, to “have achieved and *become*…and now even forgotten a lot of…what it means to be 21<sup>st</sup> Century “human.” And, like Newton, we acknowledge, we’re listening, trying to imagine, and indeed, acknowledging our deep ancestors “on whose backs we stand.” Or, to remind, better captured in Beth Shapiro’s words:
 
-> “The rules of evolution are simple. Mutations accumulate. Most of the time it is a simple game of chance that decides whether those mutations are passed to the next generation.<span id="post-1233-_Hlk103571628"></span>…For most of our own evolutionary history, our lineage was no different from any other. Our ancestors were among those in their populations that survived and reproduced. Over billions of generations, our ancestors’ genomes accumulated mutations and our lineage adapted. Climates changed, habitats shifted, niches emerged and disappeared. Our lineage became animals, then mammals, then primates, then apes. *And then our ancestors figured out how to break the rules.* They learned to work together to overrule chance, to help others rather than allow those less fit among them to die. They learned to fashion their surroundings rather than be changed by them. They learned to direct evolution—to determine both their own evolutionary trajectories and those of the species with which they interacted…while paleoanthropologists still don’t fully understand where or when or how this happened, this is how we became different, unquestionably, from every other species that lives or has ever lived on Earth. *This is what it means to be human*.”
+> “The rules of evolution are simple. Mutations accumulate. Most of the time it is a simple game of chance that decides whether those mutations are passed to the next generation.…For most of our own evolutionary history, our lineage was no different from any other. Our ancestors were among those in their populations that survived and reproduced. Over billions of generations, our ancestors’ genomes accumulated mutations and our lineage adapted. Climates changed, habitats shifted, niches emerged and disappeared. Our lineage became animals, then mammals, then primates, then apes. *And then our ancestors figured out how to break the rules.* They learned to work together to overrule chance, to help others rather than allow those less fit among them to die. They learned to fashion their surroundings rather than be changed by them. They learned to direct evolution—to determine both their own evolutionary trajectories and those of the species with which they interacted…while paleoanthropologists still don’t fully understand where or when or how this happened, this is how we became different, unquestionably, from every other species that lives or has ever lived on Earth. *This is what it means to be human*.”
 
 Beth Shapiro, *Life as We Made It – How 50,000 Years of Human Innovation Refined – and Redefined – Nature*, New York: Basic Books, 2021, 52-53; my emphasis)
 
@@ -58,19 +56,19 @@ Second (“primal v. primitive”), the folks that trekked into the Neolithic (G
 
 Third (“scale”), the most important bearing for our wild compass is “scale” – like the dinosaurs, once humans figured out this “hyper-innovation” thing, human population growth turns to domination and explodes, from as few as 10-30,000 possible cohorts in the depths of glaciation and volcanic winters to the nearly 8 billion souls roaming the planet today. “Natural” evolution (mutation, natural selection) can take hundreds or thousands of years, or more; the wild global human version can happen with hyper-natural swiftness, in just a few generations, or even one – think of the socio-cultural and *evolutionary* effect of iPhones or the Internet of Things (“IOT”) on our children or our access to knowledge and information.
 
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-33.jpeg" class="wp-image-1235" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-33.jpeg)
 Compass Bearing \#1 – Unknowability: Any deep paleo-history derives from the likes of random and scattered bone fragments, scratch DNA in pottery residues, stone tools, etc. We just don’t know, and likely may never know, a lot of it. The record may be growing, but it’s still limited, gaping and gapping with blind spots, and it’s spoken from the highly inquisitive and informed yet nonetheless, the *imaginations*, of smart trekkers like Shapiro…or here David Graeber and David Wengrow…:
 
 “Most of human history is irreparably lost to us. Our species, *Homo sapiens*, has existed for at least 200,000 years, but for most of that time we have next to no idea what was happening. In northern Spain, for instance, at the cave of Altamira, paintings and engravings were created over a period of at least 10,000 years, between around 25,000 and 15,000 BC. Presumably, a lot of dramatic events occurred during this period. We have no way of knowing what most of them were.”
 
 (Reference: David Graeber, David, and Wengrow, David, *The Dawn of Everything – A New History of Humanity*, New York: Farrar, Straus, Giroux, 2021, p. 118)
 
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-34.jpeg" class="wp-image-1236" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-34.jpeg)
 Compass Bearing \#2 – Primal over Primitive: *Wild Globalization’s* tracks Graeber and Wengrow – these very early *homo sapien* folks lived and died, scrapped and thrived, under conditions impossible for “moderns” to imagine today, and without all of our accumulated knowledge, some of which comes from them. Cognitively, their brains were as large and full of ideas, and they were inspired by the human imagination. They were our brothers and sisters. They were less “primitive” than “primal.” From a *WG* view, their jagged, skin-of-their-teeth survival was one of the most historic, the most against-the-odds, feat our species has pulled off – without which we, or Hubble or Webb or Apollo on the Moon, iPhones, Wootton’s science, would not have come about. They knew, daily, what most of us today have forgotten or suppressed: “Extinction is a real possibility.” Their primal instincts, intuitions, their trials and errors, their endurance, carried our species out of darkness and through 250,000 years of ice ages and volcanic winters. They were fully human, with the same if still emerging intelligence and the same propensities for good and evil, for horror and beauty, as us. As clever and advanced as we moderns are, if we met them on the open savannahs or deep forests of their world and with only their resources they would be our teachers – if they didn’t kick our butts around first. Again, tracking Graeber and Wengrow:
 
 > “Let us bid farewell to the ‘childhood of Man’ and acknowledge (as Lévi-Strauss insisted) that our early ancestors were not just our cognitive equals, but our intellectual peers too…they grappled with the paradoxes of social order and creativity just as much as we do; and understood them – at least the most reflexive among them – just as much, which also means just as little. They were perhaps more aware of some things and less aware of others. They were neither ignorant savages nor wise sons and daughters of nature. They were, as Helena Valero said of the Yanomami, just people, like us; equally perceptive, equally confused.”
 
-(<span id="post-1233-_Hlk120419499"></span>Reference: David Graeber and David Wengrow, *The Dawn of Everything – A New History of Humanity*, New York: Farrar, Straus, Giroux, 2021, p. 118)
+(Reference: David Graeber and David Wengrow, *The Dawn of Everything – A New History of Humanity*, New York: Farrar, Straus, Giroux, 2021, p. 118)
 
 Our wild challenge is to try to imagine how we are possible today in part because of what they achieved in surviving the human trek out of the original wildernesses. They took the first steps on the incessant march towards greater levels of hyper-human evolutionary development and *complexity*.
 
@@ -86,7 +84,7 @@ However, by the time writing appears in the record, cave paintings and other art
 
 Peruse this cave painting from the San People who lived and thrived on South Africa’s Great Escarpment, and who created one of the greatest arrays of cave art in the world.
 
-<img src="/assets/img/2023/02/word-image-1233-3.jpeg" class="wp-image-1237" loading="lazy" decoding="async" srcset="/assets/img/2023/02/word-image-1233-3.jpeg 921w, /assets/img/2023/02/word-image-1233-3-300x199.jpeg 300w, /assets/img/2023/02/word-image-1233-3-768x510.jpeg 768w, /assets/img/2023/02/word-image-1233-3-360x240.jpeg 360w" sizes="auto, (max-width: 921px) 100vw, 921px" width="921" height="612" />
+![Rock art by the San People at Giants Castle in Drakensberg, South Africa](/assets/img/2023/02/word-image-1233-3.jpeg)
 
 (Rock Art by the San People at Giants Castle in Drakensberg, South Africa; iStock-153956137.jpg)
 
@@ -94,7 +92,7 @@ Appreciate here the colors, the possible drama, even the abstract nature of the 
 
 Cave painting has been a *global* human pursuit for perhaps most of Beth Shapiro’s 50,000 years of “hyper-human” development. Cave painting is found ubiquitously around the globe and may also include our Neanderthal cousins: the Maltravieso cave in Cáceres, Spain dates to possibly 64,000 years BCE, before Homo sapien showed up in the record. The Chauvet Cave in France dates back 30,000 BCE; Coliboaia Cave, Romania, to 32,000 BCE; the Nawarla Gabanmang site in Australia, 28,000 BCE; primitive images of humans hunting pigs in the Maros-Pangkep karst of South Sulawesi, Indonesia, date back 43,000 BCE. Observe Spain’s Cave of Altamira:
 
-<img src="/assets/img/2023/02/map-description-automatically-generated-6.jpeg" class="wp-image-1238" loading="lazy" decoding="async" srcset="/assets/img/2023/02/map-description-automatically-generated-6.jpeg 800w, /assets/img/2023/02/map-description-automatically-generated-6-300x200.jpeg 300w, /assets/img/2023/02/map-description-automatically-generated-6-768x513.jpeg 768w, /assets/img/2023/02/map-description-automatically-generated-6-360x240.jpeg 360w" sizes="auto, (max-width: 800px) 100vw, 800px" width="800" height="534" alt="Map Description automatically generated" />
+![Map Description automatically generated](/assets/img/2023/02/map-description-automatically-generated-6.jpeg)
 
 (Source: Museo Nacional & Centro de Investigación de Altamira; Approved for publication, Wikipedia Foundation.)
 
@@ -108,7 +106,7 @@ Finally, it’s a curious footnote that early writing systems appear not to have
 
 > Contrasted to Graeber and Wengrow, it’s perhaps not an accident that Wootton’s distinction about “history,” that “historical humankind” “begins” with written records and mathematical accounting methods, focuses on the inception of “modern” humankind. Perhaps the whole thrust of a “wild globalization” theory is to attempt to re-capture what the so-called “civilized” view gains, but also may obscure, in the distinction. We will explore whether something like Wootton’s partition between “archaeological” and “historical” humankind does not outline, buty also mask, the secrets of how and why the “wildness” of civilization haunts the modern order today?
 
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-35.jpeg" class="wp-image-1239" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-35.jpeg)
 Compass Bearing \#3 – “Scale”: From G2.0 forward, *Wild Globalization* theory proposes another compass bearing, that is, that the predominant theme of this human trek out of the wilderness is in fact the steady, indominable, yet subtle and stealthy march of “complexity,” on the one hand, (e.g., from crude stone tools to highly crafted obsidian tools, arrows, atlatl-powered spears, to the combination bow, to gunpowder, the atomic bomb, etc.); or, on the other hand, the uneven, then gradual, and then exponential growth of human population numbers from @250,000 BCE to the present.
 
 “Scale” is also evident in one of the most dynamic and pervasive trends in modern globalization, and that is urbanization, or initially the move from smaller hunter-gather groups toward larger and more settled urban centers. In our 21<sup>st</sup> century urban scale point to *one million or more souls per week moving into cities across the globe*.\* \[Sources: Both Geoffrey West, *Scale*, 2017, and Robert Neuwirth, *Shadow Cities*, 2006, and *Stealth of Nations*, 2011, are keen observers of this this trend.\]
@@ -119,7 +117,7 @@ G2.0’s 1<sup>st</sup> Agricultural Revolution may have opened around 9-10-12,0
 
 Human population “scale” is observable in Fogel’s conception of “techno-physio-evolution” in which human numbers grow steadily following the 1<sup>st</sup> Agricultural Revolution (@9-12,000 BCE) but then explode as the Scientific Revolution’s emerging technologies and accumulating knowledge emerge in the 16<sup>th</sup>-17<sup>th</sup> centuries. Fogel’s vertical graph tracks population numbers (scale as “quantity”), and the horizontal graph tracks the advance of human innovation and science (scale as “quality”, but also “complexity”):
 
-<img src="/assets/img/2023/02/diagram-description-automatically-generated-3.png" class="wp-image-1251 aligncenter" loading="lazy" decoding="async" srcset="/assets/img/2023/02/diagram-description-automatically-generated-3.png 721w, /assets/img/2023/02/diagram-description-automatically-generated-3-296x300.png 296w" sizes="auto, (max-width: 661px) 100vw, 661px" width="661" height="670" alt="Diagram Description automatically generated" />
+![Diagram Description automatically generated](/assets/img/2023/02/diagram-description-automatically-generated-3.png)
 
 So it takes @200,000 years for human population to reach 1 billion souls by about 1804 CE, and it takes only another @125 years to reach @2 billion in 1927, and then just another 100 years for human population to grow to the nearly 8 billion humans on the planet today in the 2020s. (Source: <https://en.wikipedia.org/wiki/World_population#History> )
 
@@ -133,20 +131,20 @@ In *WG* Part II we will be thinking a lot about “scale,” inspired in part by
 
 West is tracking Fogel’s scale correlation between population growth (“quantity”) and complexity (“quality”), and then wondering how 21<sup>st</sup> century resources can adjust to this black box of “…interconnected…interdependent resources, energy, economy…and social-political orders.” A “wild” formula, to be sure.
 
-### <span id="post-1233-_Toc98650635"></span>Cairn-Logic: Human-Change “Radicals”
+## Cairn-Logic: Human-Change “Radicals”
 
 Humans impose new and different pressures on evolution. We are both the beneficiaries and the authors of what might be called “change radicals” of the very forces that enabled us to move out of the jungles and savannahs and into the by now even wilder 21<sup>st</sup> century.
 
 This new, innovation-evolution changed the order of the pre-human schema. Recall our atlatl-spear-throwing friend – *overnight, or at least as soon he could learn it’s tricky technique –* the atlatl-thrower became more powerful…*and deadly*. It’s speculated that over-hunting contributed to the early Neolithic shift to animal husbandry – raising rather than hunting animal resources.
 
-<img src="/assets/img/2023/02/a-picture-containing-linedrawing-description-auto-3.jpeg" class="wp-image-1240 aligncenter" loading="lazy" decoding="async" srcset="/assets/img/2023/02/a-picture-containing-linedrawing-description-auto-3.jpeg 724w, /assets/img/2023/02/a-picture-containing-linedrawing-description-auto-3-300x160.jpeg 300w" sizes="auto, (max-width: 724px) 100vw, 724px" width="724" height="386" alt="A picture containing linedrawing Description automatically generated" />
+![A picture containing linedrawing Description automatically generated](/assets/img/2023/02/a-picture-containing-linedrawing-description-auto-3.jpeg)
 
 Innovation and invention changed the rules of the game. Our deep ancestors, equipped as they were with higher intelligence and communication, bipedal mobility and opposing-thumb dexterity, began to break, then change, even to make up, their own rules. New possibilities and synergies emerge. Teaming up with wild canines (@ 15,000 BCE) provided security and new hunting techniques. Husbanding wild species like sheep and goats (@13,000 BCE) provided more reliable supplies of meat and milk.
 
 *WG* notices that human innovation-evolution either bends and adds to nature’s own change radicals or, in our new innovation-driven way, we morphed a new set of radical changes to nature. First order changes (suddenness, speed, scale, efficiency) appear as well as second orders changes (artifice, discontinuity, emergence, consequence).
 
-<span id="post-1233-_Toc98650636"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-36.jpeg" class="wp-image-1241" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-36.jpeg)
 **First (1st-Order) Radical**: Suddenness of Change. We know that the evolution of life can trigger sudden changes as it responds to, for example, ecological shocks. 60 million years ago the dinosaurs ruled. Until, apparently, the Chixculub asteroid, estimated at 10 kilometers (6.2 miles) in diameter at impact, hit Earth in North America’s Yucatan Peninsula region. Its impact released energy equivalent to 21-921 *billion* times the energy of the first nuclear bombs, and @100 *million* times the energy released by the largest ever human thermonuclear device, the Tsar Bomba bomb tested in 1961. The Chixculub impact is speculated to have caused catastrophic global climate disruption which triggered a “mass extinction” event – as much as 75% of plant and animal species became extinct. Including the dinos.
 
 Suddenly.
@@ -159,9 +157,9 @@ Likewise, 60 million years later, early human-like souls (perhaps Homo antecesso
 
 Certainly not with the swiftness of a mass extinction, yet in nature’s pace of time and change an unforeseen transformation, nonetheless. They had discovered a way to take a very limited resource, that is, the magic of heat in the throes of ice, and then transform it into a virtually unlimited resource. Nature’s own creatures changed nature, itself. They borrowed natural fire and took it into their own hands, and caves, and so upped their odds of survival. No waiting around for DNA to emerge. “Natural” – *but now intelligent –* “selection.” And sudden.
 
-<span id="post-1233-_Toc98650637"></span>
 
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-37.jpeg" class="wp-image-1242" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-37.jpeg)
 **Second (1st Order) Radical**: Speed of Change. OK, it might seem like the same thing, but “speed of change” is actually a consequence of suddenness. Think of speed as the intended-unintended shadow of suddenness – if you are the atlatl inventor-thrower 30,000 years ago you can shock and conquer the savannah or the forest. Change is now quick and deadly. And, in its radical form, it’s all powerful. The thrower rules. The target is dead meat.
 
 So: positive consequence – more successful hunting, more meat; negative consequence – a new risk of *over-*hunting, and not just the ungulate herds but now other human competitors. “Intraspecific” aggression was weaponized. Wild demographics.
@@ -172,8 +170,8 @@ Speed shows how human-innovation evolution is always “ahead of itself” – e
 
 Wild tech’s clever devices are quick and their consequence *open-ended*, unpredictable. Observe how the mobile phone has transformed culture in less than a generation – the lexicon of human knowledge is at one’s fingertips, but modern social life and interaction have been radically and speedily altered – we sit down to dinner and read our cell phones rather than talking with one another. Our kids can track YouTubes and Tweets but read books – not so much.
 
-<span id="post-1233-_Toc98650638"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-38.jpeg" class="wp-image-1243" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-38.jpeg)
 **Third (1st-Order) Radical**: Scale of Change. See above under “Bearings,” but we mention it again here as a fundamental radical of human evolution.
 
 It’s BIG. Suddenness and speed of change meant the newly equipped player could “go big” and so dominate his or her environs and peers. One atlatl thrower is one thing, fifty raining down on the herd or neighboring tribe is another.
@@ -184,15 +182,15 @@ Homo sapien showed up around 250,000 years (1,000 generations ago) after survivi
 
 Human innovation evolution has catapulted natural evolution on an exponentially scaling trajectory.
 
-<span id="post-1233-_Toc98650639"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-39.jpeg" class="wp-image-1244" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-39.jpeg)
 **Fourth (1st-Order) Radical**: “Efficiency” of Change. OK, so change is always at “play” – at risk. Today’s order may be “set” but it can change. Quickly. Drastically. Miraculously. Disastrously. Again, ask the dinos. Or the Romans.
 
-It is estimated that 99.9 per cent of all biological mutations end up going nowhere.<sup><a href="#post-1233-endnote-2" id="post-1233-endnote-ref-2">[2]</a></sup> So on the one hand we might observe that change is wasteful. Maybe.
+It is estimated that 99.9 per cent of all biological mutations end up going nowhere.[^endnote2] So on the one hand we might observe that change is wasteful. Maybe.
 
 But we can invert that insight as well – what if we just say that change is constantly, incessantly, *trying to change.* Everything, every current order or possibility of the moment, is always on the table, vulnerable to change, some players, like the dinos, dominate but others lurk underneath, in the crevices, outlier alternatives, ready to emerge as conditions evolve. Everything is always at risk. Tested every moment.
 
-So other possibilities are always out there. Available. Latent. Waiting. IBM in the 1980’s was the dominant I-Tyrannosaurid, until a group of scruffy, burrowing mammalian hippies got a contract to buildout the “minor” software components of IBM’s new personal computer products – then the giant almost imploded and the hippies became Microsoft, the new biggest player on the global block.<sup><a href="#post-1233-endnote-3" id="post-1233-endnote-ref-3">[3]</a></sup>
+So other possibilities are always out there. Available. Latent. Waiting. IBM in the 1980’s was the dominant I-Tyrannosaurid, until a group of scruffy, burrowing mammalian hippies got a contract to buildout the “minor” software components of IBM’s new personal computer products – then the giant almost imploded and the hippies became Microsoft, the new biggest player on the global block.[^endnote3]
 
 The inventor of the atlatl may not have been the biggest, strongest spear-thrower in the clan. This holistic evolutionary process works because there’s always a lot of alternatives ready to go, ready to fill in, a kind of backup squad of possibility.
 
@@ -204,8 +202,8 @@ Thomas Edison made 10,000 failed attempts before he came up with the successful 
 
 Evolution works because it’s always about the test of success and the risk of failure. It’s therefore highly efficient. Even when, or maybe especially when, it fails.
 
-<span id="post-1233-_Toc98650640"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-40.jpeg" class="wp-image-1245" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-40.jpeg)
 **Fifth (2nd-Order) Radical**: “Artifice” of Change. Change itself changes. Nature gave humans rules – *“…this is what you can and cannot do, OK?”* Then we changed the rules. And we *changed how change itself would work*.
 
 So the first radicals – suddenness, speed, scale, efficiency – we can think of these as “quantitative” – they show the magnitude or amount of how a phenomenon or creature adapts to challenges or threats or opportunities. Suddenness-speed-scale-efficiency are 1<sup>st</sup>-order, “quant” radicals.
@@ -214,7 +212,7 @@ The next radicals, “artifice,” “discontinuity,” “emergence,” and “
 
 For artifice, look again at the atlatl. What is it? Relative to, say, the human arm? First of all, it’s just a stick. Sure it’s been whittled and shaped, but it’s still…just a stick. Isn’t it? Or not? OK, it’s now, possibly, something different. It’s a tool. But the atlatl-stick is really silly, really meaningless, itself, without the spear. *Or the arm*.
 
-So, well, isn’t the stick now an “extension,” a kind of prosthesis – it’s not real, really, it’s *artificial*, but, wait a minute (!), it *is* real when the arm and hand take hold of it and it holds the deadly spear. Voilà! The stick arm is now a *hyper-*arm…! The small-armed under-achiever is now the “chief!” A new player is in charge now. “*Things are different! I’m the boss. Get in line! You, over there, start making a lot of these thrower-stick<sup><a href="#post-1233-footnote-1" id="post-1233-footnote-ref-1">[4]</a></sup> things!*”
+So, well, isn’t the stick now an “extension,” a kind of prosthesis – it’s not real, really, it’s *artificial*, but, wait a minute (!), it *is* real when the arm and hand take hold of it and it holds the deadly spear. Voilà! The stick arm is now a *hyper-*arm…! The small-armed under-achiever is now the “chief!” A new player is in charge now. “*Things are different! I’m the boss. Get in line! You, over there, start making a lot of these thrower-stick[^footnote1] things!*”
 
 The atlatl changes the human arm – but the arm itself has not changed. It’s still “natural.” Or is it? OK, alone, it is the “same.” Taking hold of the atlatl, and its spear, the human arm now commands a radically new, *artificial*, strength. The “it” – both the arm and the stick – are just not the same anymore. The “it” has changed, differentiated. It is entirely new. Sure the arm itself is identical – naked, unleveraged. It’s this piece of wood, with a handle, that’s new, that’s a new thing. Entirely. “Qualitatively” if we’re looking for a bigger word.
 
@@ -232,24 +230,24 @@ The reader can wrestle with their own take on the “natural” question. We’v
 
 Why’s that? Well, because without the atlatl, the grassland or the forest is still wild. It’s rough and, to use a highly technical, big anthropological term, it’s “bad-ass!” But with the atlatl, (or the atom bomb…) the grassland or the forest or the steel and concrete jungles are, actually, even wilder. \[Hint: This is the essence of *WG’s* “wild” – *WG* is trying to tell us that the “natural” was always wild and “we” have just made it wilder. But we’ve forgotten, we’ve tricked ourselves, as to just how wild the original wild was, or, more seriously, how much wilder we have made it. In fact, you can stop reading now. Put the book down. Maybe get a *beer.* That’s the whole point here.\]
 
-<span id="post-1233-_Toc98650641"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-41.jpeg" class="wp-image-1246" loading="lazy" decoding="async" width="51" height="61" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-41.jpeg)
 **Sixth (2nd Order) Radical**: “Discontinuity-Liminality” (the “@”) of Change. The trace evidence of *WG’s* walk through the cairns is just not a “Point A to Point B” “thing”…or “think.” It’s not a linear track. In all these change-radicals, innovation-evolution happens unevenly, even asymmetrically or *discontinuously* – more quickly here, on this continent, and seemingly pacing more slowly on another. Discontinuity between continents, between various cultures, even between individual human players, is a dominant observable of globalization.
 
 But think of how evolutionary reality itself is really layered, with different strategies working at the same time. In one epoch, one major leaguer dominates, while the minors are waiting. The dinos were way bigger, way more powerful, totally dominant, than us wimpy mammals. For hundreds of millions of years. Until…*they weren’t*! Major and minor leagues moved along unevenly, but simultaneously.
 
-For example, the bridge from the Pleistocene<sup><a href="#post-1233-footnote-2" id="post-1233-footnote-ref-2">[5]</a></sup> to the Neolithic, literally, *“pleistos” for “most” and “cene”* for “recent,” is a formal term – the period is also referred to as the “Ice Age.” The Pleistocene stretches from @2.5 million *to* @15-12,000 years ago. So it’s a big term and a big time. There’s a lot of “point A’s” and “point B’s” along the way. Hence the cairn mark “@” – for “about…” or “approximate…” or really “we’re guessing here…” Even the @15-12,000 number is not really boiled down – some estimate 15 and others 12, still others 9 or 7, etc. – we’ll try to cook it down a bit soon.
+For example, the bridge from the Pleistocene[^footnote2] to the Neolithic, literally, *“pleistos” for “most” and “cene”* for “recent,” is a formal term – the period is also referred to as the “Ice Age.” The Pleistocene stretches from @2.5 million *to* @15-12,000 years ago. So it’s a big term and a big time. There’s a lot of “point A’s” and “point B’s” along the way. Hence the cairn mark “@” – for “about…” or “approximate…” or really “we’re guessing here…” Even the @15-12,000 number is not really boiled down – some estimate 15 and others 12, still others 9 or 7, etc. – we’ll try to cook it down a bit soon.
 
 When G2.0’s Neolithic (“neo” for “new” and “lith” for “stone,” so *new stone age*) gets moving around 10-15,000 years ago, the Pleistocene is still hanging around. The shift is uneven, over scores of generations, and the change is “liminal” – like the light at sunset or sunrise – a kind of “between” time. One foot in the Pleistocene and one in the Neolithic – the Sámi on reindeer sleighs and the Sámi on snow-mobiles. There will be no singular linear inspired “event,” or if a point is suggested, such as Hammurabi’s Tables which may “mark” a possible inception of human writing or “civilization,” they are in *WG’s* schema really read as cairns on the trail.
 
 Still, again, this is not the biologic clock of the dinosaurs. Liminal time and space hints at how transitions are often, if not usually, incremental. And discontinuous – tracking unevenly, at different paces from one corner to the next, accelerated for some and held back for others. Steps forward and back, sideways, at the same time.
 
-Sure, “Pleistocene” and “Neolithic” are helpful terms or labels – thinking loves labels. Thinking likes, it even flows, on the waves of words and names. Thought is kind of like the atlatl – an artificial extension of nature *thinking*, itself. Thought is the *meaning-thrower* and words and names are its *thought-spears.* Thinking not only needs them, to think, on a practical level it *is* them. \[Hint: “Pleistocene…Neolithic” fall under the human passion for labels. On the grandest “scale” we’re talking biology’s *binomial nomenclature*, so “kingdom, phylum, class, order, species.”<sup><a href="#post-1233-footnote-3" id="post-1233-footnote-ref-3">[6]</a></sup>\]
+Sure, “Pleistocene” and “Neolithic” are helpful terms or labels – thinking loves labels. Thinking likes, it even flows, on the waves of words and names. Thought is kind of like the atlatl – an artificial extension of nature *thinking*, itself. Thought is the *meaning-thrower* and words and names are its *thought-spears.* Thinking not only needs them, to think, on a practical level it *is* them. \[Hint: “Pleistocene…Neolithic” fall under the human passion for labels. On the grandest “scale” we’re talking biology’s *binomial nomenclature*, so “kingdom, phylum, class, order, species.”[^footnote3]\]
 
 The liminal-discontinuity radical fits into a kind of time-shadow of how evolution emerges. It’s like the working holism that all the previous radicals give rise to. Liminal reminds us that, as gallant and ambitious, really as audacious, as our big-brain thinking aspires to be, it’s hard to get a hold of all the radicals in one sweep or in a single equation. And all these radicals are in play. At once. And they are happening to, shaping, affecting, one another. All the time and in every moment. This creates a kind of ***hyper-variability***. Of change. Change is changing and changeable. Because of change, the real defies total observation or accounting. A black box. Emerging orders. Wild.
 
-<span id="post-1233-_Toc98650642"></span>\
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-42.jpeg" class="wp-image-1247" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
+\
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-42.jpeg)
 **Seventh (2nd Order) Radical**: “Emergence” of Change. We have already come across the terms “emergence” and “emergency.” Let’s cook them down a bit.
 
 Recall our friend Michael Berry’s pool table story – *predicting billiard-ball collision trajectories?* Well, emergence is kind like that.
@@ -262,7 +260,7 @@ In chemistry, emergence may be seen to appear as “phase transitions” where, 
 
 Likewise the atlatl – it would have presented a new human order – no longer did the hunter have to get as close to the prey, or be hunted *as* the prey by the tiger or lion or the great wild bear. Or neighbor. The atlatl, a simple tool, would have changed not only the hunting order but in fact the entire social order as the atlatl-armed tribe emerged superior to its peers.
 
-The science of ecology, among others, is teaching us about the ways new orders “emerge.” Ecology appears as far back as Aristotle, or likely many thought-throwers before. As a formal science, it appears in the mid-20<sup>th</sup> century with early observers like J.K. Fiebleman (1954) and the American brothers Eugene and Howard Odum. Eugene boils it down here in a 1974 article: “An important consequence of hierarchal organization is that as components, or subsets, are combined to produce larger functional wholes, new properties emerge that were not present or not evident at the next level below. Fiebleman has theorized that at least one new property emerges with each new integrative level of organization. Whatever the emergent rate, we can conclude that results at any one level aid the study of the next level in a set but never completely explain the phenomena occurring at that higher level, which itself must be studied to complete the picture. The old folk wisdom about “the forest being more than just a collection of trees” is indeed the first working principle for ecology.”<sup><a href="#post-1233-endnote-4" id="post-1233-endnote-ref-4">[7]</a></sup>
+The science of ecology, among others, is teaching us about the ways new orders “emerge.” Ecology appears as far back as Aristotle, or likely many thought-throwers before. As a formal science, it appears in the mid-20<sup>th</sup> century with early observers like J.K. Fiebleman (1954) and the American brothers Eugene and Howard Odum. Eugene boils it down here in a 1974 article: “An important consequence of hierarchal organization is that as components, or subsets, are combined to produce larger functional wholes, new properties emerge that were not present or not evident at the next level below. Fiebleman has theorized that at least one new property emerges with each new integrative level of organization. Whatever the emergent rate, we can conclude that results at any one level aid the study of the next level in a set but never completely explain the phenomena occurring at that higher level, which itself must be studied to complete the picture. The old folk wisdom about “the forest being more than just a collection of trees” is indeed the first working principle for ecology.”[^endnote4]
 
 When we say that there was nothing in the human story that predicted the atlatl until it flew the spear onto the scene of the hunt, we are observing how the evolutionary principle of “orders” give rise to, like the water boiling, new, different, unforeseen and in fact unpredictable orders. And that emergent order changes and affects both every previous order down the line, and it effects a new set of possible consequences for the future.
 
@@ -274,8 +272,8 @@ Emergence sustains its own totalizing and wild radicality. It is the total stage
 
 Emergence undermines and ruins any attempt to fully define or quantify itself. With its suddenness and speed when set in motion, its enlarging scale, its apparent and hidden efficiencies, the artifice of its expression and applications, the constant disruption and asymmetries of its liminal and discontinuous possibilities, emergence not only leverages the real – **it *is* the real. *Wild.***
 
-<img src="/assets/img/2023/02/a-close-up-of-some-food-description-automatically-43.jpeg" class="wp-image-1248" loading="lazy" decoding="async" width="54" height="64" alt="A close-up of some food Description automatically generated with medium confidence" />\
-**Eighth (2nd Order) Radical**: “Consequence” of Change. So we innovate something. Sometimes intentionally, sometimes by accident. Even randomly. Copernicus’s planetary motion discoveries “were obvious to him and to others in his day \[but\] he had been dead seventy-five years before the authorities started to get offended. The president of the Linnean Society, which first published Charles Darwin’s *The Origin of Species* in 1859¸ commented that there were “no striking discoveries” in that year’s publications. Penzia’s and Wilson’s discovery of “cosmic background radiation,” the early empirical evidence of the Big Bang, came about because they were cleaning bird poop off their radar arrays. And Alexander Fleming’s accidental discovery of the penicillium mold sat on the shelf and was not converted into usable medicine for years. <sup><a href="#post-1233-endnote-5" id="post-1233-endnote-ref-5">[8]</a></sup>
+![A close-up of some food Description automatically generated with medium confidence](/assets/img/2023/02/a-close-up-of-some-food-description-automatically-43.jpeg)
+**Eighth (2nd Order) Radical**: “Consequence” of Change. So we innovate something. Sometimes intentionally, sometimes by accident. Even randomly. Copernicus’s planetary motion discoveries “were obvious to him and to others in his day \[but\] he had been dead seventy-five years before the authorities started to get offended. The president of the Linnean Society, which first published Charles Darwin’s *The Origin of Species* in 1859¸ commented that there were “no striking discoveries” in that year’s publications. Penzia’s and Wilson’s discovery of “cosmic background radiation,” the early empirical evidence of the Big Bang, came about because they were cleaning bird poop off their radar arrays. And Alexander Fleming’s accidental discovery of the penicillium mold sat on the shelf and was not converted into usable medicine for years. [^endnote5]
 
 So not only are we challenged to know or predict the future, but we can’t know or fully predict the consequences of our own innovations and inventions. Human evolution is an “open” order of change – under the always emergent and spontaneous and unruly change orders above. It’s wild. Human evolution lives in nature’s own Pandora’s box of clever ideas and devices (the iPhone, the atom bomb) that might birth through us but once on the ground move ahead of our abilities to fully control. We, and the world around us, become the intended *and unintended* consequences of their energy and force. We are nature’s hyper-natural experiment.
 
@@ -285,7 +283,7 @@ While living in far-northern Tromsö, Norway, in 1970-71, Ottar Skagen, my Norwe
 
 For on the second day, after a tricky ski up a jagged trail that took us out of the canyon, we were met on the Vida by teams of Sámi women with reindeer sleighs. We would then ride, each to our own sleigh and single reindeer, over the vida to their hometown, Kautokeino. For a 18-year old American kid – *an experience of a lifetime*…!
 
-<img src="/assets/img/2023/02/reindeer-safari-with-authentic-sami-dinner-kated-3.jpeg" class="wp-image-1249" loading="lazy" decoding="async" srcset="/assets/img/2023/02/reindeer-safari-with-authentic-sami-dinner-kated-3.jpeg 853w, /assets/img/2023/02/reindeer-safari-with-authentic-sami-dinner-kated-3-300x152.jpeg 300w, /assets/img/2023/02/reindeer-safari-with-authentic-sami-dinner-kated-3-768x389.jpeg 768w" sizes="auto, (max-width: 853px) 100vw, 853px" width="853" height="432" alt="Reindeer Safari with Authentic Sami Dinner - Kated" />
+![Reindeer Safari with Authentic Sami Dinner - Kated](/assets/img/2023/02/reindeer-safari-with-authentic-sami-dinner-kated-3.jpeg)
 
 The ebullient Sámi women, their smiles beaming, exuded a natural elegance, an irresistible grace and beauty, in this harsh Artic winter world – because it lies in the interior it does not receive the effect of the Gulfstream that warms the Norwegian coast and so *Sápmi* is the coldest region of northern Scandinavia. For our two-day sleigh ride they outfitted us with parkas and special moccasins (with the classic curled toes that serve as ski bindings), both made of reindeer fur – one of nature’s warmest furs due to air pockets in the hide.
 
@@ -301,7 +299,7 @@ As we rode in their sleighs, we came to see how the Sámi had one foot in the *b
 
 But just what is this emergent phenomenon, “civilization” and how to imagine it?
 
-## <span id="post-1233-_Toc98650643"></span>The Neolithic
+## The Neolithic
 
 > “…the psychology that evolved when our ancestors lived in small hunter-gatherer groups prepared us to cope with a world of personal cooperation and exchange in small communities. It did not prepare us to cope with a world of impersonal cooperation and exchange among millions of people (a typical advanced economy) or billions of people (the global economy).In a way, the complexity of the modern economy outran the ability of our stone-age minds to understand it…”
 
@@ -331,9 +329,9 @@ Civilization lurches backwards and forwards. It gets ahead of itself. Our hyper-
 
 So by the onset of the Neolithic, either we had “disappeared” all of our other Homo genus cousins. We made love and war with them. We were most likely on the throwing end of the spear that took many out, and we also captured their DNA by the evening fires after the fight. Their ghost traces live in our own Homo sapien blood today.
 
-The Neolithic, then, is the end-game of the competition we and all of our Homo genus cousins fought under the new rules of “hyper-natural” evolution. We all likely used fire and stone tools, we all had enlarged brains and walked and ran upright, and we teamed up to hunt and fight. Yet it was our “we” that emerged. We had become agents of nature’s own process of “natural selection,” or, more precisely, what the 20<sup>th</sup> century evolutionist Ernst Mayr called “non-random elimination.”<sup><a href="#post-1233-endnote-6" id="post-1233-endnote-ref-6">[9]</a></sup>
+The Neolithic, then, is the end-game of the competition we and all of our Homo genus cousins fought under the new rules of “hyper-natural” evolution. We all likely used fire and stone tools, we all had enlarged brains and walked and ran upright, and we teamed up to hunt and fight. Yet it was our “we” that emerged. We had become agents of nature’s own process of “natural selection,” or, more precisely, what the 20<sup>th</sup> century evolutionist Ernst Mayr called “non-random elimination.”[^endnote6]
 
-In this way, Homo Neanderthalensis (Europe), Homo Heidelbergensis (North Africa), Homo Erectus (Java, China, East Africa), Homo Antecessor (Spain, Ethiopia), and likely others, slipped into the unknowable archives of our genus.<sup><a href="#post-1233-endnote-7" id="post-1233-endnote-ref-7">[10]</a></sup>
+In this way, Homo Neanderthalensis (Europe), Homo Heidelbergensis (North Africa), Homo Erectus (Java, China, East Africa), Homo Antecessor (Spain, Ethiopia), and likely others, slipped into the unknowable archives of our genus.[^endnote7]
 
 Using our categories of ecology, sex-demographics, technology, economy, and governance, we can inventory and assess the bridge from the “old” stone age Pleistocene into the “new” stone age Neolithic.
 
@@ -343,13 +341,13 @@ Historians request, say, 5,000 years of “transition” time, give or take, fro
 
 The Neolithic demonstrates how climate moves in thousand, or hundreds of thousand year gaits over the earth’s ecologies. As the paleo-sciences now suspect, this 12-7,000 year Pleistocene-to-Neolithic-to-Modern “bridge” occurs entirely in the warming grasp of the most recent “climate optimum,” the very brief minor interludes between the major cooling and ice periods. It’s been warm, actually warmer, at times much warmer, as Homo sapien came of age in this optimum. Below, and tracking “paleo” or “old…deep” climate over 400,000 years, a clear cyclic pattern emerges, and the Neolithic emergence is crammed into the far right red uptrend after the last four glacial/inter-glacial periods:
 
-<sup><a href="#post-1233-endnote-8" id="post-1233-endnote-ref-8">[11]</a></sup>
+[^endnote8]
 
 ### Demographics: Husbandry, Agriculture, Cities
 
 Below, John Garrett charts another very clever “model” of human history. Actually, it’s a model within a model and it transitions us from ecology to demographics. Notice that the top half, the last 10,000 years, depicts the various cairn-points on the trail – dogs team up with humans, agriculture emerges and enables settling and cities, then the progression to the printing press and industry of the 19<sup>th</sup>-20<sup>th</sup> centuries.
 
-<img src="/assets/img/2023/02/timeline-description-automatically-generated-3.jpeg" class="wp-image-1250" loading="lazy" decoding="async" srcset="/assets/img/2023/02/timeline-description-automatically-generated-3.jpeg 560w, /assets/img/2023/02/timeline-description-automatically-generated-3-300x230.jpeg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" width="560" height="429" alt="Timeline Description automatically generated" />
+![Timeline Description automatically generated](/assets/img/2023/02/timeline-description-automatically-generated-3.jpeg)
 
 (Source: Image by John Garrett; https://skepticalscience.com/print.php?r=424)
 
@@ -369,14 +367,16 @@ It appears that, after thousands of years of warming climes, humans gradually co
 
 Settling offered potential advantages (reliable food resources) but also disadvantages (poorer nutrition, vulnerability to crop failure) over hunting-gathering-foraging. The two lifestyles competed and for a long time.
 
-1.  <span id="post-1233-endnote-1">Quoted in the Great Lecture*s,* “Big History – Agriculture, Lecture \#4; see also https://www.youtube.com/watch?v=zZn98bIhqnE. [↑](#post-1233-endnote-ref-1)</span>
-2.  <span id="post-1233-endnote-2">Joel Mokyr, 2009, in interview with Kling and Schulz, *From Poverty to Prosperity*, p. 132. [↑](#post-1233-endnote-ref-2)</span>
-3.  <span id="post-1233-endnote-3">“At IBM…so satisfied was the computer giant with the fat, 60% profit margins on its flagship mainframe that it was asleep to the tectonic shift unfolding in computing, which dislodged mainframes in favor of the personal computer.” (Roger Lowenstein, *Origins of the Crash – The Great Bubble and its Undoing*, New York, Penguin Press, 2004, p. 5). [↑](#post-1233-endnote-ref-3)</span>
-4.  <span id="post-1233-footnote-1">In the Uto-Aztecan language of the Nahautl, “atlatl” derives from the word “atla,” to throw. \[Source: <https://www.thefreedictionary.com/Nahuatl>\] [↑](#post-1233-footnote-ref-1)</span>
-5.  <span id="post-1233-footnote-2">From the ancient Greek (“πλεῖστος” or *pleīstos*, “most”) and (“καινός” or “*kainós*, Latin “*cænus*,” or “new”). Source: Wikipedia. [↑](#post-1233-footnote-ref-2)</span>
-6.  <span id="post-1233-footnote-3">Our high school biology teacher, Mr. Robert Kirkman, taught us the binomial nomenclature with the mnemonic, “***K****irkman* ***p****lays craps on* ***F****riday,* ***g****ood* ***s****port!*” – he was a cairn-logic thinker of the highest order. [↑](#post-1233-footnote-ref-3)</span>
-7.  <span id="post-1233-endnote-4"><span id="post-1233-_Hlk94841966"></span>Eugene P. Odum, “The Emergence of Ecology as a New Integrative Discipline – Ecology must combine holism with reductionism if applications are to benefit society,” SCIENCE, 3-25-1977, V. 195, Number 4284, pp. 1289-1293; Odum is quoting from J.K. Fiebleman, British Journal of Philosophy & Science, 5, 154, 1954. [↑](#post-1233-endnote-ref-4)</span>
-8.  <span id="post-1233-endnote-5">Taleb, Nassim Nicolas, *The Black Swan*, 2007, 167-168. [↑](#post-1233-endnote-ref-5)</span>
-9.  <span id="post-1233-endnote-6">E.J. Chaisson, “A Unifying Concept for Astrobiology,” International Journal of Astrobiology 2 (2): 91–101 (2003) Printed in the United Kingdom DOI: 10.1017/S1473550403001484 f 2003 Cambridge University Press, p. 7: “Actually, the term ‘natural selection’ is itself a misnomer, for no known agent in Nature deliberately selects. Selection is not an active ‘force’ or promoter of evolution as much as a passive pruning device to weed out the unfit. As such, selected objects are simply those that remain after all the poorly adapted or less fortunate ones have been removed from a population of such objects. A better term might be ‘non-random elimination’, a phrase long championed by one of the leading evolutionists of the 20th century, Ernst Mayr (1997). What we really seek to explain are the adverse circumstances responsible for the deletion of some members of a group. Accordingly, selection can be broadly taken to mean preferential interaction of any object with its environment – a more liberal interpretation that also helps widen our view of evolution.” [↑](#post-1233-endnote-ref-6)</span>
-10. <span id="post-1233-endnote-7">Source: <http://www.handprint.com/LS/ANC/evol.html> [↑](#post-1233-endnote-ref-7)</span>
-11. <span id="post-1233-endnote-8">Jouzel J, et al. (2007a) EPICA Dome C Ice Core 800K Yr Deuterium Data and Temperature Estimates. IGBP PAGES/World Data Center for Paleoclimatology Data Contribution Series \# 2007-091. NOAA/NCDC Paleoclimatology Program, Boulder CO, USA.; in <span style="font-size: 13px;">Wrightstone, Gregory, </span>*Inconvenient Facts,* <span style="font-size: 13px;">Silver Crown Productions, LLC., p. 39. </span><a href="#post-1233-endnote-ref-8" style="font-size: 13px;">↑</a></span>
+## Footnotes
+
+[^endnote1]: Quoted in the Great Lecture*s,* “Big History – Agriculture, Lecture \#4; see also https://www.youtube.com/watch?v=zZn98bIhqnE.
+[^endnote2]: Joel Mokyr, 2009, in interview with Kling and Schulz, *From Poverty to Prosperity*, p. 132.
+[^endnote3]: “At IBM…so satisfied was the computer giant with the fat, 60% profit margins on its flagship mainframe that it was asleep to the tectonic shift unfolding in computing, which dislodged mainframes in favor of the personal computer.” (Roger Lowenstein, *Origins of the Crash – The Great Bubble and its Undoing*, New York, Penguin Press, 2004, p. 5).
+[^footnote1]: In the Uto-Aztecan language of the Nahautl, “atlatl” derives from the word “atla,” to throw. \[Source: <https://www.thefreedictionary.com/Nahuatl>\]
+[^footnote2]: From the ancient Greek (“πλεῖστος” or *pleīstos*, “most”) and (“καινός” or “*kainós*, Latin “*cænus*,” or “new”). Source: Wikipedia.
+[^footnote3]: Our high school biology teacher, Mr. Robert Kirkman, taught us the binomial nomenclature with the mnemonic, “***K**irkman* ***p**lays craps on* ***F**riday,* ***g**ood* ***s**port!*” – he was a cairn-logic thinker of the highest order.
+[^endnote4]: Eugene P. Odum, “The Emergence of Ecology as a New Integrative Discipline – Ecology must combine holism with reductionism if applications are to benefit society,” SCIENCE, 3-25-1977, V. 195, Number 4284, pp. 1289-1293; Odum is quoting from J.K. Fiebleman, British Journal of Philosophy & Science, 5, 154, 1954.
+[^endnote5]: Taleb, Nassim Nicolas, *The Black Swan*, 2007, 167-168.
+[^endnote6]: E.J. Chaisson, “A Unifying Concept for Astrobiology,” International Journal of Astrobiology 2 (2): 91–101 (2003) Printed in the United Kingdom DOI: 10.1017/S1473550403001484 f 2003 Cambridge University Press, p. 7: “Actually, the term ‘natural selection’ is itself a misnomer, for no known agent in Nature deliberately selects. Selection is not an active ‘force’ or promoter of evolution as much as a passive pruning device to weed out the unfit. As such, selected objects are simply those that remain after all the poorly adapted or less fortunate ones have been removed from a population of such objects. A better term might be ‘non-random elimination’, a phrase long championed by one of the leading evolutionists of the 20th century, Ernst Mayr (1997). What we really seek to explain are the adverse circumstances responsible for the deletion of some members of a group. Accordingly, selection can be broadly taken to mean preferential interaction of any object with its environment – a more liberal interpretation that also helps widen our view of evolution.”
+[^endnote7]: Source: <http://www.handprint.com/LS/ANC/evol.html>
+[^endnote8]: Jouzel J, et al. (2007a) EPICA Dome C Ice Core 800K Yr Deuterium Data and Temperature Estimates. IGBP PAGES/World Data Center for Paleoclimatology Data Contribution Series \# 2007-091. NOAA/NCDC Paleoclimatology Program, Boulder CO, USA.; in Wrightstone, Gregory, *Inconvenient Facts,* Silver Crown Productions, LLC., p. 39.

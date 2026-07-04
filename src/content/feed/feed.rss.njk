@@ -9,7 +9,7 @@ permalink: /feed/feed.rss
 		<description>{{ settings.description }}</description>
 		<language>en</language>
 		<generator>Eleventy</generator>
-		{% for post in collections.archive | limit(20) %}
+		{% for post in collections.blog | limit(20) %}
 		<item>
 			<title>{{ post.data.title }}</title>
 			<link>{{ post.url | fullUrl }}</link>

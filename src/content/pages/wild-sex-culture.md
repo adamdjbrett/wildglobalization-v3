@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 title: "Wild Sex & Culture"
 description: "The demographic and cultural human wave within Wild Globalization."
-permalink: /pages/wild-sex-culture/
+permalink: /wild-sex-culture/
 eleventyNavigation:
   key: "Wild Sex & Culture"
   parent: "Pages"
@@ -16,34 +16,19 @@ showInTimeline: true
 ---
 ***Demographics***
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full is-resized">
-<img src="/assets/img/2022/06/World_map_of_prehistoric_human_migrations-1.jpg" class="wp-image-354" loading="lazy" decoding="async" srcset="/assets/img/2022/06/World_map_of_prehistoric_human_migrations-1.jpg 889w, /assets/img/2022/06/World_map_of_prehistoric_human_migrations-1-300x214.jpg 300w, /assets/img/2022/06/World_map_of_prehistoric_human_migrations-1-768x549.jpg 768w" sizes="auto, (max-width: 578px) 100vw, 578px" width="578" height="413" />
-<figcaption>Global composite north-pole centered map of early human migrations as determined by mitochondrial population genetics – numbers and colors reflect millennia before the present. <a href="Source:%20https://en.wikipedia.org/wiki/Human#Evolution" data-type="URL" data-id="Source: https://en.wikipedia.org/wiki/Human#Evolution">Source: https://en.wikipedia.org/wiki/Human#Evolution</a></figcaption>
-</figure>
-
-</div>
+![World map of prehistoric human migrations based on mitochondrial population genetics](/assets/img/2022/06/World_map_of_prehistoric_human_migrations-1.jpg "Global composite north-pole centered map of early human migrations as determined by mitochondrial population genetics – numbers and colors reflect millennia before the present. [Source: https://en.wikipedia.org/wiki/Human#Evolution](Source:%20https://en.wikipedia.org/wiki/Human#Evolution)")
 
 <span style="text-decoration: underline;">“***SEX***..</span>***<span style="text-decoration: underline;">.and Violence…”</span>*** –  “*Sex…and Violence*” – “sex” is thrown in to get your attention…it’s the “human wave” – the flow of populations over time, to *demographics*, literally the “recording, description, or measurement of people.” “Violence” casts the dark, shadow-side of the human story. As Beth Shapiro tells it:
 
 > *“By 700,000 years ago, lineages belonging to the genus Homo were distributed from the southern tip of Africa northward and across Europe and Asia.…Today, every described Homo lineage apart from our own is extinct…our ancestors killed off all the other human lineages in Africa, left Africa for Europe where they killed off the Neanderthals, and then spread across the rest of the world killing off whatever remnant populations of non-sapien humans they encountered.”*
 >
-> *Beth Shapiro*<sup>1</sup> 
+> *Beth Shapiro*[^1] 
 
 *Wild Globalization* attempts to “re-sense” in the context of global “civilization” three realities of our ancient human story: First, we reproduced, both within our own ranks but also by reproducing with other hominid competitors (e.g., Homo sapien DNA includes traces of Neanderthal DNA). Second, our competitors, all of them, failed to endure – some could not keep up with us; the rest we assimilated or eliminated. Third, How did we do that? – *We survved, and even thrived, under the evolutionary pressures of scarcity – but perhaps also in competitions with other competing tribes, so kind of like what we now call, for example, “football,” – by exploiting powers of intelligence, innovation, and “working-playing-inventing-fighting-dying-praying together” – what we call “culture.”*  
 
 Primate evolution stretches back roughly 57- 85 million years. Hominid-like beings appear in the African savannah around 4-7 million years ago, the “Homo” genus perhaps 2-3 million years ago.
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-large is-resized">
-<img src="/assets/img/2022/05/Notharctus_tenebrosus_AMNH-1024x741.jpg" class="wp-image-172" loading="lazy" decoding="async" srcset="/assets/img/2022/05/Notharctus_tenebrosus_AMNH-1024x741.jpg 1024w, /assets/img/2022/05/Notharctus_tenebrosus_AMNH-300x217.jpg 300w, /assets/img/2022/05/Notharctus_tenebrosus_AMNH-768x556.jpg 768w, /assets/img/2022/05/Notharctus_tenebrosus_AMNH.jpg 1440w" sizes="auto, (max-width: 607px) 100vw, 607px" width="607" height="438" />
-<figcaption><em>Notharctus tenebrosus</em>, American Museum of Natural History. <br />
- 49 million years ago. Attribution:  Claire Houck, New York City, USA. </figcaption>
-</figure>
-
-</div>
+![Notharctus tenebrosus primate fossil at the American Museum of Natural History](/assets/img/2022/05/Notharctus_tenebrosus_AMNH-1024x741.jpg "*Notharctus tenebrosus*, American Museum of Natural History. 49 million years ago. Attribution: Claire Houck, New York City, USA.")
 
 Our “proto” human ancestors started to do at least four things differently:  they walked upright (“bipedalism”), they evolved opposing-thumbs, their brains got much larger (“encephalization”), and with these they developed survival-driven team-working and communication (advanced intelligence and language). Sophisticated *intelligence* expressed in *language* are the phenomenal differentiators of *Homo sapien-sapien*, and the wildest, most radical evolutionary ploy ever ventured by nature herself*.* 
 
@@ -51,14 +36,7 @@ Our “proto” human ancestors started to do at least four things differently:�
 
 Deep in the paleo-archives we find France’s Chauvet Cave, dated @30,000 years BCE, roughly just 1200 generations ago in demographic time (25 years per generation). Chauvet art reveals how our “pre”-history ancestors were perceiving their world and creating beautiful, sophisticated paintings that rival the great modern artists. Notably, it appears that the human appreciation and creation of beauty surfaces thousands of years before “Civilization.”
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/07/image-4.png" class="wp-image-619" loading="lazy" decoding="async" srcset="/assets/img/2022/07/image-4.png 842w, /assets/img/2022/07/image-4-300x230.png 300w, /assets/img/2022/07/image-4-768x588.png 768w" sizes="auto, (max-width: 842px) 100vw, 842px" width="842" height="645" />
-<figcaption>HTO- Chauvet Cave, France, Public Domain, https://commons.wikimedia.org/w/index.php?curid=9667279</figcaption>
-</figure>
-
-</div>
+![Chauvet Cave painting in France](/assets/img/2022/07/image-4.png "HTO- Chauvet Cave, France, Public Domain, https://commons.wikimedia.org/w/index.php?curid=9667279")
 
 As Homo sapien sapien, the “thinking thinker,” reached the later stages of the Pleistocene “stone” age, it’s apparent that our human linage had risen to extraordinary and “singular” achievements. 1/We had not only endured the great ice and fire ages, we had prospered. 2/We had begun to direct and change, if not control, much of our natural condition by using our intelligence and hyper-natural inventions, like the atlatl. 3/We had innovated our way out of raw scarcity and ingeniously had begun to produce and reserve excess foods, fuels, shelter. 4/We had begun to ritually mourn passed souls and to honor our great and beloved leaders, our mothers, fathers, warriors, and ancestors. 5/And, like no other creature that ever walked the earth, we had begun to perceive and experience our natural world as an “objective reality” that at once terrified us and so demanded “mythic” stories so we might be able to somehow live with its terrors, its tornadoes and hurricanes, its volcanoes and earthquakes. In those same stories, however, we instinctively sensed the possibility that we might not be able to fully account for nature’s deep and mysterious origins and realities. To paraphrase the Catholic philosopher and theologian, Bernard Lonergan, the human mind and soul incessantly pursues “…*the full set of answers to the full set of questions*…” Our curious, unconstrained minds, probed more deeply, and in the throes of a singular curiosity we came to empower nature as “*given from the divine, from the heavens.*” In the same mythic tellings we had set the course of both “science” and “faith.”
 
@@ -82,14 +60,7 @@ This hyper-natural way of adapting has transformed evolution. No longer is evolu
 
 Robert William Fogel’s concept of “technophysio…spiritual…cultural evolution” Brings to bear wild globalization’s convergence of technological change, cultural transformation, and governence. Fogel’s timeline, below, initially tracks the flatter, less dramatic path of population and technolgy from the First Agricultural Revolution (c. 9000 BCE) to the Enlightenment (17th Century CE). But then the trajectory chjanges, exponentially, wildly. In a second phase the sudden and accelerating pace of quantitative change (tech+population growth) rides technology and innovationj fromk the Enlightenment into the Second Agricultural and Industrial Revolutions to the present Internet, Genome Project, and now, already off thje chart, the “Cloud Revolution.” It’s not gradual – *it’s a rocket ride*.
 
-<div class="wp-block-image">
-
-<figure class="aligncenter size-full">
-<img src="/assets/img/2022/07/image-3.png" class="wp-image-606" loading="lazy" decoding="async" srcset="/assets/img/2022/07/image-3.png 721w, /assets/img/2022/07/image-3-296x300.png 296w" sizes="auto, (max-width: 721px) 100vw, 721px" width="721" height="731" />
-<figcaption>(Robert William Fogel, <em>The Fourth Great Awakening &amp; the Future of Egalitarianism</em>, Chicago:  The University of Chicago Press, 2000, p. 75)</figcaption>
-</figure>
-
-</div>
+![Robert William Fogel timeline of population, technology, and cultural change](/assets/img/2022/07/image-3.png "(Robert William Fogel, *The Fourth Great Awakening &amp; the Future of Egalitarianism*, Chicago: The University of Chicago Press, 2000, p. 75)")
 
 Fogel’s model, on its surface about “economy” – he was awarded the 1993 Nobel in Economic Sciences – is not shy about insisting that “spirit” and “economy” energize culture simultaneously. His *The Fourth Great Awakening and the Future of Egalitarianism* traces America’s story as a singular economic and spiritual history, from its earliest immigrations out of Europe and the subjugation of the American continent’s native peoples, through the Revolution, through the Civil War and Emancipation, into the 19th-20th century egalitarian state, to our 21st century’s current disheveled reshuffling. His story-telling brilliantly captures the emergence of Civilization’s “spontaneous orders,” painting both the brilliance and the wicked shadow-side of its irrepressible momentums, including the awkward, even bizarre attempts by American Calvinists to assimulate native peoples into Christianity, or the monstrous and tumultuous march through and out of America’s formal institution of slavery. “Ethos” emerges and forces itself on “economy,” and vice versa.
 
@@ -113,22 +84,13 @@ Quick Hint: *Wild Globalization* essentially makes two moves: ***First***, it’
 
 - **<span style="text-decoration: underline;">In the West</span>:** Every time the 80 million American Baby-Boomers, or “Woodstockers,” did it they caused havoc. Case in point, when they started having kids Proctor and Gamble made a fortune innovating and selling disposable diapers – but when the Boomers settled down, stopped having babies, and diaper-demand collapsed, P&G wasn’t paying attention and almost went out of business. 
 
-<!-- -->
-
 - **<span style="text-decoration: underline;">1973:</span>**  Boomers reached first home-buying age around this time and when they started shacking up there weren’t enough homes and mortgage resources so home-values and mortgage rates went through the roof – these factors were significant for the next 30 years of financial history – we see Big-Gov go steroidal trying to help folks buy homes by creating HUD, Fannie and Freddie (to lend more money…) and “neighborhood redevelopment” (…to a lot more folks), we see home mortgages “securitized” and mortgage rates rise to 17% by 1981 and then gradually ease off from 1981 to, oh you guessed it, the 2007-09 Financial Crisis. And yes, Boomers became “real estate” geniuses – we could “re-fi” every 3-4 years, buy boats and cars, put our kids through college, vacation, and still end up with a lower monthly payment!  Financial gurus we were! 
 
-<!-- -->
+- **<span style="text-decoration: underline;">In Asia: </span> **1950-1986: Global population explodes from 2.5 to 5 billion souls. Someone writes a book called *Famine 1975!*[^4] about global starvation “time-bombs” – too many people, not enough food. But then – *oh wait!* – someone else re-invents new fertilizers made from oil and gas and, *Voilà*!, today’s *7.5 billion* of us are better fed though many are now *over-*eating (developed country obesity) and we are now dangerously vulnerable to “food supply chains.” 
 
-- **<span style="text-decoration: underline;">In Asia: </span> **1950-1986: Global population explodes from 2.5 to 5 billion souls. Someone writes a book called *Famine 1975!*<sup>4</sup> about global starvation “time-bombs” – too many people, not enough food. But then – *oh wait!* – someone else re-invents new fertilizers made from oil and gas and, *Voilà*!, today’s *7.5 billion* of us are better fed though many are now *over-*eating (developed country obesity) and we are now dangerously vulnerable to “food supply chains.” 
+- <span style="text-decoration: underline;"> **China’s “Middle-Income Trap”:**</span> China’s population is getting older too quickly, that is, due to declining birth rates (in part due to its 1980-2015 “one-child” policy) their younger demographic age groups are growing too small to care for the larger senior age groups. As well, China’s “per capita wealth” will not achieve equity with the developed nations before this occurs.\[5. Source: World Bank\] Many observers think China’s leaders (the Chinese Communist Party, “CCP”) are heavily influenced by this development. It may be a major factor behind their new “Belt and Road” initiative which aims at gaining political-economic dominance over as much of Eurasia’s population demographic (and really the entire globe under their sacred “all under heaven” *Tianxia* doctrine). Russia’s declining birth-rate demographic is in worse shape and may play a role in its motivation to re-capture a younger and more demographically vibrant Ukraine.
 
-<!-- -->
+## Footnotes
 
-- <span style="text-decoration: underline;"> **China’s “Middle-Income Trap”:**</span> China’s population is getting older too quickly, that is, due to declining birth rates (in part due to its 1980-2015 “one-child” policy) their younger demographic age groups are growing too small to care for the larger senior age groups. As well, China’s “per capita wealth” will not achieve equity with the developed nations before this occurs.\[5. Source: World Bank\] Many observers think China’s leaders (the Chinese Communist Party, “CCP”) are heavily influenced by this development. It may be a major factor behind their new “Belt and Road” initiative which aims at gaining political-economic dominance over as much of Eurasia’s population demographic (and really the entire globe under their sacred “all under heaven” *Tianxia* doctrine). Russia’s declining birth-rate demographic is in worse shape and may play a role in its motivation to re-capture a younger and more demographically vibrant Ukraine. 
-
-  
-
-- 1 Beth Shapiro, Life as We Made It – How 50,000 Years of Human Innovation Refined-and Redefined-Nature, New York: Basic Books, 2021, 53-54.
-- 2 Harry Dent, The Roaring 2000s, New York: Simon & Schuster, 1998, p. 35.
-- 3 “Mya” – “millions of years ago.”
-- 4 William Paddock, Famine 1975!¸Little, Brown and Co., 1967.
-- 5 World Bank 2020 Estimates: U.S. ranks 15th at \$69,958; China ranks 100th at \$17,312.
+[^1]: Beth Shapiro, Life as We Made It – How 50,000 Years of Human Innovation Refined-and Redefined-Nature, New York: Basic Books, 2021, 53-54.
+[^4]: William Paddock, Famine 1975!¸Little, Brown and Co., 1967.

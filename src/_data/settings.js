@@ -2,7 +2,7 @@ const siteUrl = process.env.URL || 'https://wildglobalization.com/';
 
 export default {
 	title: 'Wild Globalization',
-	tagline: 'A pan-historical exploration of the five wild forces driving hyper-globalizing civilization.',
+	tagline: 'A pan-historical exploration of the six wild forces driving hyper-globalizing civilization.',
 	description:
 		'A pan-historical exploration of ecology, culture, technology, economy, and governance as wild forces shaping civilization.',
 	url: siteUrl,
@@ -19,7 +19,7 @@ export default {
 			locale: 'en',
 			languageName: 'English',
 			title: 'Wild Globalization',
-			tagline: 'A pan-historical exploration of the five wild forces.'
+			tagline: 'A pan-historical exploration of the six wild forces.'
 		}
 	},
 	head: {
