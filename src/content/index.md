@@ -98,7 +98,7 @@ author:
 
     Bedford writes from Boulder County, Colorado, drawing on decades of study, travel, and searching client conversations about how people navigate wealth, uncertainty, and the wild pressures of the 21st century.
   stats:
-    - value: "5"
+    - value: "6"
       label: "Wild Forces"
     - value: "300K"
       label: "Years of History"
@@ -108,8 +108,8 @@ author:
     label: "Watch on YouTube"
     url: "https://www.youtube.com/@TheWildGlobalizationProject"
   ctaSecondary:
-    label: "Explore the Forces"
-    url: "#forces"
+    label: "Explore the Newsletter"
+    url: "https://explore.wildglobalization.com/"
 
 nav:
   - label: "The Book"

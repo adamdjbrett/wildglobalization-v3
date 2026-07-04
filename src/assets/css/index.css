@@ -8,6 +8,8 @@
 	--muted: #99a1ad;
 	--primary: #f7ad24;
 	--primary-ink: #11151f;
+	--secondary: #35d7ff;
+	--tertiary: var(--secondary);
 	--border: rgba(245, 239, 227, 0.14);
 	--shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
 	--serif: "Playfair Display", Georgia, serif;
@@ -555,7 +557,7 @@ a:hover {
 	z-index: 1;
 	display: flex;
 	align-items: center;
-	width: min(72%, 58rem);
+	width: min(80%, 58rem);
 	padding: clamp(2rem, 6vw, 4rem);
 	background: linear-gradient(90deg, rgba(17, 21, 31, 0.88), rgba(17, 21, 31, 0.62) 72%, rgba(17, 21, 31, 0));
 	font-family: var(--serif);
