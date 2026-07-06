@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="{{ settings.defaultLanguage or 'en' }}">
 	<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	{% set isArticlePage = (ldType == 'Article') or (pagetype == 'article') or (tags and ('blog' in tags) and not eleventyExcludeFromCollections) %}
 	{% set publishedDate = date or page.date %}
 	<title>{{ title or settings.title }} • {{ settings.tagline }}</title>
@@ -121,6 +122,7 @@
     <span class="visually-hidden">Toggle navigation menu</span>
   </button>
 </header>
+<div class="mobile-overlay" id="mobile-overlay" data-mobile-overlay></div>
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav>
   {% for item in currentNav %}
     {% if item.children %}
