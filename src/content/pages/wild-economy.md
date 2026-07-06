@@ -14,7 +14,7 @@ timelineOrder: 60
 showInPagesNav: true
 showInTimeline: true
 ---
-## Economy = Resources >> Innovation >> Production >> Excess Reserves ("Capital") >> Entrepreneur >> Markets
+## Economy = Resources → Innovation  → Production  → Excess Reserves ("Capital")  → Entrepreneur  → Markets
 
 > “In Alaska, during the first gold rush, one winter was particularly rough and a famine ensued. To survive, people only had sardine cans, and a lively market took place in this rare commodity. One fellow bought himself a can of sardines at an extraordinary price, but was surprised to find, upon opening the box, that the sardines were rotten.  He went back to complain, but was told by the can’s previous owner: _“but those weren’t eating sardines, they were trading sardines!”_
 >
