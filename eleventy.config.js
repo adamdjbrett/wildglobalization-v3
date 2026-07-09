@@ -232,7 +232,7 @@ async function fetchExploreFeedEntries() {
 
 	try {
 		const response = await fetch(EXPLORE_FEED_URL, {
-			headers: { 'user-agent': 'wildglobalization-v3-feed-importer/1.0' },
+			headers: { 'user-agent': 'wildglobalization-feed-importer/1.0' },
 			signal: controller.signal,
 		});
 

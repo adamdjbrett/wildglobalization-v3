@@ -1,4 +1,4 @@
-# Wild Globalization v3
+# Wild Globalization
 
 Static Eleventy site for Wild Globalization.
 
@@ -31,17 +31,15 @@ Generated and local-only files stay out of git: `_site/`, `node_modules/`, `.cac
 
 ## Deploy
 
-Pushes to `main` deploy `_site/` by FTP. Manual deploys are available from the `Deploy` workflow in GitHub Actions.
+Pushes to `main` deploy `_site/` through XMIT. Manual deploys are available from the `Build and Deploy Eleventy` workflow in GitHub Actions.
 
 Required repository secrets:
 
-- `FTP_SERVER`
-- `FTP_USERNAME`
-- `FTP_PASSWORD`
+- `XMIT_KEY`
 
-Optional repository secret:
+Optional repository variable:
 
-- `FTP_SERVER_DIR` defaults to `/`
+- `XMIT_SITE` defaults to `wildglobalization.com`
 
 ## License
 

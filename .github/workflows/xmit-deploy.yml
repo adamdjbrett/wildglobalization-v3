@@ -65,7 +65,7 @@ jobs:
     needs: build
     if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     env:
-      XMIT_SITE: ${{ inputs.site || vars.XMIT_SITE || 'wildglobalization.xmit.dev' }}
+      XMIT_SITE: ${{ inputs.site || vars.XMIT_SITE || 'wildglobalization.com' }}
 
     steps:
       - name: Download build artifact
