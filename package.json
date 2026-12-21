@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "buildawesome",
-    "dev": "buildawesome --serve",
-    "start": "buildawesome --serve"
+    "dev": "buildawesome --serve --port=8080",
+    "start": "npm run dev"
   },
   "engines": {
     "node": ">=20"
