@@ -1,5 +1,7 @@
 # Wild Globalization
 
+> **Retired.** The live site is built from [Wild-Globalization/wildglobalization.com](https://github.com/Wild-Globalization/wildglobalization.com).
+
 Static Eleventy site for Wild Globalization.
 
 ## Requirements
